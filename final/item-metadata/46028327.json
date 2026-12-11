@@ -1,0 +1,1926 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Descartes, R., Lessing J. Rosenwald Collection &amp; John Davis Batchelder Collection. (1644) <cite>Renati Des-Cartes Principia philosophiae</cite>. Amstelodami, apud Ludovicum Elzevirium. [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/46028327/.",
+    "chicago": "Descartes, Ren\u00e9,  Lessing J. Rosenwald Collection, and  John Davis Batchelder Collection. <cite>Renati Des-Cartes Principia philosophiae</cite>. Amstelodami, apud Ludovicum Elzevirium, 1644. Pdf. https://www.loc.gov/item/46028327/.",
+    "mla": "Descartes, Ren\u00e9,  Lessing J. Rosenwald Collection, and  John Davis Batchelder Collection. <cite>Renati Des-Cartes Principia philosophiae</cite>. Amstelodami, apud Ludovicum Elzevirium, 1644. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/46028327/&gt;."
+  },
+  "item": {
+    "_version_": 1873949046930931712,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/46028327",
+      "http://www.loc.gov/item/46028327/",
+      "https://search.catalog.loc.gov/instances/45c808d4-77bc-5c80-91d2-b68bca7e8e40",
+      "http://www.loc.gov/resource/rbc.2025batch46028327/",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.1431.1",
+      "http://www.loc.gov/resource/rbc0001.2013rosen1431/",
+      "http://www.loc.gov/resource/Rosenwald.1431.1/",
+      "https://hdl.loc.gov/loc.rbc/Batchelder.46028327"
+    ],
+    "call_number": [
+      "B1860 1644",
+      "B1860 1644 Copy 2 Copy 2. Bound with the author's Specimina philosophiae. Amstelodami, 1644. Copy 1.",
+      "B1860 1644 Copy 3 Copy 3. Bound with the author's Specimina philosophiae. Amstelodami, 1644. Copy 2."
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Descartes, Ren\u00e9, 1596-1650.",
+      "Lessing J. Rosenwald Collection (Library of Congress)",
+      "John Davis Batchelder Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "descartes, ren\u00e9": "https://www.loc.gov/search/?fa=contributor:descartes,+ren%C3%A9&fo=json"
+      },
+      {
+        "elzevir, louis": "https://www.loc.gov/search/?fa=contributor:elzevir,+louis&fo=json"
+      },
+      {
+        "john davis batchelder collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:john+davis+batchelder+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Amstelodami, apud Ludovicum Elzevirium, 1644."
+    ],
+    "date": "1644",
+    "dates": [
+      {
+        "1644": "https://www.loc.gov/search/?dates=1644/1644&fo=json"
+      }
+    ],
+    "description": [
+      "Title vignette: device of Louis Elzevir. Last preliminary leaf (sig. b[4]) blank. Library of Congress. Lessing J. Rosenwald collection, 1431 Choice/form AACR2: vj39 08-15-96"
+    ],
+    "digital_id": [
+      "http://hdl.loc.gov/loc.rbc/Rosenwald.1431.1"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-19T09:05:00.810Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2025batch46028327/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/46028327#rbc/rosendgt",
+      "http://lccn.loc.gov/46028327#cosmos/catalog",
+      "http://lccn.loc.gov/46028327#catalog-split-00"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-rbc",
+      "rbc/rosendgt",
+      "cosmos/catalog",
+      "catalog-split-00",
+      "catalog",
+      "rosenwald-collection",
+      "cosmos-with-carl-sagan-catalog",
+      "main-catalog-split-00"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/46028327/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch46028327:0007/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch46028327:0007/full/pct:12.5/0/default.jpg#h=419&w=324",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch46028327:0007/full/pct:25.0/0/default.jpg#h=838&w=649",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch46028327:0007/full/pct:50.0/0/default.jpg#h=1677&w=1299",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch46028327:0007/full/pct:100.0/0/default.jpg#h=3355&w=2598"
+    ],
+    "index": 107,
+    "item": {
+      "call_number": [
+        "B1860 1644",
+        "B1860 1644 Copy 2 Copy 2. Bound with the author's Specimina philosophiae. Amstelodami, 1644. Copy 1.",
+        "B1860 1644 Copy 3 Copy 3. Bound with the author's Specimina philosophiae. Amstelodami, 1644. Copy 2."
+      ],
+      "contributors": [
+        "Descartes, Ren\u00e9, 1596-1650.",
+        "Lessing J. Rosenwald Collection (Library of Congress)",
+        "John Davis Batchelder Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "Amstelodami, apud Ludovicum Elzevirium, 1644."
+      ],
+      "date": "1644",
+      "digital_id": [
+        "http://hdl.loc.gov/loc.rbc/Rosenwald.1431.1"
+      ],
+      "format": [
+        "text"
+      ],
+      "language": [
+        "lat"
+      ],
+      "medium": [
+        "12 p.l., 310 p. illus., diagrs. 21 cm."
+      ],
+      "notes": [
+        "Title vignette: device of Louis Elzevir.",
+        "Last preliminary leaf (sig. b[4]) blank.",
+        "Library of Congress. Lessing J. Rosenwald collection, 1431",
+        "Choice/form AACR2: vj39 08-15-96"
+      ],
+      "subjects": [
+        "Philosophy"
+      ],
+      "title": "Renati Des-Cartes Principia philosophiae."
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "46028327",
+    "location": [
+      "netherlands",
+      "amsterdam"
+    ],
+    "location_city": [
+      "amsterdam"
+    ],
+    "location_country": [
+      "netherlands"
+    ],
+    "locations": [
+      {
+        "amsterdam": "https://www.loc.gov/search/?fa=location:amsterdam&fo=json"
+      },
+      {
+        "netherlands": "https://www.loc.gov/search/?fa=location:netherlands&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "amsterdam": "https://www.loc.gov/search/?fa=location_city:amsterdam&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "netherlands": "https://www.loc.gov/search/?fa=location_country:netherlands&fo=json"
+      }
+    ],
+    "medium": [
+      "12 p.l., 310 p. illus., diagrs. 21 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2",
+      "image/gif",
+      "image/tiff"
+    ],
+    "notes": [
+      "Title vignette: device of Louis Elzevir.",
+      "Last preliminary leaf (sig. b[4]) blank.",
+      "Library of Congress. Lessing J. Rosenwald collection, 1431",
+      "Choice/form AACR2: vj39 08-15-96"
+    ],
+    "number": [
+      "http://www.loc.gov/resource/rbc0001.2025batch46028327",
+      "46028327",
+      "2018-10-16t15:53:04",
+      "2026-08-17t16:06:24.300000"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2025batch46028327"
+    ],
+    "number_lccn": [
+      "46028327"
+    ],
+    "number_source_modified": [
+      "2018-10-16t15:53:04",
+      "2026-08-17t16:06:24.300000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/46028327/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/46028327/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/46028327/dc"
+      }
+    ],
+    "other_title": [
+      "Des Cartes philosophia"
+    ],
+    "partof": [
+      {
+        "count": 262,
+        "title": "john davis batchelder collection",
+        "url": "https://www.loc.gov/search/?fa=partof:john+davis+batchelder+collection&fo=json"
+      },
+      {
+        "count": 352,
+        "title": "finding our place in the cosmos: from galileo to sagan and beyond",
+        "url": "https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/?fo=json"
+      },
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 20945,
+        "title": "world digital library",
+        "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Batchelder Collection copy",
+        "files": 694,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch46028327:0007/full/pct:12.5/0/default.jpg",
+        "order": 2,
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2025batch46028327/2025batch46028327.pdf",
+        "representative_index": 6,
+        "url": "https://www.loc.gov/resource/rbc.2025batch46028327/"
+      },
+      {
+        "caption": "Page view",
+        "files": 693,
+        "image": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0001t.gif",
+        "pdf": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/2013rosen1431.pdf",
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/"
+      }
+    ],
+    "rights": [
+      "\r\n    <p>The Library of Congress has digitized various items from numerous Library of Congress collections to create the online collection Finding our Place in the Cosmos: From Galileo to Sagan and Beyond. As a result, the individual collection items may have varying rights and access restrictions.  Whenever possible, the Library of Congress provides factual information about copyright owners and related matters in the catalog records, finding aids and other texts that accompany collections. For further information with respect to a specific collection item, see the associated rights &amp; access statement on the individualized web page displaying that specific collection item.</p>\r\n\r\n    <p>As a publicly supported institution, the Library generally does not own rights in its collections. Therefore, it does not charge permission fees for use of such material and generally does not grant or deny permission to publish or otherwise distribute material in its collections. Permission and possible fees may be required from the copyright owner independently of the Library. It is the researcher's obligation to determine and satisfy copyright or other use restrictions when publishing or otherwise distributing materials found in the Library's collections. Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners. Researchers must make their own assessments of rights in light of their intended use.</p>\r\n\r\n    <p>If you have any more information about an item you've seen on our website or if you are the copyright owner and believe our website has not properly attributed your work to you or has used it without permission, we want to hear from you. Please contact OGC@loc.gov with your contact information and a link to the relevant content.</p>\r\n\r\n    <p><a href=\"https://www.copyright.gov/\">View more information about copyright law from the U.S. Copyright Office</a></p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "B1860 1644 B1860 1644 Copy 2 B1860 1644 Copy 3",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "netherlands",
+      "philosophy",
+      "amsterdam"
+    ],
+    "subject_headings": [
+      "Philosophy"
+    ],
+    "subjects": [
+      {
+        "amsterdam": "https://www.loc.gov/search/?fa=subject:amsterdam&fo=json"
+      },
+      {
+        "netherlands": "https://www.loc.gov/search/?fa=subject:netherlands&fo=json"
+      },
+      {
+        "philosophy": "https://www.loc.gov/search/?fa=subject:philosophy&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-19T10:57:56.159Z",
+    "title": "Renati Des-Cartes Principia philosophiae.",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/46028327/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/66089554",
+        "http://www.loc.gov/item/66089554/",
+        "https://search.catalog.loc.gov/instances/763d598d-5d40-56fc-a574-1356f42cd348",
+        "http://www.loc.gov/resource/rbc.2013rosen1432/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1432.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "john davis batchelder collection (library of congress)",
+        "courcelles, etienne de",
+        "lessing j. rosenwald collection (library of congress)",
+        "elzevir, louis",
+        "descartes, ren\u00e9"
+      ],
+      "date": "1644",
+      "dates": [
+        "1644"
+      ],
+      "description": [
+        "Translation by Etienne de Courcelles. LC copy: With: the author's Principia philosophiae. Amstelodami, 1644. Copy 2. Library of Congress. Lessing J. Rosenwald collection, 1432 Also available in digital form on the Library of Congress Web site. Choice/form AACR2: vj39 08-15-96 Starts as image 343 of combined digital file LAC ecr 2018-10-16 no edits (2 cards) LC Review of LAC Completed/Not Approved 2018-10-24 LC Review of LAC Completed/Approved 2018-10-25 LAC ddw 2022-02-16 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-16T13:12:18.621Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/66089554/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen1432:0005/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen1432:0005/full/pct:12.5/0/default.jpg#h=423&w=378",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen1432:0005/full/pct:25.0/0/default.jpg#h=847&w=756",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen1432:0005/full/pct:50.0/0/default.jpg#h=1695&w=1513",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen1432:0005/full/pct:100.0/0/default.jpg#h=3390&w=3027"
+      ],
+      "index": 107,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2013rosen1432",
+        "2026-09-14t16:29:57.600000",
+        "66089554"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Specimina philosophiae"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 36.201164,
+      "shelf_id": "B1860 1644 Copy 2 B1860 1644 Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "methodology",
+        "netherlands",
+        "amsterdam",
+        "science"
+      ],
+      "timestamp": "2026-09-16T13:19:25.396Z",
+      "title": "Renati Des Cartes Specimina philosophiae, sev Dissertatio de methodo recte regendae rationis & veritatis in scientiis investigandae: Dioptrice et Meteora",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/66089554/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/06002630",
+        "http://www.loc.gov/item/06002630/",
+        "https://search.catalog.loc.gov/instances/3f91256f-0916-526f-b9a2-82b2d9ccc8a4",
+        "http://www.loc.gov/resource/rbc.kislak06002630/",
+        "http://www.loc.gov/resource/rbc.2025gen02630c2/",
+        "http://www.loc.gov/resource/rbc.2023rosen1433/",
+        "https://hdl.loc.gov/loc.rbc/General.02630c2",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1433"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "hackius, franciscus",
+        "smithsonian institution",
+        "lessing j. rosenwald collection (library of congress)",
+        "jefferson exhibit collection (library of congress)",
+        "elzevir, louis",
+        "laet, joannes de",
+        "marggraf, georg",
+        "pre- imprint collection (library of congress)",
+        "sulivan, richard joseph",
+        "piso, willem"
+      ],
+      "date": "1648",
+      "dates": [
+        "1648"
+      ],
+      "description": [
+        "Added t.p. (leaf 2) reads: Guilielmi Pisonis ... De medicina Brasiliensi libri quatuor: I. De a\u00ebre, aquis, & locis. II. De morbis endemis. III. De venenatis & antidotis. IV. De facultatibus simplicium. Et Georgi Marcgravi de Leibstad ... Historiae rerum naturalium Brasiliae libri octo: Quorum tres priores aguni de plantis. Quartus de piscibus. Quintus de avibus. Sextus de quadrupedibus & serpentibus. Septimus de insectis. Octavus de ipsa regione, & illius incolis. cum appendice de tapuyis, et Chilensibus Ioannes de Laet ... Marggraf's works have special half-title and separate pagination and signatures. Engraved t.p. Signatures: *\u2076 [italic]A-[italic]P\u2074 [italic]Q\u00b2 [dagger]\u2074 A-2O\u2074 2P\u00b2. Includes index. LC copy forms part of the Jefferson Exhibit Collection. Part of the Smithsonian deposit. Stamped in gilt on cover: Ober Rath. Catalogue of botanical books in the collection of Rachel McMasters Miller Hunt, 244 Moraes, R.B. de. Bibliographia brasiliana, p. 152-153 Nissen, C. Botanische Buchillustration, 1533 Pritzel, G.A. Thesaurus literaturae botanicae omnium gentium (1872-1877 edition), 7157 Sabin, J. Dictionary of books relating to America from its discovery to the present time, 63028 Sowerby, E.M. Catalogue of the library of Thomas Jefferson, 1025 Library of Congress. Lessing J. Rosenwald collection, 1433 LC copy has inscription: Ex libris Michaelis M\u00fclleri Ged. Ink stamps of the Smithsonian Institution and Biblioth. Publ. Reg. Stuttg., with its withdrawal stamp. Kislak accession no.: 1999.020.00.0001. QH117 .P67 Copy 1 transferred from rare general stacks to the Jefferson Exhibit Collection. he04 2017-09-05 LAC iak 2018-09-14 LAC kcc 2018-09-21 review (2 cards) LAC ddw 2022-02-16 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-27T14:32:38.266Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/06002630/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025gen02630c2:0011/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025gen02630c2:0011/full/pct:6.25/0/default.jpg#h=380&w=235",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025gen02630c2:0011/full/pct:12.5/0/default.jpg#h=761&w=470",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025gen02630c2:0011/full/pct:25.0/0/default.jpg#h=1523&w=941",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025gen02630c2:0011/full/pct:50.0/0/default.jpg#h=3047&w=1883",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025gen02630c2:0011/full/pct:100.0/0/default.jpg#h=6094&w=3766"
+      ],
+      "index": 108,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "brazil",
+        "netherlands",
+        "amsterdam",
+        "leiden"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-07t17:40:57.800000",
+        "http://www.loc.gov/resource/rbc0001.2025gen02630c2",
+        "06002630",
+        "http://www.loc.gov/resource/rbc0001.2023rosen1433"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Historia natvralis Brasiliae"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "lessing j. rosenwald collection"
+      ],
+      "score": 28.26319,
+      "shelf_id": "QH117 .P67 QH117 .P67 Copy 2 QH117 .P67 Copy 3 QH117 .P67 Copy 5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "indians of south america",
+        "netherlands",
+        "amsterdam",
+        "medicine",
+        "brazil",
+        "leiden",
+        "natural history"
+      ],
+      "timestamp": "2026-10-27T14:34:33.753Z",
+      "title": "Historia naturalis Brasiliae : auspicio et beneficio illustriss. I. Mauriti Com. Nassau illius provinciae et maris summi praefecti adornata : in qua non tantum plantae et animalia, sed et indigenarum morbi, ingenia et mores describuntur et iconibus supra quingentas illustrantur",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/06002630/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.14418",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14418/",
+        "http://www.loc.gov/item/2021666953/",
+        "http://lccn.loc.gov/2021666953",
+        "http://www.loc.gov/resource/wdl.14418/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ruting, jos (josef bernard)",
+        "schuchart, max"
+      ],
+      "date": "1945-01-01",
+      "dates": [
+        "1945"
+      ],
+      "description": [
+        "A.B.C. For Soldiers on Leave was written by Max Lowland (pseudonym for Max Schuchart, 1920-2005) and illustrated by Jos Ruting (pseudonym for Josef Bernard, 1908-87) as a humorous guide for Allied soldiers stationed in or visiting the Netherlands in the period after World War II. It was produced by Joh. M. Allis, a Dutch publisher of picture and children's books. The book appealed to large numbers of Canadian soldiers engaged in the liberation of the Netherlands who were unable to return home straight away after the war because of a shortage of shipping. A.B.C. For Soldiers on Leave was especially printed for Allied soldiers. Each letter of the alphabet is accompanied by handwritten-style rhyming text and cartoon drawings in black and white or with red and bronze colors. A range of subjects is addressed, including Amsterdam, Allied soldiers and Dutch women, Hitler, the German occupation, and alcohol."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T23:25:40.205Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-08",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666953/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:41:8:wdl_14418:001_2299F33_voorplat/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:41:8:wdl_14418:001_2299F33_voorplat/full/pct:12.5/0/default.jpg#h=349&w=463",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:41:8:wdl_14418:001_2299F33_voorplat/full/pct:25/0/default.jpg#h=699&w=927",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:41:8:wdl_14418:001_2299F33_voorplat/full/pct:50/0/default.jpg#h=1398&w=1854",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:41:8:wdl_14418:001_2299F33_voorplat/full/pct:100/0/default.jpg#h=2797&w=3708"
+      ],
+      "index": 109,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam",
+        "noord-holland"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021666953",
+        "2021-05-27t08:39:51"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library",
+        "national library of the netherlands",
+        "world digital library - partner items"
+      ],
+      "score": 23.29091,
+      "shelf_id": "http://lccn.loc.gov/2021666953",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "soldiers",
+        "noord-holland",
+        "dutch",
+        "united states. army",
+        "wit and humor",
+        "netherlands",
+        "picture books",
+        "world war",
+        "netherlands. royal army",
+        "amsterdam",
+        "german occupation",
+        "history"
+      ],
+      "timestamp": "2022-09-11T21:18:51.620Z",
+      "title": "A.B.C. For Soldiers on Leave.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666953/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021668060",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14421/",
+        "http://www.loc.gov/item/2021668060/",
+        "https://hdl.loc.gov/loc.wdl/wdl.14421",
+        "http://www.loc.gov/resource/wdl.14421/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "heyblocq, jacob (jacobus)"
+      ],
+      "date": "1645-01-01",
+      "dates": [
+        "1645"
+      ],
+      "description": [
+        "In the days of Jacob Heyblocq (1623-90), friendship books (referred to by their Latin name, alba amicorum) were popular among students who traveled from university to university. Traveling scholars took the books with them on their university tours. When they met notable figures they wanted to remember, they asked these people to write a brief inscription in their book. The inscriptions usually consisted of short quotations and expressions of friendship, along with the date and a signature. Sometimes students had their portraits or their family coat of arms drawn in the book. The album amicorum accompanied the student throughout his academic career and generally disappeared into a drawer once the studies were completed. Jacob Heyblocq took a different approach. He was studying theology in Leiden when he started his book in 1645, and his statement on the first page makes it clear from the outset that he wanted it to be much more than a casual friendship book. Writing in Latin, Heyblocq addressed \"the greatest, most learned and noble\" people of his time and stated that his single greatest pleasure in life, aside from meeting all his obligations, was reading contributions in albums. He asked \"the greatest thinkers of this century and high-ranking royalty\" to write their \"brilliant contributions\" in this \"bold book.\" He promised that the words inscribed would live on after their authors were dead and gone. Heyblocq pursued his ambitions wholeheartedly. After completing his studies, he went on to teach at the Latin school on the Nieuwezijds (New Side) canal in Amsterdam. The 17th century was a golden age for Amsterdam, an era in which this world-class city saw the flourishing of science, culture, and the arts. Around 1660, Hecblocq became the headmaster of his Latin school, a position that brought him into contact with the cultural elite of Amsterdam, including poets, professors, artists, and painters. He asked all of them to contribute to his album amicorum. The index reflects the names of all those who acceded to his request. Most of the contributions are far more extensive than the customary outpourings of amity. Many poems were composed on the spot, especially for the album, generally in Dutch or in Latin. Aphorisms and Bible verses, in Latin, Greek, and in Hebrew, are also represented. These illustrious contributions make the volume the richest and most beautifully illustrated example of the album amicorum in Dutch history."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T05:50:38.880Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-15",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021668060/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:42:1:wdl_14421:131H26_160/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:42:1:wdl_14421:131H26_160/full/pct:6.25/0/default.jpg#h=162&w=263",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:42:1:wdl_14421:131H26_160/full/pct:12.5/0/default.jpg#h=325&w=527",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:42:1:wdl_14421:131H26_160/full/pct:25/0/default.jpg#h=651&w=1054",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:42:1:wdl_14421:131H26_160/full/pct:50/0/default.jpg#h=1302&w=2108",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:42:1:wdl_14421:131H26_160/full/pct:100/0/default.jpg#h=2604&w=4217"
+      ],
+      "index": 110,
+      "language": [
+        "dutch",
+        "greek",
+        "flemish",
+        "hebrew",
+        "arabic",
+        "latin"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam",
+        "noord-holland"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021668060",
+        "2021-06-01t15:58:45"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Album Amicorum"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library",
+        "national library of the netherlands",
+        "world digital library - partner items"
+      ],
+      "score": 23.29091,
+      "shelf_id": "http://lccn.loc.gov/2021668060",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "autographs",
+        "art, dutch",
+        "noord-holland",
+        "calligraphy",
+        "netherlands",
+        "autograph albums",
+        "paper work",
+        "1645 to 1678",
+        "bible",
+        "amsterdam",
+        "poetry",
+        "poets",
+        "friendship",
+        "quotations, maxims, etc"
+      ],
+      "timestamp": "2022-09-11T21:39:50.105Z",
+      "title": "The Album Amicorum of Jacob Heyblocq.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021668060/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/72202552",
+        "http://www.loc.gov/item/72202552/",
+        "https://search.catalog.loc.gov/instances/05b13f96-0366-5907-92da-2aa5914be95c"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "burman, johannes",
+        "seuter, bartholom\u00e4us",
+        "ridinger, johann elias",
+        "lessing j. rosenwald collection (library of congress)",
+        "dieterichs, ludwig michael",
+        "ehret, georg dionysius",
+        "romberg, zacharias",
+        "weinmann, johann wilhelm",
+        "dieterichs, johann georg nicolaus"
+      ],
+      "date": "1736",
+      "dates": [
+        "1736"
+      ],
+      "description": [
+        "Four volumes of plates, in alphabetical order. Corresponding text vols. (separately bound) have title: Taalryk register der plaat- ofte figuur-beschryvingen der bloemdragende gewassen ... in de Latynsche en Hoogduitsche taalen opregtelyk worden uitgelegt. Nu in het Nederduitsch ... vertaalt, en opgeheldert door Johannes Burmannus ... die daar zyn aantekeningen en verscheide vreemde gewassen bygevoegt heeft. Text by J. G. N. Dieterichs, L. M. Dieterichs, and A. E. Bieler. Plates engraved after designs by G. D. Ehret, N. Asamin, and others. First text volume dated 1736, includes preface by Albrecht Haller dated 1745 and dedication by Zacharias Romberg dated 1748. The edition with text in Latin and German was published under title: Phytanthoza iconographia. Library of Congress. Lessing J. Rosenwald collection, 1727 LAC scc 2018-11-15 update (3 card) LAC ddw 2022-03-30 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:48:48.031Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/72202552/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1727v01:0010/full/pct:6.25/0/default.jpg"
+      ],
+      "index": 111,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v02",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v07",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v04",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v05",
+        "72202552",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v08",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v01",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v06",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v03",
+        "13613707",
+        "2026-08-07t17:40:59.800000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 23.159618,
+      "shelf_id": "QK41 .W38",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "botany",
+        "pre-linnean works",
+        "illustrated works",
+        "netherlands",
+        "amsterdam",
+        "pictorial works"
+      ],
+      "timestamp": "2026-08-19T10:11:57.779Z",
+      "title": "Duidelyke vertoning, eeniger duizend in alle vier waerelds deelen wassende bomen, stammen, kruiden, bloemen, vrugten, en uitwassen, &c. Waar in de leevendige verwen, na haar natuur, door een geheime, en voor deze nooit bekende konst,",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/72202552/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/72202552/resource/rbc.2022rosen1727v03",
+        "http://www.loc.gov/resource/rbc.2022rosen1727v03/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "burman, johannes",
+        "seuter, bartholom\u00e4us",
+        "ridinger, johann elias",
+        "lessing j. rosenwald collection (library of congress)",
+        "dieterichs, ludwig michael",
+        "ehret, georg dionysius",
+        "romberg, zacharias",
+        "weinmann, johann wilhelm",
+        "dieterichs, johann georg nicolaus"
+      ],
+      "date": "1736",
+      "dates": [
+        "1736"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:48:48.031Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/72202552/resource/rbc.2022rosen1727v03",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1727v03:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1727v03:0008/full/pct:6.25/0/default.jpg#h=404&w=273",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1727v03:0008/full/pct:12.5/0/default.jpg#h=808&w=547",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1727v03:0008/full/pct:25.0/0/default.jpg#h=1616&w=1094",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1727v03:0008/full/pct:50.0/0/default.jpg#h=3233&w=2189",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1727v03:0008/full/pct:100.0/0/default.jpg#h=6467&w=4378"
+      ],
+      "index": 112,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2022rosen1727v03",
+        "13613707",
+        "2026-08-07t17:40:59.800000",
+        "72202552"
+      ],
+      "numeric_shelf_id": 3,
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 23.159618,
+      "shelf_id": "QK41 .W38.3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "botany",
+        "pre-linnean works",
+        "illustrated works",
+        "netherlands",
+        "amsterdam",
+        "pictorial works"
+      ],
+      "timestamp": "2026-08-19T10:11:29.638Z",
+      "title": "[Volume 3] Duidelyke vertoning, eeniger duizend in alle vier waerelds deelen wassende bomen, stammen, kruiden, bloemen, vrugten, en uitwassen, &c. Waar in de leevendige verwen, na haar natuur, door een geheime, en voor deze nooit bekende konst,",
+      "type": [
+        "resource"
+      ],
+      "url": "https://www.loc.gov/item/72202552/resource/rbc.2022rosen1727v03"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "rbc/rosendgt",
+      "cosmos/catalog",
+      "catalog-split-00",
+      "catalog",
+      "rosenwald-collection",
+      "cosmos-with-carl-sagan-catalog",
+      "main-catalog-split-00",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "wdlpartner",
+      "catalog-split-08",
+      "world-digital-library-partners",
+      "main-catalog-split-08",
+      "main-catalog",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "gmd.mar",
+      "catalog-split-02",
+      "general-maps",
+      "main-catalog-split-02",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "pgz",
+      "photochrom",
+      "cph",
+      "catalog-split-03",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-03",
+      "finepr",
+      "catalog-split-05",
+      "fine-prints",
+      "main-catalog-split-05"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc0001.2013rosen1431",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.7913453578948975,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc0001.2013rosen1431/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=107",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "107"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=107",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 107,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797004499.5648873,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 31252032,
+      "url": "https://tile.loc.gov/storage-services/master/rbc/rbc0001/2013/2013rosen1431/0107.tif",
+      "width": 0
+    },
+    {
+      "height": 743,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 86476,
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0107q.jpg",
+      "width": 600
+    },
+    {
+      "height": 1796,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 718350,
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0107r.jpg",
+      "width": 1449
+    },
+    {
+      "height": 3591,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 2280312,
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0107v.jpg",
+      "width": 2898
+    }
+  ],
+  "pagination": {
+    "current": 107,
+    "first": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=1",
+    "from": 107,
+    "last": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=109",
+    "next": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=108",
+    "of": 693,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=104"
+      },
+      {
+        "number": 105,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=105"
+      },
+      {
+        "number": 106,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=106"
+      },
+      {
+        "number": 107,
+        "url": null
+      },
+      {
+        "number": 108,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=108"
+      },
+      {
+        "number": 109,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=109"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=106",
+    "results": "107 - 107",
+    "to": 107,
+    "total": 693
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2021668584/",
+        "http://lccn.loc.gov/2021668584",
+        "https://hdl.loc.gov/loc.wdl/wdl.14389",
+        "http://www.loc.gov/resource/wdl.14389/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14389/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bast, pieter"
+      ],
+      "date": "1597-01-01",
+      "dates": [
+        "1597"
+      ],
+      "description": [
+        "This bird's-eye view of Amsterdam in 1597 is from the collection of cityscapes and broadsheets that once belonged to the Swedish statesman Count Magnus Gabriel De la Gardie (1622-86). In the upper right is a key, in Dutch, listing important landmarks in the city, including churches, city hall, and bridges. The map is by Pieter Bast (circa 1570-1605), a Dutch cartographer and engraver, who specialized in cityscapes. The Magnus Gabriel De la Gardie Collection consists of 187 engravings from the late 1500s and early 1600s. The prints originally were bound, ordered, and assigned a number. The early provenance of the collection is uncertain. After perusing the correspondence of King Gustav II Adolf and the Dutch philologist and diplomat Johannes Rutgersius, the former national librarian of Sweden E.W. Dahlgren conjectured that the pictures were ordered by the king and purchased by Rutgersius. The collection later was incorporated into the library of Magnus Gabriel De la Gardie, then deposited in the Archive of Antiquities at the end of the 17th century, only to be transferred to the Royal Library in 1780. An exhaustive catalog of the collection was published by Isak Collijn in 1915, Magnus Gabriel de la Gardie's samling af a\u0308ldre stadsvyer och historiska planscher i Kungl. Biblioteket. Dahlgren provides an account of the early provenance of the collection in his article, \"Miscellanea\" in Nordisk tidskrift fo\u0308r bok- och biblioteksva\u0308sen (1920)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T06:04:24.531Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-10",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021668584/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/pct:3.125/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/pct:3.125/0/default.jpg#h=377&w=328",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/pct:6.25/0/default.jpg#h=755&w=656",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/pct:12.5/0/default.jpg#h=1510&w=1312",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/pct:25/0/default.jpg#h=3021&w=2624",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/pct:50/0/default.jpg#h=6042&w=5248",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/pct:100/0/default.jpg#h=12085&w=10496"
+      ],
+      "index": 107,
+      "language": [
+        "flemish",
+        "latin",
+        "dutch"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam",
+        "noord-holland"
+      ],
+      "mime_type": [
+        "application/zip",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-07-14t08:39:08",
+        "2021668584"
+      ],
+      "online_format": [
+        "compressed data",
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Amsterdam anno 1597"
+      ],
+      "partof": [
+        "catalog",
+        "national library of sweden",
+        "world digital library",
+        "world digital library - partner items"
+      ],
+      "score": 23.29091,
+      "shelf_id": "http://lccn.loc.gov/2021668584",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "ships",
+        "canals",
+        "cities and towns",
+        "noord-holland",
+        "netherlands",
+        "city walls",
+        "amsterdam",
+        "aerial views"
+      ],
+      "timestamp": "2022-09-11T21:44:36.781Z",
+      "title": "Bird's-Eye View of Amsterdam, 1597.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2021668584/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2001621051",
+        "http://www.loc.gov/item/2001621051/",
+        "https://search.catalog.loc.gov/instances/b2927360-c043-56d7-ab05-046d8f1114b2",
+        "https://hdl.loc.gov/loc.gmd/g6004a.hl000003",
+        "http://www.loc.gov/resource/g6004a.hl000003/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "homann erben (firm)"
+      ],
+      "date": "1727",
+      "dates": [
+        "1727"
+      ],
+      "description": [
+        "Selected buildings and ships shown pictorially. Oriented with north toward the lower right. Includes index to points of interest, index of ramparts, inset panoramic \"Prospect der vortresslichen Kauff und Handels Stadt Amsterdam\" at bottom, bar \"Schale van 3000 amsteldamse voeten\", ill., and coats-of-arms. Copy fold-lined, annotated in ink in upper margin: No. 138. Available also through the Library of Congress Web site as a raster image. Index in Dutch."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:43.771Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-02",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001621051/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6004/g6004a/hl000003.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6004/g6004a/hl000003.gif#h=150&w=171",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6004:g6004a:hl000003/full/pct:12.5/0/default.jpg#h=776&w=884",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6004:g6004a:hl000003/full/pct:25/0/default.jpg#h=1552&w=1768"
+      ],
+      "index": 108,
+      "language": [
+        "german",
+        "gerdut",
+        "dutch"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2023-02-02t16:04:53",
+        "2001621051",
+        "sheet",
+        "2025-06-06t18:45:13"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "geography and map division",
+        "cities and towns"
+      ],
+      "score": 21.163881,
+      "shelf_id": "G6004.A5 1727 .H6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "netherlands",
+        "maps",
+        "amsterdam",
+        "aerial views",
+        "fortification",
+        "amsterdam (netherlands)"
+      ],
+      "timestamp": "2026-04-29T15:42:50.105Z",
+      "title": "Accurater Grundris und Prospect der weltberuhmten Hollandischen Haupt und Handels-Stadt Amsterdam",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2001621051/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018656155",
+        "http://www.loc.gov/item/2018656155/",
+        "https://search.catalog.loc.gov/instances/262f1c87-7097-5a03-982e-937239966cd3",
+        "http://www.loc.gov/resource/rbc.2019gen56155/",
+        "https://hdl.loc.gov/loc.rbc/General.56155"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "seba, albertus",
+        "united states. bureau of fisheries",
+        "phillipps, thomas",
+        "artedi, peter"
+      ],
+      "date": "1735",
+      "dates": [
+        "1735"
+      ],
+      "description": [
+        "Peter Artedi, known as the \"father of ichthyology,\" was a colleague of (and possible influence on) Linnaeus. Notes made by Artedi on the fish-specimen collection of Albertus Seba, posthumously incorporated into volume 3 of the latter's Locupletissimi rerum naturalium thesauri. Describes the fishes found in Ambon and Suriname, arranged by genus and species. Title from title page. Copied by Rob. Wilh. van Homrigh and given away 1773. Cf. note on verso of front free endpaper. Formerly owned by Sir Thomas Phillilpps (Phillipps MS 8328); received by the Bureau of Fisheries Library on September 13, 1899 (per ink stamp on t.p.). Date of acquisition by LC unknown. Date of production conjectured from year in which Artedi worked with Albertus Seba (1735) and year of donation by van Homrigh (1773). Bound in full tree calf with gilt-tooled ornamental borders and centerpieces; gilt-tooled ornaments on spine; marbled endpapers; all edges gilt. Described in Daniel Merriman, \"A Rare Manuscript Adding to Our Knowledge of the Work of Peter Artedi,\" Copeia, July 8, 1941, pages 64-69."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:11:03.802Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018656155/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen56155:0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen56155:0007/full/pct:12.5/0/default.jpg#h=506&w=396",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen56155:0007/full/pct:25.0/0/default.jpg#h=1013&w=792",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen56155:0007/full/pct:50.0/0/default.jpg#h=2027&w=1584",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen56155:0007/full/pct:100.0/0/default.jpg#h=4055&w=3169"
+      ],
+      "index": 109,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "indonesia",
+        "netherlands",
+        "ambon",
+        "amsterdam",
+        "suriname"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2018656155",
+        "2026-08-17t15:04:25.700000",
+        "http://www.loc.gov/resource/rbc0001.2019gen56155"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 18.470377,
+      "shelf_id": "QL618.15 .A78 1735",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "indonesia",
+        "early works to 1800",
+        "classification",
+        "netherlands",
+        "catalogs and collections",
+        "fishes",
+        "ambon",
+        "amsterdam",
+        "collection catalogs",
+        "ichthyology",
+        "suriname"
+      ],
+      "timestamp": "2026-08-19T09:43:32.790Z",
+      "title": "Manuscriptum ichthyologicum quod Petrus Artedi elaboravit in usum Thesauri Sebani : manuscript",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2018656155/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2001698763/",
+        "http://www.loc.gov/item/2001698763/",
+        "http://www.loc.gov/pictures/item/2001698763/",
+        "https://www.loc.gov/pictures/collection/pgz/item/2001698763/",
+        "http://www.loc.gov/pictures/collection/pgz/item/2001698763/",
+        "https://hdl.loc.gov/loc.pnp/ppmsc.05776",
+        "https://hdl.loc.gov/loc.pnp/ppmsc.05776",
+        "http://www.loc.gov/resource/ppmsc.05776/",
+        "http://lccn.loc.gov/2001698763"
+      ],
+      "campaigns": [],
+      "date": "1890-01-01",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 photomechanical print : photochrom, color."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-04T13:31:11.146Z",
+      "group": [
+        "pgz",
+        "catalog-split-10",
+        "catalog",
+        "photochrom",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001698763/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/05700/05776_150px.jpg#h=111&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/05700/05776t.gif#h=111&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/05700/05776r.jpg#h=472&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/05700/05776v.jpg#h=756&w=1024"
+      ],
+      "index": 110,
+      "language": [
+        "german",
+        "english"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2023-02-21t21:16:24",
+        "http://www.loc.gov/item/2001698763",
+        "http://www.loc.gov/item/12490130",
+        "2001698763"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division",
+        "lot 13423",
+        "photochrom prints"
+      ],
+      "score": 14.519968,
+      "shelf_id": "LOT 13423, no. 017 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "canals",
+        "transportation",
+        "buildings",
+        "netherlands",
+        "amsterdam",
+        "color",
+        "photochrom prints"
+      ],
+      "timestamp": "2023-03-04T13:32:01.234Z",
+      "title": "[Old Z\u00ffds, the Kolk (canal), Amsterdam, Holland]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2001698763/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2021649821/",
+        "http://www.loc.gov/item/2021649821/",
+        "http://www.loc.gov/pictures/item/2021649821/",
+        "https://www.loc.gov/pictures/collection/cph/item/2021649821/",
+        "http://www.loc.gov/pictures/collection/cph/item/2021649821/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.74071",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.74071",
+        "http://www.loc.gov/resource/ppmsca.74071/",
+        "http://lccn.loc.gov/2021649821"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "annenberg foundation",
+        "baan, iwan",
+        "houwert, j.",
+        "suasso de lima de prado, j."
+      ],
+      "date": "2011-01-01",
+      "dates": [
+        "2011"
+      ],
+      "description": [
+        "1 photograph : color inkjet print mounted on aluminum ; sheet 121 x 83 cm"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-14T15:30:07.611Z",
+      "group": [
+        "cph",
+        "catalog-split-03",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021649821/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74000/74071_150px.jpg#h=150&w=105"
+      ],
+      "index": 111,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2022-09-20t15:49:43",
+        "http://www.loc.gov/item/22234735",
+        "sheet",
+        "2021649821"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "lot 15170",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand",
+        "prints and photographs division"
+      ],
+      "score": 14.519968,
+      "shelf_id": "LOT 15170, no. 89 (FM - Crate) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "netherlands",
+        "inkjet prints",
+        "global warming",
+        "amsterdam",
+        "photographic prints",
+        "houseboats",
+        "color"
+      ],
+      "timestamp": "2023-03-14T15:49:31.630Z",
+      "title": "Amsterdam, Netherlands",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2021649821/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/finepr/item/96512293/",
+        "http://www.loc.gov/item/96512293/",
+        "http://www.loc.gov/pictures/item/96512293/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b37672",
+        "http://www.loc.gov/resource/cph.3b37672/",
+        "http://lccn.loc.gov/96512293"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "marin, john"
+      ],
+      "date": "1906-01-01",
+      "description": [
+        "1 print : etching."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T21:32:33.674Z",
+      "group": [
+        "finepr",
+        "catalog-split-05",
+        "catalog",
+        "fine-prints",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/96512293/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b37000/3b37600/3b37672_150px.jpg#h=115&w=150"
+      ],
+      "index": 112,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        52.3730555556,
+        4.9
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "location_str": "",
+      "lonlat": [
+        4.9,
+        52.3730555556
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "96512293",
+        "http://www.loc.gov/item/11676791",
+        "http://www.loc.gov/item/96512293",
+        "2002-11-26t11:12:08"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "fine prints",
+        "catalog",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 14.519968,
+      "shelf_id": "FP - XIX - M337, no. 5 (A size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "netherlands",
+        "bridges",
+        "amsterdam",
+        "etchings"
+      ],
+      "timestamp": "2022-04-27T04:39:06.024Z",
+      "title": "Bridge, Amsterdam",
+      "url": "https://www.loc.gov/item/96512293/"
+    }
+  ],
+  "resource": {
+    "caption": "Page view",
+    "image": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0001t.gif",
+    "pdf": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/2013rosen1431.pdf",
+    "segment_count": 693,
+    "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/"
+  },
+  "resources": [
+    {
+      "caption": "Page view",
+      "image": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0001t.gif",
+      "pdf": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/2013rosen1431.pdf",
+      "segment_count": 693,
+      "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc0001.2013rosen1431/?sp=107"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "descartes, ren\u00e9",
+        "john davis batchelder collection (library of congress)",
+        "elzevir, louis"
+      ],
+      "date": "1644",
+      "dates": [
+        "1644"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:05:00.810Z",
+      "group": [
+        "paprika-rbc",
+        "rbc/rosendgt",
+        "cosmos/catalog",
+        "catalog-split-00",
+        "catalog",
+        "rosenwald-collection",
+        "cosmos-with-carl-sagan-catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc0001.2013rosen1431/?sp=107",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0107q.jpg#h=743&w=600",
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0107r.jpg#h=1796&w=1449",
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2013/2013rosen1431/0107v.jpg#h=3591&w=2898"
+      ],
+      "index": 107,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "netherlands",
+        "amsterdam"
+      ],
+      "location_city": [
+        "amsterdam"
+      ],
+      "location_country": [
+        "netherlands"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "0000000107",
+        "46028327",
+        "2018-10-16t15:53:04",
+        "2026-08-17t16:06:24.300000"
+      ],
+      "number_lccn": [
+        "46028327"
+      ],
+      "number_page": [
+        "0000000107"
+      ],
+      "number_source_modified": [
+        "2018-10-16t15:53:04",
+        "2026-08-17t16:06:24.300000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Des Cartes philosophia"
+      ],
+      "partof": [
+        "catalog",
+        "john davis batchelder collection",
+        "finding our place in the cosmos: from galileo to sagan and beyond",
+        "world digital library",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?sp=107"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc0001.2013rosen1431/"
+      ],
+      "shelf_id": "107",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "netherlands",
+        "philosophy",
+        "amsterdam"
+      ],
+      "timestamp": "2026-08-19T10:57:53.618Z",
+      "title": "Image 107 of Page view ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?sp=107"
+    }
+  ],
+  "timestamp": 1797004502356,
+  "type": "legacyzoom",
+  "viewer_pagination": {
+    "current": 107,
+    "first": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=1",
+    "from": 107,
+    "last": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=109",
+    "next": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=108",
+    "of": 693,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=104"
+      },
+      {
+        "number": 105,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=105"
+      },
+      {
+        "number": 106,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=106"
+      },
+      {
+        "number": 107,
+        "url": null
+      },
+      {
+        "number": 108,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=108"
+      },
+      {
+        "number": 109,
+        "url": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=109"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=106",
+    "results": "107 - 107",
+    "to": 107,
+    "total": 693
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=3&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=2&st=grid",
+    "image": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=5&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=107",
+    "slideshow": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=2&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc0001.2013rosen1431/?fo=json&sp=107&st=text"
+  }
+}

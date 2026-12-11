@@ -1,0 +1,1813 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Valturio, R. &amp; Lessing J. Rosenwald Collection. () <cite>De Re Militari</cite>. [3d Quarter of 15th Cent] [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/2011655085/.",
+    "chicago": "Valturio, Roberto, and  Lessing J. Rosenwald Collection. <cite>De Re Militari</cite>. Manuscript/Mixed Material. https://www.loc.gov/item/2011655085/.",
+    "mla": "Valturio, Roberto, and  Lessing J. Rosenwald Collection. <cite>De Re Militari</cite>. Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2011655085/&gt;."
+  },
+  "item": {
+    "_version_": 1874599996462989312,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2011655085",
+      "http://www.loc.gov/item/2011655085/",
+      "https://search.catalog.loc.gov/instances/1b030cd3-6701-5f83-8b86-debf340cc2e3",
+      "http://www.loc.gov/resource/rbc.2011rosen0007/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0007.1"
+    ],
+    "call_number": [
+      "Rosenwald 7"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Valturio, Roberto, 1405-1475",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "valturio, roberto": "https://www.loc.gov/search/?fa=contributor:valturio,+roberto&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[3d quarter of 15th cent.]"
+    ],
+    "date": "14??",
+    "dates": [
+      {
+        "1400": "https://www.loc.gov/search/?dates=1400/1400&fo=json"
+      }
+    ],
+    "description": [
+      "When this military treatise was completed around 1460, the patron, Sigismondo Pandolfo Malatesta, distributed a number of manuscript copies to rulers such as Louis XI, Francesco Sforza, and Lorenzo de' Medici. Twenty-two handwritten copies survive. In 1472, the book appeared in print in this Latin edition, which was followed in 1483 by an Italian version. The novelty of the publication lay less in the machines portrayed than in the fact that the images of the machines achieved such wide distribution. Leonardo da Vinci knew the Italian edition well and drew inspiration from it for some of his drawings of military technology. The illustrations derive from those in other manuscript copies (probably the work of the architect, medalist, and miniaturist Matteo de' Pasti), yet are more rigorous and correct in their depiction of perspective, space, and human anatomy."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:17:56.734Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2011rosen0007/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/2011655085#catalog-split-01"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-01",
+      "catalog",
+      "main-catalog-split-01"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/2011655085/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:6.25/0/default.jpg#h=291&w=218",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:12.5/0/default.jpg#h=582&w=437",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:25.0/0/default.jpg#h=1164&w=875",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:50.0/0/default.jpg#h=2328&w=1750",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:100.0/0/default.jpg#h=4657&w=3500"
+    ],
+    "index": 269,
+    "item": {
+      "call_number": [
+        "Rosenwald 7"
+      ],
+      "contributors": [
+        "Valturio, Roberto, 1405-1475",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[3d quarter of 15th cent.]"
+      ],
+      "date": "14uu",
+      "format": [
+        "manuscript"
+      ],
+      "language": [
+        "lat"
+      ],
+      "medium": [
+        "[208 l.] illus. 30 cm."
+      ],
+      "notes": [
+        "Manuscript on paper.",
+        "Signatures (with catchwords at end of each): [4] leaves (on vellum) [a\u00b9\u2070], b\u00b9\u2070\u207a\u00b3 (first and last leaves on vellum), c-f\u00b9\u2070, g\u00b9\u2070\u207a\u00b2, h-p\u00b9\u2070, q\u00b9\u2070\u207a\u00b2 (second and eleventh leaves on vellum), r-t\u00b9\u2070, v\u2078.",
+        "Semi-Gothic script with marginal corrections in roman.",
+        "Headings in red. Sepia drawings. The colored drawing of a youth in an orchard on leaf [169b] has no connection with the text.",
+        "Leaf [Ia]: LENCHVS & INDEX Rerum Militarium; leaf [4b]: AD. MAGNANIMVM ET. ILLVSTREM. HEROA, SIGISMVNDVM. PANDVL. MALATESTAM ... ROBERTI. VALTVRRII. REI. MILITARIS. LIBRORVM. PREFATIO: leaf [206a]: [et] currentem. ut. aiut ad cursum assidue prouocasti.",
+        "Radakiewicz, T. The editio princeps of R. Valturio's De re militari (In Maso Finiguerra, 18-19 (1940), p. 15-82).",
+        "Library of Congress. Lessing J. Rosenwald collection, 7",
+        "Ricci, S. de. Census of medieval and Renaissance manuscripts in the United States and Canada, v. 2, p. 1848, no. 14",
+        "Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 158",
+        "Library of Congress. Rosenwald Collection (1954), 5",
+        "Walters Art Gallery. Illuminated books (1949) no. 184",
+        "Also available in digital form on the Library of Congress Web site.",
+        "Input from Rosenwald catalog; td12 2011-09-28",
+        "Formerly identified as Rosenwald ms. no. 13",
+        "LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "subjects": [
+        "Military art and science--Early works to 1800",
+        "[North Italy.]"
+      ],
+      "summary": [
+        "When this military treatise was completed around 1460, the patron, Sigismondo Pandolfo Malatesta, distributed a number of manuscript copies to rulers such as Louis XI, Francesco Sforza, and Lorenzo de' Medici. Twenty-two handwritten copies survive. In 1472, the book appeared in print in this Latin edition, which was followed in 1483 by an Italian version.",
+        "The novelty of the publication lay less in the machines portrayed than in the fact that the images of the machines achieved such wide distribution. Leonardo da Vinci knew the Italian edition well and drew inspiration from it for some of his drawings of military technology.",
+        "The illustrations derive from those in other manuscript copies (probably the work of the architect, medalist, and miniaturist Matteo de' Pasti), yet are more rigorous and correct in their depiction of perspective, space, and human anatomy."
+      ],
+      "title": "De re militari"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2011655085",
+    "location": [
+      "[north italy.]"
+    ],
+    "location_country": [
+      "[north italy.]"
+    ],
+    "locations": [
+      {
+        "[north italy.]": "https://www.loc.gov/search/?fa=location:%5Bnorth+italy.%5D&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "[north italy.]": "https://www.loc.gov/search/?fa=location_country:%5Bnorth+italy.%5D&fo=json"
+      }
+    ],
+    "medium": [
+      "[208 l.] illus. 30 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Manuscript on paper.",
+      "Signatures (with catchwords at end of each): [4] leaves (on vellum) [a\u00b9\u2070], b\u00b9\u2070\u207a\u00b3 (first and last leaves on vellum), c-f\u00b9\u2070, g\u00b9\u2070\u207a\u00b2, h-p\u00b9\u2070, q\u00b9\u2070\u207a\u00b2 (second and eleventh leaves on vellum), r-t\u00b9\u2070, v\u2078.",
+      "Semi-Gothic script with marginal corrections in roman.",
+      "Headings in red. Sepia drawings. The colored drawing of a youth in an orchard on leaf [169b] has no connection with the text.",
+      "Leaf [Ia]: LENCHVS & INDEX Rerum Militarium; leaf [4b]: AD. MAGNANIMVM ET. ILLVSTREM. HEROA, SIGISMVNDVM. PANDVL. MALATESTAM ... ROBERTI. VALTVRRII. REI. MILITARIS. LIBRORVM. PREFATIO: leaf [206a]: [et] currentem. ut. aiut ad cursum assidue prouocasti.",
+      "Radakiewicz, T. The editio princeps of R. Valturio's De re militari (In Maso Finiguerra, 18-19 (1940), p. 15-82).",
+      "Library of Congress. Lessing J. Rosenwald collection, 7",
+      "Ricci, S. de. Census of medieval and Renaissance manuscripts in the United States and Canada, v. 2, p. 1848, no. 14",
+      "Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 158",
+      "Library of Congress. Rosenwald Collection (1954), 5",
+      "Walters Art Gallery. Illuminated books (1949) no. 184",
+      "Input from Rosenwald catalog; td12 2011-09-28",
+      "Formerly identified as Rosenwald ms. no. 13",
+      "LAC ddw 2023-03-14 update (1 card)"
+    ],
+    "number": [
+      "2011655085",
+      "http://www.loc.gov/resource/rbc0001.2011rosen0007",
+      "2026-08-24t17:27:04.200000"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2011rosen0007"
+    ],
+    "number_lccn": [
+      "2011655085"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:04.200000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2011655085/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2011655085/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2011655085/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 448,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2011rosen0007/2011rosen0007.pdf",
+        "representative_index": 18,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "Rosenwald 7",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "[north italy.]",
+      "military art and science",
+      "early works to 1800"
+    ],
+    "subject_headings": [
+      "Military art and science--Early works to 1800",
+      "[North Italy.]"
+    ],
+    "subjects": [
+      {
+        "[north italy.]": "https://www.loc.gov/search/?fa=subject:%5Bnorth+italy.%5D&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "military art and science": "https://www.loc.gov/search/?fa=subject:military+art+and+science&fo=json"
+      }
+    ],
+    "summary": [
+      "When this military treatise was completed around 1460, the patron, Sigismondo Pandolfo Malatesta, distributed a number of manuscript copies to rulers such as Louis XI, Francesco Sforza, and Lorenzo de' Medici. Twenty-two handwritten copies survive. In 1472, the book appeared in print in this Latin edition, which was followed in 1483 by an Italian version.",
+      "The novelty of the publication lay less in the machines portrayed than in the fact that the images of the machines achieved such wide distribution. Leonardo da Vinci knew the Italian edition well and drew inspiration from it for some of his drawings of military technology.",
+      "The illustrations derive from those in other manuscript copies (probably the work of the architect, medalist, and miniaturist Matteo de' Pasti), yet are more rigorous and correct in their depiction of perspective, space, and human anatomy."
+    ],
+    "timestamp": "2026-08-26T15:24:29.956Z",
+    "title": "De re militari",
+    "type": [
+      "manuscript"
+    ],
+    "url": "https://www.loc.gov/item/2011655085/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2011655080",
+        "http://www.loc.gov/item/2011655080/",
+        "https://search.catalog.loc.gov/instances/8f4ae90e-8ce1-53f4-b9fa-787ccc623a33",
+        "http://www.loc.gov/resource/rbc.2011rosen0006/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0006.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "franck, peter",
+        "lessing j. rosenwald collection (library of congress)",
+        "valturio, roberto"
+      ],
+      "date": "14??",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "Manuscript on paper. Signatures (with catchwords at end of each): [a-s\u00b9\u2070, t\u00b2\u207a]. Humanistic script. Illuminated initials; headings in red; sepia drawings colored in part. Leaves [106]-[107] and a few leaves at end wanting. Leaf [Ia]: ELENCHVS ET INDEX RER[um] militarium; leaf [4a]: Ad MAGNANIMVM ET ILLVSTREM HEROA SIGISMVNDVM PANDVLFVM MALATESTAM ... ROBERTI VALTVRRII REI MILITARIS VOLVMINVM PREFATIO; leaf [181b]: (book 12, last chapter): plurima denq[ue] sacror[um] ethnicor[um]q[ue] libror[um] ac oium optimar[um] atrium ... Early inscription on leaf [Ia]: Fris Antonini Lopij Politiani; on same leaf, old classification mark: V.H. 7.; coat of arms on leaf [4a], representing a white tower on a blue shield with the letter R on the left (Valturio's device?). Radakiewicz, T. The editio princeps of R. Valturio's De re militari (In Maso Finiguerra, 18-19 (1940), p. 15-82). Library of Congress. Lessing J. Rosenwald collection, 6 Ricci, S. de. Census of medieval and Renaissance manuscripts in the United States and Canada v. 2, p. 1848, no. 12 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 157 Library of Congress. Rosenwald Collection (1954), 6 Also available in digital form on the Library of Congress Web site. LC copy Binder's ticket on end leaf of Peter Franck, Hand Bookbinder, signed and dated August 7, 1945. Input from Rosenwald catalog; td12 2011-09-28 Formerly identified as Rosenwald ms. no. 14 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:14:19.354Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2011655080/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:6.25/0/default.jpg#h=332&w=233",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:12.5/0/default.jpg#h=664&w=466",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:25.0/0/default.jpg#h=1329&w=932",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:50.0/0/default.jpg#h=2659&w=1865",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:100.0/0/default.jpg#h=5319&w=3730"
+      ],
+      "index": 269,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "[italy]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2011rosen0006",
+        "2011655080",
+        "2026-08-24t17:27:03.400000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 21.219862,
+      "shelf_id": "Rosenwald 6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military art and science",
+        "early works to 1800",
+        "[italy]"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "De re militari",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2011655080/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059220",
+        "http://www.loc.gov/item/65059220/",
+        "https://search.catalog.loc.gov/instances/26575b85-3117-59de-a783-1dd607318f65",
+        "http://www.loc.gov/resource/rbc.2021rosen1315/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1315"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "schmidt, johann baptista",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1621",
+      "dates": [
+        "1621"
+      ],
+      "description": [
+        "MS. on vellum executed in black ink and gold, with arabesque border on t.p., and arabesque initials throughout. Library of Congress. Lessing J. Rosenwald collection, 1315 Also available in digital form on the Library of Congress Web site. LC copy: Contemporary binding with gilt-tooled border and medallion in center, with title: Kunst Buch, dated 1621. LAC knj 2019-04-19 update (1 card) LAC rwp 2019-04-25 review LAC ddw 2022-02-02 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:45.627Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059220/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1315:0010/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1315:0010/full/pct:6.25/0/default.jpg#h=206&w=299",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1315:0010/full/pct:12.5/0/default.jpg#h=412&w=599",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1315:0010/full/pct:25.0/0/default.jpg#h=824&w=1199",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1315:0010/full/pct:50.0/0/default.jpg#h=1648&w=2399",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1315:0010/full/pct:100.0/0/default.jpg#h=3296&w=4799"
+      ],
+      "index": 270,
+      "language": [
+        "german"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "65059220",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1315",
+        "2026-08-24t13:45:51.300000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Kunst Buch"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 11.101648,
+      "shelf_id": "Z43 .S37",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "penmanship"
+      ],
+      "timestamp": "2026-08-26T16:17:57.099Z",
+      "title": "Kurtze F\u00fcrweisung der gebreuchlichsten deutsch. und lateinischen schriffte[n]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/65059220/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021657774",
+        "http://www.loc.gov/item/2021657774/",
+        "https://search.catalog.loc.gov/instances/3c6fb874-30e0-5f03-9c82-1381efd34953",
+        "http://www.loc.gov/resource/rbc.2021rosen1551/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1551"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "levis, howard coppuck",
+        "wellesley, francis",
+        "fane, mildmay",
+        "lessing j. rosenwald collection (library of congress)",
+        "norgate, edward"
+      ],
+      "date": "1600",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        "Manuscript. Described in M. Hardie's introduction to his edition of Norgate's Miniatura, Oxford, 1919, p. xxii. Library of Congress. Lessing J. Rosenwald collection, 1551 LC copy: Provenance: Mildmay Fane, Earl of Westmorland? (his coat of arms, perhaps from original cover, mounted on modern binding), Francis Wellesley, Howard C. Levis (bookplate). LAC ddw 2022-03-07 no edits (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:17:13.163Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021657774/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1551:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1551:0012/full/pct:12.5/0/default.jpg#h=467&w=338",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1551:0012/full/pct:25.0/0/default.jpg#h=935&w=676",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1551:0012/full/pct:50.0/0/default.jpg#h=1870&w=1353",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1551:0012/full/pct:100.0/0/default.jpg#h=3741&w=2706"
+      ],
+      "index": 271,
+      "language": [
+        "latin"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t13:45:56.300000",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1551",
+        "2021657774"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 11.101648,
+      "shelf_id": "Rosenwald ms. no. 24",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "miniature painting"
+      ],
+      "timestamp": "2026-08-26T16:31:25.961Z",
+      "title": "An exact and compendious discourse concerning the arte of miniatura or limning, the names, nature and properties of the collo:\u2078, the order to be obserued in the preparing and vseing them both for pictures by the life, landscape and histories",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2021657774/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50047854",
+        "http://www.loc.gov/item/50047854/",
+        "https://search.catalog.loc.gov/instances/5d530c7f-e7e5-5a90-b7b3-c9ddf5d0be26",
+        "http://www.loc.gov/resource/rbc.2021rosen1607/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1607"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "levis, howard coppuck",
+        "lessing j. rosenwald collection (library of congress)",
+        "bosse, abraham"
+      ],
+      "date": "1700",
+      "dates": [
+        "1700"
+      ],
+      "description": [
+        "Manuscript copy. Written in 17th- or early-18th century hand, of the most important part of Bosse's work, with watercolor copies of 4 of the plates. Cf. H.C. Levis, A descriptive bibliography of the important books in the English langauge relating to the art & history of engraving and the collecting of prints. London, 1912. Library of Congress. Lessing J. Rosenwald collection, 1607 Also available in digital form on the Library of Congress Web site. LC copy has bookplate of Howard C. Levis. LC copy formerly marked: Rosenwald ms. no. 21 LAC ddw 2022-03-09 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-16T13:13:11.344Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50047854/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1607:0010/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1607:0010/full/pct:12.5/0/default.jpg#h=416&w=297",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1607:0010/full/pct:25.0/0/default.jpg#h=833&w=595",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1607:0010/full/pct:50.0/0/default.jpg#h=1666&w=1190",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1607:0010/full/pct:100.0/0/default.jpg#h=3332&w=2380"
+      ],
+      "index": 272,
+      "language": [
+        "french"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen1607",
+        "2026-09-14t16:29:56.900000",
+        "50047854"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "russian state library",
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection"
+      ],
+      "score": 11.101648,
+      "shelf_id": "NE1760 .B73 1700",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "etching",
+        "printing",
+        "engraving",
+        "early works to 1800",
+        "technique"
+      ],
+      "timestamp": "2026-09-16T13:23:05.665Z",
+      "title": "Trait\u00e9 des manieres de grauer en taille douce sur l'airin par le moyen des eaues fortes et des vernix durs et mols : manuscript",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/50047854/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/74206953",
+        "http://www.loc.gov/item/74206953/",
+        "https://search.catalog.loc.gov/instances/65021c7f-2ce0-5708-b42e-41f017ff3264",
+        "http://www.loc.gov/resource/rbc.2023rosen0015/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0015"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "catholic church"
+      ],
+      "date": "1500",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "Ms. Written and decorated in central France in the 1st half of the 16th cent. For detailed description see Medieval and renaissance manuscript books in the Library of Congress, by Svato Schutzner. Library of Congress. Lessing J. Rosenwald collection, 15 Schutzner, S. Medieval and Renaissance manuscript books in the Library of Congress, 54 Also available in digital form on the Library of Congress Web site. In Latin. 16th-cent. additions in French (leaves 173-181). LC copy: Gift of Lessing J. Rosenwald. Former owners: Mrs. Philip S. Collins; James S. Collins. Form AACR2: vj46 12-04-91 Formerly identified as Rosenwald ms. no. 33 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:40:56.997Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-04",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/74206953/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:12.5/0/default.jpg#h=309&w=200",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:25.0/0/default.jpg#h=619&w=400",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:50.0/0/default.jpg#h=1239&w=801",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:100.0/0/default.jpg#h=2478&w=1602"
+      ],
+      "index": 273,
+      "language": [
+        "french",
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-09-18t11:22:42.100000",
+        "http://www.loc.gov/resource/rbc0001.2023rosen0015",
+        "74206953"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 11.101648,
+      "shelf_id": "BX2080 .A2 1500c Rosenwald 15",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "illumination of books and manuscripts, french",
+        "prayers",
+        "washington (d.c.)",
+        "devotional literature",
+        "early works to 1800",
+        "catholic church",
+        "books of hours",
+        "prayers and devotions"
+      ],
+      "timestamp": "2026-10-07T13:01:44.670Z",
+      "title": "[Book of hours]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/74206953/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/95125943",
+        "http://www.loc.gov/item/95125943/",
+        "https://search.catalog.loc.gov/instances/731dbb76-75b7-5fe7-af30-cc57f6c03024",
+        "http://www.loc.gov/resource/law.95125943/",
+        "https://hdl.loc.gov/loc.law/llscd.95125943"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bonet, honor\u00e9"
+      ],
+      "date": "1400",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "Differs from other mss. in having only 17 chapters in book 2 and 137 in book 4; numerous variant readings. Ms. One large col. ill. on leaf 7a; coat of arms on leaf 1a; decorative frames on leaves 1a, 7a; illuminated initials; rubricated. Prefatory text (leaf 1a) begins: Ce liure est deuise en quatre parties ... Text of the work begins (leaf 7a): La saincte couronne de france, en laquelle aujourd'huy ... Title from explicit. Written, probably in France, all by one professional scribe; the script is a French-style formal cursive (36 long lines). Dobbs & Haun. Law Library of LC, p. 42 Ricci, S. de. Medieval and Renaissance mss. (suppl.), p. 112, B 6 Purchased from H.P. Kraus in 1945 (LL 5952D1). Former owners: Mellon(?) Preudomme (i.e. Preudhomme ?) (inscribed, ca. 1780?); Signor Santorio, of Venice (Bibliotheca Santoriana sale, London, 1791). Cataloged as manuscript. vj04 13mar95 Old shelf mark: LAW <Office MS .B6>"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-22T11:32:07.532Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-06",
+        "catalog",
+        "ll/scd",
+        "main-catalog-split-06",
+        "law-scan-on-demand"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/95125943/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:95125943:0019/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:95125943:0019/full/pct:6.25/0/default.jpg#h=501&w=346",
+        "https://tile.loc.gov/image-services/iiif/public:law:95125943:0019/full/pct:12.5/0/default.jpg#h=1002&w=693",
+        "https://tile.loc.gov/image-services/iiif/public:law:95125943:0019/full/pct:25.0/0/default.jpg#h=2004&w=1387",
+        "https://tile.loc.gov/image-services/iiif/public:law:95125943:0019/full/pct:50.0/0/default.jpg#h=4008&w=2775",
+        "https://tile.loc.gov/image-services/iiif/public:law:95125943:0019/full/pct:100.0/0/default.jpg#h=8016&w=5551"
+      ],
+      "index": 274,
+      "language": [
+        "french, middle (ca.1400-1600)"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-09-23t18:21:13.500000",
+        "95125943"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Arbre de douleur",
+        "Larbre de douleur"
+      ],
+      "partof": [
+        "law library medieval and renaissance manuscript books to 1600",
+        "law library of congress",
+        "catalog"
+      ],
+      "score": 9.676638,
+      "shelf_id": "U101 .B68 1400z",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "manuscripts, french",
+        "military ethics",
+        "washington (d.c.)",
+        "military art and science",
+        "early works to 1800",
+        "chivalry",
+        "honor"
+      ],
+      "timestamp": "2026-10-22T11:58:29.503Z",
+      "title": "Larbre des batailles : autreme[n]t dit Larbre de douleur",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/95125943/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-01",
+      "catalog",
+      "main-catalog-split-01",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-04",
+      "rbc/scd",
+      "main-catalog-split-04",
+      "rare-book-scan-on-demand-new",
+      "paprika-law",
+      "catalog-split-06",
+      "ll/scd",
+      "main-catalog-split-06",
+      "law-scan-on-demand",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-05",
+      "main-catalog-split-05"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2011rosen0007",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.0906970500946045,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2011rosen0007/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=269",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "269"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=269",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 269,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796988210.958326,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4728",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0269.jp2",
+      "segment_title": "",
+      "size": 2736696,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2011rosen0007/0269.jp2",
+      "width": "3863"
+    },
+    {
+      "height": 4728,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:100.0/0/default.jpg",
+      "width": 3863
+    },
+    {
+      "height": 2364,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:50.0/0/default.jpg",
+      "width": 1931
+    },
+    {
+      "height": 1182,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:25.0/0/default.jpg",
+      "width": 965
+    },
+    {
+      "height": 591,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:12.5/0/default.jpg",
+      "width": 482
+    },
+    {
+      "height": 295,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:6.25/0/default.jpg",
+      "width": 241
+    }
+  ],
+  "pagination": {
+    "current": 269,
+    "first": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=1",
+    "from": 269,
+    "last": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=271",
+    "next": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=270",
+    "of": 448,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=266"
+      },
+      {
+        "number": 267,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=267"
+      },
+      {
+        "number": 268,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=268"
+      },
+      {
+        "number": 269,
+        "url": null
+      },
+      {
+        "number": 270,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=270"
+      },
+      {
+        "number": 271,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=271"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=268",
+    "results": "269 - 269",
+    "to": 269,
+    "total": 448
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48038638",
+        "http://www.loc.gov/item/48038638/",
+        "https://search.catalog.loc.gov/instances/cc3fbb8d-adbf-597e-b187-2dda0e23da54",
+        "http://www.loc.gov/resource/rbc.2021rosen1004/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1004"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wechel, chrestien",
+        "lessing j. rosenwald collection (library of congress)",
+        "valturio, roberto"
+      ],
+      "date": "1532",
+      "dates": [
+        "1532"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 1004 Also available in digital form on the Library of Congress Web site. LC copy: Bound in contemporary blind stamped calf. LAC knj 2019-03-19 update (1 card) LAC ddw 2022-08-17 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:13:33.302Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48038638/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1004:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1004:0006/full/pct:6.25/0/default.jpg#h=341&w=235",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1004:0006/full/pct:12.5/0/default.jpg#h=682&w=470",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1004:0006/full/pct:25.0/0/default.jpg#h=1365&w=941",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1004:0006/full/pct:50.0/0/default.jpg#h=2731&w=1882",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1004:0006/full/pct:100.0/0/default.jpg#h=5463&w=3765"
+      ],
+      "index": 269,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2026-08-24t13:45:54.400000",
+        "48038638",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1004"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "En tibi lector Robertum Valturium"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 21.219862,
+      "shelf_id": "U101 .V25",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "france",
+        "military art and science",
+        "early works to 1800",
+        "paris"
+      ],
+      "timestamp": "2026-08-26T15:50:34.214Z",
+      "title": "En tibi lector Robertvm Valtvrivm ... De re militari libris XII mult\u00f2 emaculatius, ac picturis, qu\u00e6 plurim\u00e6 in eo sunt, elegantioribus expressum, qu\u00e0m cum Veron\u00e6 ... anno M.CCCCLXXXIII inuulgaretur",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48038638/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48037223",
+        "http://www.loc.gov/item/48037223/",
+        "https://search.catalog.loc.gov/instances/80a91017-ac49-52d4-aa55-97445f12b1e2",
+        "http://www.loc.gov/resource/rbc.2021rosen0218/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0218"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "giovanni",
+        "valturio, roberto"
+      ],
+      "date": "1472",
+      "dates": [
+        "1472"
+      ],
+      "description": [
+        "LC copy 1 deaccessioned Mar. 6, 1987. Library of Congress. Lessing J. Rosenwald collection, 218 Goff, F.R. Incunabula in American libraries, V-88 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 15847 Catalogue of books printed in the XVth century now in the British Museum, VII, p. 948 (IB.30706) Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:09:26.706Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48037223/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0218:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0218:0008/full/pct:6.25/0/default.jpg#h=351&w=253",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0218:0008/full/pct:12.5/0/default.jpg#h=702&w=507",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0218:0008/full/pct:25.0/0/default.jpg#h=1404&w=1015",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0218:0008/full/pct:50.0/0/default.jpg#h=2809&w=2031",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0218:0008/full/pct:100.0/0/default.jpg#h=5618&w=4062"
+      ],
+      "index": 270,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "verona",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0218",
+        "2026-08-24t13:45:52.700000",
+        "48037223"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 21.219862,
+      "shelf_id": "Incun. 1472 .V21 Incun. 1472 .V21 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military art and science",
+        "early works to 1800",
+        "verona",
+        "incunabula",
+        "italy"
+      ],
+      "timestamp": "2026-08-26T15:47:21.626Z",
+      "title": "De re militari",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48037223/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48037220",
+        "http://www.loc.gov/item/48037220/",
+        "https://search.catalog.loc.gov/instances/0cd92cc3-383e-5b8e-b341-bc25e2ab4402",
+        "http://www.loc.gov/resource/rbc.2019rosen0236/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0236"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bonini, bonino",
+        "valturio, roberto",
+        "ramusio, paolo",
+        "lessing j. rosenwald collection (library of congress)",
+        "pol, nicolaus"
+      ],
+      "date": "1483",
+      "dates": [
+        "1483"
+      ],
+      "description": [
+        "Edited by Paolo Ramusio. LC copy: marginalia; inscription inside upper cover: Nicolaus Pol Doctor, 1494. Old blind-stamped brown calf over boards; clasps broken. Library of Congress. Lessing J. Rosenwald collection, 236 Goff, F.R. Incunabula in American libraries, V-89 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 15848 Catalogue of books printed in the XVth century now in the British Museum, VII, p. 952 (IB.30746) Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:07:26.088Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48037220/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0236:0002/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0236:0002/full/pct:6.25/0/default.jpg#h=333&w=227",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0236:0002/full/pct:12.5/0/default.jpg#h=666&w=454",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0236:0002/full/pct:25.0/0/default.jpg#h=1332&w=908",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0236:0002/full/pct:50.0/0/default.jpg#h=2664&w=1816",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0236:0002/full/pct:100.0/0/default.jpg#h=5329&w=3632"
+      ],
+      "index": 271,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "verona",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:01.800000",
+        "48037220",
+        "http://www.loc.gov/resource/rbc0001.2019rosen0236"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 21.219862,
+      "shelf_id": "Incun. 1483 .V3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military art and science",
+        "early works to 1800",
+        "verona",
+        "incunabula",
+        "italy"
+      ],
+      "timestamp": "2026-08-26T15:41:40.244Z",
+      "title": "De re militari",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48037220/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49036430",
+        "http://www.loc.gov/item/49036430/",
+        "https://search.catalog.loc.gov/instances/dcca025d-5d9d-584e-a63c-2ce31a36ddd0",
+        "http://www.loc.gov/resource/rbc.2006rosen0570/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0570"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "holford, george lindsay",
+        "lessing j. rosenwald collection (library of congress)",
+        "bonet, honor\u00e9",
+        "caxton, william",
+        "christine"
+      ],
+      "date": "1489",
+      "dates": [
+        "1489"
+      ],
+      "description": [
+        "This book on the proper mode of conduct for a knight was written in French in around 1410 by Christine de Pisan, Europe's first prolific and respected female author. It was translated into English and printed by William Caxton (1422?-91) in 1489 at the behest of Henry VII, who wished to make it available to English soldiers. The book contained not only rules of conduct, such as how a victorious knight should treat a prisoner of war, but also practical information that Pisan had gleaned from several classical texts, such as how to choose the best site to pitch one's tent and how to prevent one's castle from falling under siege. Caxton was the first English printer. He translated from French many of the works that he printed, often adding prologues or epilogues, demonstrating his erudition as well as his skill as a printer. This work is an example of an incunabulum, a term from the Latin meaning 'from the cradle' that is used by librarians and bibliophiles to refer to books printed in Europe before 1501. World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:06.274Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49036430/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0570:0002/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0570:0002/full/pct:12.5/0/default.jpg#h=421&w=303",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0570:0002/full/pct:25.0/0/default.jpg#h=842&w=607",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0570:0002/full/pct:50.0/0/default.jpg#h=1685&w=1214",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0570:0002/full/pct:100.0/0/default.jpg#h=3371&w=2429"
+      ],
+      "index": 272,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "london",
+        "england"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "49036430",
+        "http://www.loc.gov/resource/rbc0001.2006rosen0570",
+        "2026-08-24t17:27:02.200000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Fayt of armes and of chyualrye"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "world digital library"
+      ],
+      "score": 15.809096,
+      "shelf_id": "Incun. 1489 .P554",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military art and science",
+        "early works to 1800",
+        "incunabula",
+        "england",
+        "london"
+      ],
+      "timestamp": "2026-08-26T15:21:49.649Z",
+      "title": "Boke of the fayt of armes and of chyualrye",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49036430/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49036429",
+        "http://www.loc.gov/item/49036429/",
+        "https://search.catalog.loc.gov/instances/2a138995-da7c-5ccb-bf1a-f3770b3afa13",
+        "http://www.loc.gov/resource/rbc.2014rosen0061/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0061.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "vegetius renatus, flavius",
+        "goetz, nicolaus"
+      ],
+      "date": "1475",
+      "dates": [
+        "1475"
+      ],
+      "description": [
+        "LC copy rubricated throughout. Has embossed armorial bookplate on front flyleaf depicting three sickles on a red field and a crest of two swans drinking from a goblet, with the number 58 in ms. Library of Congress. Lessing J. Rosenwald collection, 61 Goff, F.R. Incunabula in American libraries, V-106 Hain, L. Repertorium bibliographicum, 15911 Polain, M.-L. Catalogue des livres imprim\u00e9s au quinzi\u00e8me si\u00e8cle des biblioth\u00e8ques de Belgique, 3911 Polain, M.-L. Catalogue des livres imprim\u00e9s au quinzi\u00e8me si\u00e8cle des biblioth\u00e8ques de Belgique, (Voulli\u00e9me Suppl.) 1201 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:10:06.482Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49036429/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0061:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0061:0008/full/pct:6.25/0/default.jpg#h=292&w=205",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0061:0008/full/pct:12.5/0/default.jpg#h=585&w=411",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0061:0008/full/pct:25.0/0/default.jpg#h=1170&w=823",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0061:0008/full/pct:50.0/0/default.jpg#h=2341&w=1647",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0061:0008/full/pct:100.0/0/default.jpg#h=4682&w=3294"
+      ],
+      "index": 273,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany",
+        "cologne"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:03.100000",
+        "http://www.loc.gov/resource/rbc0001.2014rosen0061",
+        "49036429"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 15.809096,
+      "shelf_id": "Incun. X .V37",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "cologne",
+        "germany",
+        "military art and science",
+        "early works to 1800",
+        "incunabula"
+      ],
+      "timestamp": "2026-08-26T15:32:02.163Z",
+      "title": "De re militari",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49036429/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48037222",
+        "http://www.loc.gov/item/48037222/",
+        "https://search.catalog.loc.gov/instances/7843ded3-f2ae-5e51-868e-2ded646360a1",
+        "http://www.loc.gov/resource/rbc.2014rosen0062/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0062.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wiener, johann",
+        "lessing j. rosenwald collection (library of congress)",
+        "vegetius renatus, flavius",
+        "hohenwang, ludwig"
+      ],
+      "date": "1475",
+      "dates": [
+        "1475"
+      ],
+      "description": [
+        "Translated by Ludwig Hohenwang. Found with and without the woodcut on leaf [109b]. LC copy without the woodcut on leaf [109b]. Drawings and ms. notes on last 2 leaves. Old blind-stamped pigskin over boards, clasps wanting. Library of Congress. Lessing J. Rosenwald collection, 62 Goff, F.R. Incunabula in American libraries, V-108 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 15916 Catalogue of books printed in the XVth century now in the British Museum, II, p. 357 (IB.6119) Klebs, A.C. Incunabula scientifica et medica, 1020.1 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:46.508Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48037222/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0062:0003/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0062:0003/full/pct:6.25/0/default.jpg#h=279&w=210",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0062:0003/full/pct:12.5/0/default.jpg#h=559&w=420",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0062:0003/full/pct:25.0/0/default.jpg#h=1118&w=841",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0062:0003/full/pct:50.0/0/default.jpg#h=2237&w=1682",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2014rosen0062:0003/full/pct:100.0/0/default.jpg#h=4475&w=3365"
+      ],
+      "index": 274,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany",
+        "augsburg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:04.500000",
+        "48037222",
+        "http://www.loc.gov/resource/rbc0001.2014rosen0062"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 15.809096,
+      "shelf_id": "Incun. X .V4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "germany",
+        "military art and science",
+        "early works to 1800",
+        "incunabula",
+        "augsburg"
+      ],
+      "timestamp": "2026-08-26T15:32:02.163Z",
+      "title": "Des durchleichtigen wolgebornen Grauen Flauii Vegecii Renati kurcze Red von der Ritterschafft",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48037222/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2011rosen0007"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2011rosen0007/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2011rosen0007",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2011rosen0007/2011rosen0007.pdf",
+    "representative_index": 18,
+    "segment_count": 448,
+    "url": "https://www.loc.gov/resource/rbc.2011rosen0007/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2011rosen0007"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2011rosen0007/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2011rosen0007",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2011rosen0007/2011rosen0007.pdf",
+      "representative_index": 18,
+      "segment_count": 448,
+      "url": "https://www.loc.gov/resource/rbc.2011rosen0007/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2011rosen0007/?sp=269"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "valturio, roberto"
+      ],
+      "date": "14??",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:17:56.734Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2011rosen0007/?sp=269",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:6.25/0/default.jpg#h=295&w=241",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:12.5/0/default.jpg#h=591&w=482",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:25.0/0/default.jpg#h=1182&w=965",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:50.0/0/default.jpg#h=2364&w=1931",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0269/full/pct:100.0/0/default.jpg#h=4728&w=3863"
+      ],
+      "index": 269,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "[north italy.]"
+      ],
+      "location_country": [
+        "[north italy.]"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2011655085",
+        "0000000269",
+        "2026-08-24t17:27:04.200000"
+      ],
+      "number_lccn": [
+        "2011655085"
+      ],
+      "number_page": [
+        "0000000269"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:04.200000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?sp=269"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2011rosen0007/"
+      ],
+      "shelf_id": "269",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "[north italy.]",
+        "military art and science",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-08-26T15:24:28.366Z",
+      "title": "Image 269 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?sp=269"
+    }
+  ],
+  "timestamp": 1796988212049,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 269,
+    "first": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=1",
+    "from": 269,
+    "last": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=271",
+    "next": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=270",
+    "of": 448,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=266"
+      },
+      {
+        "number": 267,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=267"
+      },
+      {
+        "number": 268,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=268"
+      },
+      {
+        "number": 269,
+        "url": null
+      },
+      {
+        "number": 270,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=270"
+      },
+      {
+        "number": 271,
+        "url": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=271"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=268",
+    "results": "269 - 269",
+    "to": 269,
+    "total": 448
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=7&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=3&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=11&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=269",
+    "slideshow": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=3&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2011rosen0007/?fo=json&sp=269&st=text"
+  }
+}

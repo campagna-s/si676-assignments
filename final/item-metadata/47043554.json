@@ -1,0 +1,1862 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.514303,
+      "title": "Aesop\u2019s Fables at the Library of Congress",
+      "url": "https://blogs.loc.gov/international-collections/2017/04/aesops-fables-at-the-library-of-congress/"
+    },
+    {
+      "score": 7.514303,
+      "title": "Souvenirs from a Visit to Online International Treasures at the Library of Congress",
+      "url": "https://blogs.loc.gov/international-collections/2020/04/souvenirs-from-a-visit-to-online-international-treasures-at-the-library-of-congress/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Aesop, Anonymus Neveleti, Rinuccio, D. &amp; Lessing J. Rosenwald Collection. (1485) <cite>Vita et Aesopus moralisatus</cite>. Del Tuppo, F [Naples: Germani fidelissimi for Francesco del Tuppo, 13 Feb] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/47043554/.",
+    "chicago": "Aesop,  Anonymus Neveleti, D'Arezzo Rinuccio, and  Lessing J. Rosenwald Collection. <cite>Vita et Aesopus moralisatus</cite>. Del Tuppo, Francesco, 1443 Or [Naples: Germani fidelissimi for Francesco del Tuppo, 13 Feb, 1485] Pdf. https://www.loc.gov/item/47043554/.",
+    "mla": "Aesop, et al. <cite>Vita et Aesopus moralisatus</cite>. Del Tuppo, Francesco, 1443 Or [Naples: Germani fidelissimi for Francesco del Tuppo, 13 Feb, 1485] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/47043554/&gt;."
+  },
+  "item": {
+    "_version_": 1874599841077657600,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/47043554",
+      "http://www.loc.gov/item/47043554/",
+      "https://search.catalog.loc.gov/instances/4320fa15-f8ff-578f-b4b1-a96457f90a9d",
+      "http://www.loc.gov/resource/rbc.2007rosen0242/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0242"
+    ],
+    "call_number": [
+      "Incun. 1485 .A35"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Aesop",
+      "Anonymus Neveleti",
+      "Del Tuppo, Francesco, 1443 or 1444-1501, editor, translator",
+      "Rinuccio, d'Arezzo, approximately 1395-",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "aesop": "https://www.loc.gov/search/?fa=contributor:aesop&fo=json"
+      },
+      {
+        "anonymus neveleti": "https://www.loc.gov/search/?fa=contributor:anonymus+neveleti&fo=json"
+      },
+      {
+        "del tuppo, francesco": "https://www.loc.gov/search/?fa=contributor:del+tuppo,+francesco&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "rinuccio": "https://www.loc.gov/search/?fa=contributor:rinuccio&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Naples : [Germani fidelissimi for] Francesco del Tuppo, 13 Feb. 1485."
+    ],
+    "date": "1485",
+    "dates": [
+      {
+        "1485": "https://www.loc.gov/search/?dates=1485/1485&fo=json"
+      }
+    ],
+    "description": [
+      "The 1485 Naples edition of the life and fables of Aesop is and always has been among the most desirable of all illustrated books. In a sense it is the first great press book."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:19:05.707Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2007rosen0242/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/47043554#catalog-split-00"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Incunabula--Italy--Naples--1485"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-00",
+      "catalog",
+      "main-catalog-split-00"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/47043554/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:12.5/0/default.jpg#h=393&w=281",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:25.0/0/default.jpg#h=786&w=562",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:50.0/0/default.jpg#h=1572&w=1125",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:100.0/0/default.jpg#h=3144&w=2251"
+    ],
+    "index": 3,
+    "item": {
+      "call_number": [
+        "Incun. 1485 .A35"
+      ],
+      "contributors": [
+        "Aesop",
+        "Anonymus Neveleti",
+        "Del Tuppo, Francesco, 1443 or 1444-1501, editor, translator",
+        "Rinuccio, d'Arezzo, approximately 1395-",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "Naples : [Germani fidelissimi for] Francesco del Tuppo, 13 Feb. 1485."
+      ],
+      "date": "1485",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Incunabula--Italy--Naples--1485"
+      ],
+      "language": [
+        "lat",
+        "ita"
+      ],
+      "location": [
+        "Italy--Naples"
+      ],
+      "medium": [
+        "[168] leaves ([1], [44], and [168] blank, wanting), woodcuts: illus., initials, border (leaf [45a]). 27.5 cm. (fol.)"
+      ],
+      "notes": [
+        "Aesop's Life in the Latin translation of Rinuccio; the Fables in the Latin metrical version of Anonymus Neveleti, known as Aesopus moralisatus.",
+        "Italian translations and additions by Francesco del Tuppo.",
+        "LC copy: border on leaf [45a] cropped. Sir George Holford's copy.",
+        "Library of Congress. Lessing J. Rosenwald collection, 242",
+        "Goff, F.R. Incunabula in American libraries, A-155",
+        "Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 353 (variation)",
+        "Catalogue of books printed in the XVth century now in the British Museum, VI, p. 870 (IB.29533a)",
+        "Gesamtkatalog der Wiegendrucke, 441",
+        "IGI 103",
+        "Also available in digital form on the Library of Congress Web site."
+      ],
+      "subjects": [
+        "Fables, Greek--Translations into Italian",
+        "Fables, Greek--Translations into Latin",
+        "Italy--Naples"
+      ],
+      "summary": [
+        "The 1485 Naples edition of the life and fables of Aesop is and always has been among the most desirable of all illustrated books.  In a sense it is the first great press book."
+      ],
+      "title": "Vita et Aesopus moralisatus"
+    },
+    "language": [
+      "latin",
+      "italian"
+    ],
+    "languages": [
+      {
+        "italian": "https://www.loc.gov/search/?fa=language:italian&fo=json"
+      },
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "47043554",
+    "location": [
+      "naples",
+      "italy"
+    ],
+    "location_city": [
+      "naples"
+    ],
+    "location_country": [
+      "italy"
+    ],
+    "locations": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location:italy&fo=json"
+      },
+      {
+        "naples": "https://www.loc.gov/search/?fa=location:naples&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "naples": "https://www.loc.gov/search/?fa=location_city:naples&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location_country:italy&fo=json"
+      }
+    ],
+    "medium": [
+      "[168] leaves ([1], [44], and [168] blank, wanting), woodcuts: illus., initials, border (leaf [45a]). 27.5 cm. (fol.)"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Aesop's Life in the Latin translation of Rinuccio; the Fables in the Latin metrical version of Anonymus Neveleti, known as Aesopus moralisatus.",
+      "Italian translations and additions by Francesco del Tuppo.",
+      "LC copy: border on leaf [45a] cropped. Sir George Holford's copy.",
+      "Library of Congress. Lessing J. Rosenwald collection, 242",
+      "Goff, F.R. Incunabula in American libraries, A-155",
+      "Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 353 (variation)",
+      "Catalogue of books printed in the XVth century now in the British Museum, VI, p. 870 (IB.29533a)",
+      "Gesamtkatalog der Wiegendrucke, 441",
+      "IGI 103"
+    ],
+    "number": [
+      "2026-08-24t17:27:04.100000",
+      "47043554",
+      "http://www.loc.gov/resource/rbc0001.2007rosen0242"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2007rosen0242"
+    ],
+    "number_lccn": [
+      "47043554"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:04.100000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/47043554/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/47043554/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/47043554/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2774,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 5625,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 7243,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 334986,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 345,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:12.5/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2007rosen0242/2007rosen0242.pdf",
+        "representative_index": 9,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "Incun. 1485 .A35",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "italy",
+      "translations into italian",
+      "fables, greek",
+      "incunabula",
+      "translations into latin",
+      "naples"
+    ],
+    "subject_headings": [
+      "Fables, Greek--Translations into Italian",
+      "Fables, Greek--Translations into Latin",
+      "Italy--Naples"
+    ],
+    "subjects": [
+      {
+        "fables, greek": "https://www.loc.gov/search/?fa=subject:fables,+greek&fo=json"
+      },
+      {
+        "incunabula": "https://www.loc.gov/search/?fa=subject:incunabula&fo=json"
+      },
+      {
+        "italy": "https://www.loc.gov/search/?fa=subject:italy&fo=json"
+      },
+      {
+        "naples": "https://www.loc.gov/search/?fa=subject:naples&fo=json"
+      },
+      {
+        "translations into italian": "https://www.loc.gov/search/?fa=subject:translations+into+italian&fo=json"
+      },
+      {
+        "translations into latin": "https://www.loc.gov/search/?fa=subject:translations+into+latin&fo=json"
+      }
+    ],
+    "summary": [
+      "The 1485 Naples edition of the life and fables of Aesop is and always has been among the most desirable of all illustrated books.  In a sense it is the first great press book."
+    ],
+    "timestamp": "2026-08-26T15:22:01.685Z",
+    "title": "Vita et Aesopus moralisatus",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/47043554/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058969",
+        "http://www.loc.gov/item/65058969/",
+        "https://search.catalog.loc.gov/instances/c9c33759-2afa-5639-8372-8ce8bdca6d24",
+        "http://www.loc.gov/resource/rbc.2009rosen0335/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0335.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "del tuppo, francesco",
+        "aesop",
+        "rinuccio",
+        "guillermi le signerre fratres",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1498",
+      "dates": [
+        "1498"
+      ],
+      "description": [
+        "Aesop's Vita in the Latin translation of Rinuccio, translated into Italian by Francesco del Tuppo. Variant: without the fables, and lacking \"impensis Gotardi de Ponte\" in colophon. BM 15th cent., VI, p. 790 (IA.26892) describes only the part not included here, dated 8 July 1498. Library of Congress. Lessing J. Rosenwald collection, 335 Goff, F.R. Incunabula in American libraries, A-157 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 284 Gesamtkatalog der Wiegendrucke, 440 Sander, M. Livre \u00e0 figures italien depuis 1467 jusqu'\u00e0 1530, 72 Also available in digital form on the Library of Congress Web site. In Latin and Italian."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:07:26.088Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058969/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0335:0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0335:0007/full/pct:12.5/0/default.jpg#h=383&w=285",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0335:0007/full/pct:25.0/0/default.jpg#h=766&w=571",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0335:0007/full/pct:50.0/0/default.jpg#h=1532&w=1143",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0335:0007/full/pct:100.0/0/default.jpg#h=3065&w=2287"
+      ],
+      "index": 3,
+      "language": [
+        "latin",
+        "italian"
+      ],
+      "location": [
+        "milan",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2009rosen0335",
+        "65058969",
+        "2026-08-24t17:27:01.300000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 43.979866,
+      "shelf_id": "Incun. 1498 .A35",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "milan",
+        "fables, latin",
+        "translations into italian",
+        "fables, greek",
+        "incunabula",
+        "adaptations"
+      ],
+      "timestamp": "2026-08-26T15:23:47.015Z",
+      "title": "Esopo con la uita sua historiale [e] uulgare",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058969/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48043707",
+        "http://www.loc.gov/item/48043707/",
+        "https://search.catalog.loc.gov/instances/8002837f-577d-5559-ae35-dccb3218fd2e",
+        "http://www.loc.gov/resource/rbc.2008incun43707/",
+        "https://hdl.loc.gov/loc.rbc/incunable.43707.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "perrins, charles william dyson",
+        "zucco, accio",
+        "aesop",
+        "bonini, bonino",
+        "anonymus neveleti",
+        "otto vollbehr collection (library of congress)"
+      ],
+      "date": "1487",
+      "dates": [
+        "1487"
+      ],
+      "description": [
+        "The Latin metrical version of Fabulae Lib. I-IV by Anonymus Neveleti; with Italian translation and additions by Accio Zucco. Title from leaf b3. No complete copy known to Goff. Signatures: [?] b3-4,6 c\u2078 d3-6 e2-6 f-i\u2078 k1-4 [+?]. Capital spaces with guide letters. LC copy imperfect as described; many leaves mutilated, all inlaid. Initials and paragraph marks supplied in red. Goff A-150 GW 430a Illustrated ISTC (CD-ROM, 2nd ed.) ia00150000 Also available in digital form on the Library of Congress Web site. LC copy has bookplate: C.W. Dyson Perrins. Formerly classed: Incun. X .A296. vj21 2008-10-07"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:13:51.652Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48043707/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008incun43707:0015/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008incun43707:0015/full/pct:12.5/0/default.jpg#h=338&w=239",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008incun43707:0015/full/pct:25.0/0/default.jpg#h=676&w=478",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008incun43707:0015/full/pct:50.0/0/default.jpg#h=1352&w=957",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008incun43707:0015/full/pct:100.0/0/default.jpg#h=2704&w=1914"
+      ],
+      "index": 4,
+      "language": [
+        "latin",
+        "italian"
+      ],
+      "location": [
+        "brescia",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-17t15:04:20",
+        "48043707",
+        "http://www.loc.gov/resource/rbc0001.2008incun43707"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: Aesopus moralisatus"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 39.05654,
+      "shelf_id": "PA3855.I8 Z83 1487",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "brescia",
+        "italy",
+        "fables, latin",
+        "translations into italian",
+        "fables, greek",
+        "incunabula",
+        "translations into latin"
+      ],
+      "timestamp": "2026-08-19T09:20:35.948Z",
+      "title": "Chosi falsa speranza ne martelia, non lassar mai lo certo per lo incerto, se non che del tuo proprio fie diserto",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48043707/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/51006173",
+        "http://www.loc.gov/item/51006173/",
+        "https://search.catalog.loc.gov/instances/ad949a18-3ab9-50cc-8557-1b4806f50e5e",
+        "http://www.loc.gov/resource/rbc.2009rosen0539/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0539.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bracciolini, poggio",
+        "aesop",
+        "lessing j. rosenwald collection (library of congress)",
+        "petrus alfonsi",
+        "romulus",
+        "steinh\u00f6wel, heinrich",
+        "anonymus neveleti",
+        "leeu, gerard",
+        "avianus",
+        "wilmerding, lucius",
+        "terry, roderick",
+        "rinuccio"
+      ],
+      "date": "1486",
+      "dates": [
+        "1486"
+      ],
+      "description": [
+        "Compiled by Heinrich Steinh\u00f6wel and originally published ca. 1477 (Ulm, Zainer). Cf. Steinh\u00f6wels \u00c4sop, edited by H. \u00d6sterley, 1873 (Bibliothek des Litterarischen Vereins in Stuttgart, 117). Contains the Vita, translated by Rinuccio; Fabulae, books 1-4 in the prose version of Romulus, and the metrical version of books 1-3 of Anonymus Neveleti; Fabulae extravagantes; Fabulae novae, translated by Rinuccio; Fabulae, by Avianus; Fabulae collectae, by Petrus Alfonsi, Poggio, and others. LC copy: initials and paragraph marks supplied in red or blue, initial strokes in red. Library of Congress. Lessing J. Rosenwald collection, 539 Goff, F.R. Incunabula in American libraries, A-114 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 329 Catalogue of books printed in the XVth century now in the British Museum, IX, p. 187 (IB.49750) Gesamtkatalog der Wiegendrucke, 349 Also available in digital form on the Library of Congress Web site. LC copy: Provenance: Bookplates of Roderick Terry and Lucius Wilmerding."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:12.448Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/51006173/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0539:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0539:0008/full/pct:12.5/0/default.jpg#h=404&w=312",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0539:0008/full/pct:25.0/0/default.jpg#h=808&w=625",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0539:0008/full/pct:50.0/0/default.jpg#h=1617&w=1251",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0539:0008/full/pct:100.0/0/default.jpg#h=3234&w=2502"
+      ],
+      "index": 5,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "51006173",
+        "http://www.loc.gov/resource/rbc0001.2009rosen0539",
+        "2026-08-24t17:27:02.100000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Fabule et vita Esopi"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 38.200527,
+      "shelf_id": "Incun. 1486 .A3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "aesop",
+        "fables, greek",
+        "incunabula",
+        "translations into latin",
+        "belgium",
+        "antwerp"
+      ],
+      "timestamp": "2026-08-26T15:23:47.015Z",
+      "title": "Fabule & vita Esopi, cum fabulis Auiani, Alfonsij, Pogij Florentini, & aliorum, cum optimo co[m]mento, bene diligenterq[ue] correcte & emendate",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/51006173/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/47043558",
+        "http://www.loc.gov/item/47043558/",
+        "https://search.catalog.loc.gov/instances/1a2983ce-4cce-5201-9aaf-13482b6cf761",
+        "http://www.loc.gov/resource/rbc.2009rosen0083/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0083"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bracciolini, poggio",
+        "aesop",
+        "lessing j. rosenwald collection (library of congress)",
+        "petrus alfonsi",
+        "romulus",
+        "steinh\u00f6wel, heinrich",
+        "anonymus neveleti",
+        "knoblochtzer, heinrich",
+        "avianus",
+        "rinuccio"
+      ],
+      "date": "1481",
+      "dates": [
+        "1481"
+      ],
+      "description": [
+        "Compiled by Heinrich Steih\u00f6wel and originally published ca. 1477 (Ulm, Zainer). Cf. Steinh\u00f6wel's \u00c4sop, hrsg. von H. \u00d6sterley, 1873 (Bibliothek des Litterarischen Vereins in Stuttgart, 117). Contains Vita Aesopi, translated by Rinuccio; Fabulae, books 1-4 in the prose version of Romulus, books 1-3 also in the metrical version of the Anonymus Neveleti; Fabulae extravagantes; Fabulae novae, translated by Rinuccio; Fabulae, by Avianus; Fabulae collectae, by Petrus Alfonsi, Poggio, and others. LC copy: initials, initial strokes, and paragraph marks supplied in red. Original leather binding, stamped brass corners, center piece, and clasps. Library of Congress. Lessing J. Rosenwald collection, 83 Goff, F.R. Incunabula in American libraries, A-113 Hain, L. Repertorium bibliographicum, 323 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 325 Catalogue of books printed in the XVth century now in the British Museum, I, p. 88 (IB.1136) (variant) Gesamtkatalog der Wiegendrucke, 348 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:17:13.163Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/47043558/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0083:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0083:0001/full/pct:12.5/0/default.jpg#h=431&w=311",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0083:0001/full/pct:25.0/0/default.jpg#h=862&w=622",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0083:0001/full/pct:50.0/0/default.jpg#h=1724&w=1244",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0083:0001/full/pct:100.0/0/default.jpg#h=3448&w=2488"
+      ],
+      "index": 6,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "strasbourg",
+        "france"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2009rosen0083",
+        "2026-08-24t17:27:00.800000",
+        "47043558"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 38.200527,
+      "shelf_id": "Incun. X .A285",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "strasbourg",
+        "fables, greek",
+        "incunabula",
+        "translations into latin",
+        "france"
+      ],
+      "timestamp": "2026-08-26T15:23:47.015Z",
+      "title": "Vita et Fabulae",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/47043558/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/47043557",
+        "http://www.loc.gov/item/47043557/",
+        "https://search.catalog.loc.gov/instances/6e94f6e6-3b59-5d3c-b6fd-c80ff09062bc",
+        "http://www.loc.gov/resource/rbc.2009rosen0280/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0280.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "perrins, charles william dyson",
+        "zucco, accio",
+        "aesop",
+        "riviere, robert",
+        "bonelli, manfredo",
+        "anonymus neveleti",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1493",
+      "dates": [
+        "1493"
+      ],
+      "description": [
+        "Woodcut t.p., illustrated. The Latin metrical version of the Anonymus Neveleti (known as Aesopus moralisatus) with Italian translation and additions by Accio Zucco. LC copy: black morocco with gilt center, bound by Rivi\u00e8re. Library of Congress. Lessing J. Rosenwald collection, 280 Goff, F.R. Incunabula in American libraries, A-153 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 350 (variations) Gesamtkatalog der Wiegendrucke, 434 (variations) Sander, M. Livre \u00e0 figures italien depuis 1467 jusqu'\u00e0 1530, 63 IGI 109 Also available in digital form on the Library of Congress Web site. LC copy has bookplate of C.W. Dyson Perrins."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:07:26.088Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/47043557/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0280:0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0280:0007/full/pct:12.5/0/default.jpg#h=289&w=219",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0280:0007/full/pct:25.0/0/default.jpg#h=579&w=439",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0280:0007/full/pct:50.0/0/default.jpg#h=1158&w=879",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0280:0007/full/pct:100.0/0/default.jpg#h=2316&w=1758"
+      ],
+      "index": 7,
+      "language": [
+        "latin",
+        "italian"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:01.200000",
+        "http://www.loc.gov/resource/rbc0001.2009rosen0280",
+        "47043557"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Esopus moralisatus"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 37.98949,
+      "shelf_id": "Incun. 1493 .A3 PA3853",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "fables, latin",
+        "venice",
+        "translations into italian",
+        "fables, greek",
+        "incunabula",
+        "adaptations"
+      ],
+      "timestamp": "2026-08-26T15:23:47.015Z",
+      "title": "Aesopus moralisatus",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/47043557/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/54001900",
+        "http://www.loc.gov/item/54001900/",
+        "https://search.catalog.loc.gov/instances/dec9c85b-0a6f-5dfd-b8c3-c4bba97d4644",
+        "http://www.loc.gov/resource/rbc.2009rosen0306/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0306.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "preller, christian",
+        "lessing j. rosenwald collection (library of congress)",
+        "aesop",
+        "valla, lorenzo"
+      ],
+      "date": "1495",
+      "dates": [
+        "1495"
+      ],
+      "description": [
+        "Translated by Lorenzo Valla. Library of Congress. Lessing J. Rosenwald collection, 306 Goff, F.R. Incunabula in American libraries, A-107 Sander, M. Livre \u00e0 figures italien depuis 1467 jusqu'\u00e0 1530, 66 Gesamtkatalog der Wiegendrucke, 324 Gesamtkatalog der Wiegendrucke Nachtr\u00e4ge 3 Fava, M. Stampa a Napoli nel XV sec., 179 bis Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:10:47.447Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/54001900/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0306:0006/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0306:0006/full/pct:12.5/0/default.jpg#h=428&w=320",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0306:0006/full/pct:25.0/0/default.jpg#h=857&w=641",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0306:0006/full/pct:50.0/0/default.jpg#h=1714&w=1282",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0306:0006/full/pct:100.0/0/default.jpg#h=3429&w=2564"
+      ],
+      "index": 8,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "naples",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2009rosen0306",
+        "54001900",
+        "2026-08-24t17:27:00.400000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 36.039886,
+      "shelf_id": "Incun. X .A26",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "translations into latin (medieval and modern)",
+        "italy",
+        "fables, greek",
+        "incunabula",
+        "naples"
+      ],
+      "timestamp": "2026-08-26T15:23:47.015Z",
+      "title": "Fabulae",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/54001900/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-00",
+      "catalog",
+      "main-catalog-split-00",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "berl",
+      "emile-berliner-and-birth-of-the-recording-industry",
+      "gmd.mar",
+      "catalog-split-09",
+      "general-maps",
+      "main-catalog-split-09",
+      "paprika-law",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "pos",
+      "artist-posters",
+      "main-catalog"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2007rosen0242",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 6.026322841644287,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2007rosen0242/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=3",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "3"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=3",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 3,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005088.0567756,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "3292",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0003.jp2",
+      "segment_title": "",
+      "size": 1167358,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2007rosen0242/0003.jp2",
+      "width": "2368"
+    },
+    {
+      "height": 3292,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:100.0/0/default.jpg",
+      "width": 2368
+    },
+    {
+      "height": 1646,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:50.0/0/default.jpg",
+      "width": 1184
+    },
+    {
+      "height": 823,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:25.0/0/default.jpg",
+      "width": 592
+    },
+    {
+      "height": 411,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:12.5/0/default.jpg",
+      "width": 296
+    }
+  ],
+  "pagination": {
+    "current": 3,
+    "first": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1",
+    "from": 3,
+    "last": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=5",
+    "next": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=4",
+    "of": 345,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1"
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": null
+      },
+      {
+        "number": 4,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=5"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=2",
+    "results": "3 - 3",
+    "to": 3,
+    "total": 345
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00579622",
+        "http://www.loc.gov/item/00579622/",
+        "https://hdl.loc.gov/loc.mbrsrs/berl.131617W",
+        "http://www.loc.gov/resource/berl.131617W/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "giannini, ferruccio"
+      ],
+      "date": "1898",
+      "dates": [
+        "1898"
+      ],
+      "description": [
+        "Sung in Italian. Ferruccio Giannini, tenor; with piano. Recorded at an unknown location, Nov. 1898. Recorded on one side only. Autograph of Giannini inscribed in zinc master. Acoustic recording. Also available in digital form on the Library of Congress Web site. LC copy has extra spindle hole drilled for playback on Zonophone phonographs. Production level cataloging."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-04-19T16:48:51.647Z",
+      "group": [
+        "berl",
+        "emile-berliner-and-birth-of-the-recording-industry"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00579622/",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "naples",
+        "italy"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "number": [
+        "2023-03-28t09:57:34",
+        "00579622"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "emile berliner and the birth of the recording industry",
+        "catalog"
+      ],
+      "score": 16.58107,
+      "shelf_id": "Berliner 1617 W",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "folk songs, italian",
+        "naples",
+        "songs (high voice) with piano",
+        "songs, italian"
+      ],
+      "timestamp": "2024-04-19T16:50:42.169Z",
+      "title": "Santa Lucia",
+      "type": [
+        "sound recording-musical"
+      ],
+      "url": "https://www.loc.gov/item/00579622/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2009582744",
+        "http://www.loc.gov/item/2009582744/",
+        "https://search.catalog.loc.gov/instances/37f310ab-3675-5f78-8c04-106bd47b7b78",
+        "https://hdl.loc.gov/loc.gmd/g6714n.hl000013",
+        "http://www.loc.gov/resource/g6714n.hl000013/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "westphal, giovanni enrico"
+      ],
+      "date": "1828",
+      "dates": [
+        "1828"
+      ],
+      "description": [
+        "Relief shown by hachures. Date and place of publication from Tooley's Dictionary of mapmakers, 2004. Includes inset of Golfo di Salerno. LC copy includes several circular and semi-circular pencil annotations. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:09.007Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-09",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-09"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2009582744/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714n/hl000013.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714n/hl000013.gif#h=150&w=171",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714n:hl000013/full/pct:12.5/0/default.jpg#h=1077&w=1231",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714n:hl000013/full/pct:25/0/default.jpg#h=2155&w=2463"
+      ],
+      "index": 4,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "naples",
+        "naples region",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2009582744",
+        "sheet",
+        "2009-11-30t11:58:41",
+        "2025-06-07t03:24:01.600000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 16.58107,
+      "shelf_id": "G6714.N2 1828 .W4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "naples region (italy)",
+        "naples",
+        "naples region",
+        "maps",
+        "naples (italy)"
+      ],
+      "timestamp": "2026-04-29T15:59:14.440Z",
+      "title": "Carta de contorni di Napoli",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2009582744/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018657054",
+        "http://www.loc.gov/item/2018657054/",
+        "https://search.catalog.loc.gov/instances/40d4e649-0c31-515c-a9e8-b82a18f674b1",
+        "http://www.loc.gov/resource/law.2018657054/",
+        "https://hdl.loc.gov/loc.law/llmedmss.2018657054"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gaeta, goffredo di"
+      ],
+      "date": "1600",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        "Goffredo di Gaeta was the Master of Accounts for Alfonso V of Aragon and Ferdinand I of Naples. A manuscript copy of his Ritus Regiae Camerae Summaria regni Neapolis. Title from title page. From the collection of Rev. L. Kuenzel, whose stamped ex libris is on front pastedown. Place of production inferred by cataloger. Date of production from Padiglione, Carlo. La biblioteca del museo nazionale nella Certosa di S. Martino in Napoli ed in suoi manoscritti, p. 169 (\u00e8 del secolo XVII) Signed (?) at end: Lugdunicus, et Joannes F. In one hand, in brown ink; foliations and catchwords. Bound in limp vellum with \"Goffride Gaeta\" on spine in ms."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-14T11:22:59.087Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018657054/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:6.25/0/default.jpg#h=462&w=320",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:12.5/0/default.jpg#h=925&w=641",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:25.0/0/default.jpg#h=1851&w=1282",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:50.0/0/default.jpg#h=3703&w=2565",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:100.0/0/default.jpg#h=7406&w=5131"
+      ],
+      "index": 5,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "kingdom",
+        "italy",
+        "naples"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/llmedmss.2018657054",
+        "2026-04-30t14:55:21.100000",
+        "2018657054"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "law library medieval and renaissance manuscript books to 1600",
+        "catalog",
+        "law library of congress"
+      ],
+      "score": 15.6485,
+      "shelf_id": "KKH6708.6 .G34 1600z",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "taxation",
+        "regia camera della summaria",
+        "italy",
+        "law and legislation",
+        "naples (kingdom)"
+      ],
+      "timestamp": "2026-05-14T11:25:09.047Z",
+      "title": "Lectura seu Declarationes U.J.D. domini Goffredi de Gaeta praesidentis et locumtenentis illustris Magni Camerarij regni Siciliae : quas idem auctor composuit ad releuandum legentes \u00e0 labore corrigendi et interpetrandi Ritus Regiae Camerae summarie : manuscript",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2018657054/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2004675362/",
+        "http://www.loc.gov/item/2004675362/",
+        "http://www.loc.gov/pictures/item/2004675362/",
+        "https://www.loc.gov/pictures/collection/pos/item/2004675362/",
+        "http://www.loc.gov/pictures/collection/pos/item/2004675362/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g12493",
+        "http://www.loc.gov/resource/cph.3g12493/",
+        "http://lccn.loc.gov/2004675362"
+      ],
+      "campaigns": [],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 100 x 62 cm. | Poster showing buildings and monuments in old Verona."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:50.624Z",
+      "group": [
+        "pos",
+        "catalog-split-03",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2004675362/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g12000/3g12400/3g12493_150px.jpg#h=150&w=120"
+      ],
+      "index": 6,
+      "language": [
+        "italian",
+        "english"
+      ],
+      "location": [
+        "naples",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2004675362",
+        "2018-10-11t08:55:04",
+        "http://www.loc.gov/item/13827149"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: artist posters",
+        "prints and photographs division",
+        "catalog",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 14.710163,
+      "shelf_id": "POS - It .A01, no. 86 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "travel posters",
+        "italian",
+        "italy",
+        "color",
+        "coastlines",
+        "lithographs",
+        "forts & fortifications",
+        "naples",
+        "naples (italy)"
+      ],
+      "timestamp": "2022-04-23T07:48:53.801Z",
+      "title": "Verona",
+      "url": "https://www.loc.gov/item/2004675362/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2004675363/",
+        "http://www.loc.gov/item/2004675363/",
+        "http://www.loc.gov/pictures/item/2004675363/",
+        "https://www.loc.gov/pictures/collection/pos/item/2004675363/",
+        "http://www.loc.gov/pictures/collection/pos/item/2004675363/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g12494",
+        "http://www.loc.gov/resource/cph.3g12494/",
+        "http://lccn.loc.gov/2004675363"
+      ],
+      "campaigns": [],
+      "date": "1920-01-01",
+      "dates": [
+        "1920"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 100 x 62 cm. | Poster showing Vesuvius and the bay of Naples from the terrace of a fortress."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:50.624Z",
+      "group": [
+        "pos",
+        "catalog-split-04",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2004675363/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g12000/3g12400/3g12494_150px.jpg#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g12000/3g12400/3g12494t.gif#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g12000/3g12400/3g12494r.jpg#h=640&w=515",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g12000/3g12400/3g12494v.jpg#h=1024&w=823"
+      ],
+      "index": 7,
+      "language": [
+        "italian",
+        "english"
+      ],
+      "location": [
+        "naples",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2004-12-28t16:29:00",
+        "2004675363",
+        "http://www.loc.gov/item/13827140"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: artist posters",
+        "prints and photographs division",
+        "catalog",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 14.710163,
+      "shelf_id": "POS - It .A01, no. 89 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "travel posters",
+        "italian",
+        "italy",
+        "color",
+        "coastlines",
+        "lithographs",
+        "forts & fortifications",
+        "naples",
+        "naples (italy)"
+      ],
+      "timestamp": "2022-04-23T07:48:53.801Z",
+      "title": "Napoli",
+      "url": "https://www.loc.gov/item/2004675363/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2008680354/",
+        "http://www.loc.gov/item/2008680354/",
+        "http://www.loc.gov/pictures/item/2008680354/",
+        "https://www.loc.gov/pictures/collection/pos/item/2008680354/",
+        "http://www.loc.gov/pictures/collection/pos/item/2008680354/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13880",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13882",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13879",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13881",
+        "http://www.loc.gov/resource/cph.3g13879/",
+        "http://www.loc.gov/resource/cph.3g13880/",
+        "http://www.loc.gov/resource/cph.3g13881/",
+        "http://www.loc.gov/resource/cph.3g13882/",
+        "http://lccn.loc.gov/2008680354"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "cappiello, leonetto"
+      ],
+      "date": "1902-01-01",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 207 x 144 cm. | Advertising poster for the Naples, Italy, clothing store of Emiddio and Alfred Mele showing a woman looking at herself in a mirror with mannequins in the background."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:54.010Z",
+      "group": [
+        "pos",
+        "catalog-split-04",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2008680354/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13800/3g13879_150px.jpg#h=150&w=119",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13800/3g13879r.jpg#h=640&w=506",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13800/3g13879v.jpg#h=1024&w=810"
+      ],
+      "index": 8,
+      "language": [
+        "italian",
+        "english"
+      ],
+      "location": [
+        "naples",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/15444999",
+        "2008-09-11t11:39:10",
+        "2008680354"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: artist posters",
+        "prints and photographs division",
+        "catalog",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 14.710163,
+      "shelf_id": "POS - Fr. C36, no. 8 (D size tube) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "italian",
+        "italy",
+        "color",
+        "advertisements",
+        "lithographs",
+        "mannequins",
+        "clothing stores",
+        "naples",
+        "posters"
+      ],
+      "timestamp": "2022-04-23T07:53:29.247Z",
+      "title": "E. & A. Mele & C., novita per signor\u00e0 Napoli: Massimo Buono mercato  /",
+      "url": "https://www.loc.gov/item/2008680354/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2007rosen0242"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2007rosen0242/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:12.5/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2007rosen0242",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2007rosen0242/2007rosen0242.pdf",
+    "representative_index": 9,
+    "segment_count": 345,
+    "url": "https://www.loc.gov/resource/rbc.2007rosen0242/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2007rosen0242"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2007rosen0242/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0010/full/pct:12.5/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2007rosen0242",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2007rosen0242/2007rosen0242.pdf",
+      "representative_index": 9,
+      "segment_count": 345,
+      "url": "https://www.loc.gov/resource/rbc.2007rosen0242/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2007rosen0242/?sp=3"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "del tuppo, francesco",
+        "aesop",
+        "anonymus neveleti",
+        "rinuccio",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1485",
+      "dates": [
+        "1485"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:19:05.707Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2007rosen0242/?sp=3",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:12.5/0/default.jpg#h=411&w=296",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:25.0/0/default.jpg#h=823&w=592",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:50.0/0/default.jpg#h=1646&w=1184",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0242:0003/full/pct:100.0/0/default.jpg#h=3292&w=2368"
+      ],
+      "index": 3,
+      "language": [
+        "latin",
+        "italian"
+      ],
+      "location": [
+        "naples",
+        "italy"
+      ],
+      "location_city": [
+        "naples"
+      ],
+      "location_country": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2026-08-24t17:27:04.100000",
+        "47043554",
+        "0000000003"
+      ],
+      "number_lccn": [
+        "47043554"
+      ],
+      "number_page": [
+        "0000000003"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:04.100000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?sp=3"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2007rosen0242/"
+      ],
+      "shelf_id": "003",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "translations into italian",
+        "fables, greek",
+        "incunabula",
+        "translations into latin",
+        "naples"
+      ],
+      "timestamp": "2026-08-26T15:21:59.462Z",
+      "title": "Image 3 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?sp=3"
+    }
+  ],
+  "timestamp": 1797005094083,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 3,
+    "first": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1",
+    "from": 3,
+    "last": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=5",
+    "next": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=4",
+    "of": 345,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1"
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": null
+      },
+      {
+        "number": 4,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=5"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=2",
+    "results": "3 - 3",
+    "to": 3,
+    "total": 345
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=3",
+    "slideshow": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2007rosen0242/?fo=json&sp=3&st=text"
+  }
+}

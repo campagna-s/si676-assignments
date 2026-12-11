@@ -1,0 +1,1860 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Vorsterman, W., Arenberg, P. L. &amp; Lessing J. Rosenwald Collection. (1516) <cite>Der Scaepherders Kalengier</cite>. [Antwerpen, Gheprent bij W. Vorsterman] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/65059076/.",
+    "chicago": "Vorsterman, Willem, Active , Printer, Prosper Louis Arenberg, and  Lessing J. Rosenwald Collection. <cite>Der Scaepherders Kalengier</cite>. [Antwerpen, Gheprent bij W. Vorsterman, 1516] Pdf. https://www.loc.gov/item/65059076/.",
+    "mla": "Vorsterman, Willem, Active , Printer, Prosper Louis Arenberg, and  Lessing J. Rosenwald Collection. <cite>Der Scaepherders Kalengier</cite>. [Antwerpen, Gheprent bij W. Vorsterman, 1516] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/65059076/&gt;."
+  },
+  "item": {
+    "_version_": 1873494326142566400,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/65059076",
+      "http://www.loc.gov/item/65059076/",
+      "https://search.catalog.loc.gov/instances/83b94570-4a57-5841-9a89-2a3815475ae1",
+      "http://www.loc.gov/resource/rbc.2017rosen1137/",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.1137.1"
+    ],
+    "call_number": [
+      "AY831 .K317 1516"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Vorsterman, Willem, active 1504-1543, printer",
+      "Arenberg, Prosper Louis, 1785-1861, former owner",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "arenberg, prosper louis": "https://www.loc.gov/search/?fa=contributor:arenberg,+prosper+louis&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "vorsterman, willem": "https://www.loc.gov/search/?fa=contributor:vorsterman,+willem&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[Antwerpen, Gheprent bij W. Vorsterman, 1516]"
+    ],
+    "date": "1516",
+    "dates": [
+      {
+        "1516": "https://www.loc.gov/search/?dates=1516/1516&fo=json"
+      }
+    ],
+    "description": [
+      "Signatures: a-b\u2074 c\u2078 d-f\u2074 g\u2078 h\u2074 i\u2076 k-l\u2074. Library of Congress. Lessing J. Rosenwald collection, 1137 Also available in digital form on the Library of Congress Web site. LC copy: Provenance: Duc d'Arenberg. LAC tnb 2021-03-24 no edits (1 card)"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-14T07:53:07.573Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2017rosen1137/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/65059076#catalog-split-06"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-06",
+      "catalog",
+      "main-catalog-split-06"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/65059076/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:12.5/0/default.jpg#h=433&w=301",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:25.0/0/default.jpg#h=866&w=603",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:50.0/0/default.jpg#h=1733&w=1206",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:100.0/0/default.jpg#h=3467&w=2413"
+    ],
+    "index": 9,
+    "item": {
+      "call_number": [
+        "AY831 .K317 1516"
+      ],
+      "contributors": [
+        "Vorsterman, Willem, active 1504-1543, printer",
+        "Arenberg, Prosper Louis, 1785-1861, former owner",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[Antwerpen, Gheprent bij W. Vorsterman, 1516]"
+      ],
+      "date": "1516",
+      "format": [
+        "text"
+      ],
+      "language": [
+        "dut"
+      ],
+      "location": [
+        "Belgium"
+      ],
+      "medium": [
+        "[108] p. illus. 21 cm."
+      ],
+      "notes": [
+        "Signatures: a-b\u2074 c\u2078 d-f\u2074 g\u2078 h\u2074 i\u2076 k-l\u2074.",
+        "Library of Congress. Lessing J. Rosenwald collection, 1137",
+        "Also available in digital form on the Library of Congress Web site.",
+        "LC copy: Provenance: Duc d'Arenberg.",
+        "LAC tnb 2021-03-24 no edits (1 card)"
+      ],
+      "subjects": [
+        "Almanacs, Dutch--Belgium--Early works to 1800",
+        "Belgium--Antwerp"
+      ],
+      "title": "Der scaepherders kalengier"
+    },
+    "language": [
+      "dutch"
+    ],
+    "languages": [
+      {
+        "dutch": "https://www.loc.gov/search/?fa=language:dutch&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "65059076",
+    "location": [
+      "belgium",
+      "antwerp"
+    ],
+    "location_city": [
+      "antwerp"
+    ],
+    "location_country": [
+      "belgium"
+    ],
+    "locations": [
+      {
+        "antwerp": "https://www.loc.gov/search/?fa=location:antwerp&fo=json"
+      },
+      {
+        "belgium": "https://www.loc.gov/search/?fa=location:belgium&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "antwerp": "https://www.loc.gov/search/?fa=location_city:antwerp&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "belgium": "https://www.loc.gov/search/?fa=location_country:belgium&fo=json"
+      }
+    ],
+    "medium": [
+      "[108] p. illus. 21 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Signatures: a-b\u2074 c\u2078 d-f\u2074 g\u2078 h\u2074 i\u2076 k-l\u2074.",
+      "Library of Congress. Lessing J. Rosenwald collection, 1137",
+      "LC copy: Provenance: Duc d'Arenberg.",
+      "LAC tnb 2021-03-24 no edits (1 card)"
+    ],
+    "number": [
+      "2026-08-07t17:59:18.700000",
+      "http://www.loc.gov/resource/rbctos.2017rosen1137",
+      "65059076"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbctos.2017rosen1137"
+    ],
+    "number_lccn": [
+      "65059076"
+    ],
+    "number_source_modified": [
+      "2026-08-07t17:59:18.700000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/65059076/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/65059076/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/65059076/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 288,
+        "title": "tradition of science",
+        "url": "https://www.loc.gov/search/?fa=partof:tradition+of+science&fo=json"
+      },
+      {
+        "count": 2836,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6589,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29537,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1580516,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 124,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:12.5/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2017rosen1137/2017rosen1137.pdf",
+        "representative_index": 8,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "AY831 .K317 1516",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "belgium",
+      "almanacs, dutch",
+      "antwerp",
+      "early works to 1800"
+    ],
+    "subject_headings": [
+      "Almanacs, Dutch--Belgium--Early works to 1800",
+      "Belgium--Antwerp"
+    ],
+    "subjects": [
+      {
+        "almanacs, dutch": "https://www.loc.gov/search/?fa=subject:almanacs,+dutch&fo=json"
+      },
+      {
+        "antwerp": "https://www.loc.gov/search/?fa=subject:antwerp&fo=json"
+      },
+      {
+        "belgium": "https://www.loc.gov/search/?fa=subject:belgium&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-14T10:30:20.727Z",
+    "title": "Der scaepherders kalengier",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/65059076/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058926",
+        "http://www.loc.gov/item/65058926/",
+        "https://search.catalog.loc.gov/instances/ad73ce11-0931-5fdb-aabd-1c46e15ca595",
+        "http://www.loc.gov/resource/rbc.2021rosen1163/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1163"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "robert",
+        "arenberg, prosper louis",
+        "foucher de chartres",
+        "heber, richard",
+        "vorsterman, willem",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1544",
+      "dates": [
+        "1544"
+      ],
+      "description": [
+        "Signature : A-T\u2074. Contains, in book 8, chapters 4-10, an extract from Fulcherius Carnotensis, Historia Hierosolymitana. Library of Congress. Lessing J. Rosenwald collection, 1163 Also available in digital form on the Library of Congress Web site. A Flemish translation of the author's Historia itineris contra Turcos. LC copy: Provenance: Richard Heber and Duc d'Arenberg. LAC brd 2019-02-01 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:04.539Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058926/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1163:0010/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1163:0010/full/pct:6.25/0/default.jpg#h=268&w=194",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1163:0010/full/pct:12.5/0/default.jpg#h=536&w=389",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1163:0010/full/pct:25.0/0/default.jpg#h=1072&w=778",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1163:0010/full/pct:50.0/0/default.jpg#h=2144&w=1556",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1163:0010/full/pct:100.0/0/default.jpg#h=4288&w=3113"
+      ],
+      "index": 9,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "65058926",
+        "2026-08-24t13:45:55.500000",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1163",
+        "microfilm reel"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 36.414696,
+      "shelf_id": "D161.1 .R613 Microfilm 49320 D",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "first",
+        "crusades",
+        "early works to 1800",
+        "godfrey",
+        "belgium",
+        "of bouillon",
+        "antwerp"
+      ],
+      "timestamp": "2026-08-26T16:05:17.211Z",
+      "title": "Die historie v\u0101 Godeuaert van Boloen en\u0304 van veel ander Kersten princen en heeren",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058926/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059106",
+        "http://www.loc.gov/item/65059106/",
+        "https://search.catalog.loc.gov/instances/15e2a403-5ef6-5bcd-bed6-30fecf7be01f",
+        "http://www.loc.gov/resource/rbc.2021rosen1146/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1146"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "arenberg, prosper louis",
+        "heber, richard",
+        "vorsterman, willem",
+        "lessing j. rosenwald collection (library of congress)",
+        "albert oldach & son"
+      ],
+      "date": "1520",
+      "dates": [
+        "1520"
+      ],
+      "description": [
+        "Title page printed in red and black. Illustrated head and tail pieces. Imprint from colophon. Signatures: A-E\u2074. LC copy has [28] blank pages bound at end. Library of Congress. Lessing J. Rosenwald collection, 1146 National Union Catalog (NUC pre-1956) NV 0210020 (Vol. 640, p. 557) In French, Flemish and Spanish in three columns of parallel text. LC copy: Provenance: Heber, Duc d\"Arenberg. LC copy has pencil note on front fly leaf: \"Purchased by the late Mr. Heber ... and since bound.\" LC copy in special signed pull off case covered in green and black Moroccan leather: \"Made by Albert Oldach & Son, Philadelphia, Pa.\" LAC scc 2019-10-16 no edits (1 card) LAC ecr 2019-10-30 review"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:18:46.019Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059106/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1146:0006/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1146:0006/full/pct:12.5/0/default.jpg#h=428&w=300",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1146:0006/full/pct:25.0/0/default.jpg#h=857&w=601",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1146:0006/full/pct:50.0/0/default.jpg#h=1714&w=1203",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1146:0006/full/pct:100.0/0/default.jpg#h=3429&w=2406"
+      ],
+      "index": 10,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2026-08-24t13:45:55.300000",
+        "65059106",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1146"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Vocabulario para aprender frances, espa\u00f1ol y flamenco",
+        "Vocabulaire pour apprendre franchoys, espangol et flaming",
+        "Vocabulaire om te leerene walsch, spaensch, ende vlaemsch",
+        "Vocabulaire Franchoys Espagnol et Flaming Antv. 1520",
+        "Case binding spine title: Vocabulario Franches Espannol Flaminco. Antwerp 1520"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 36.414696,
+      "shelf_id": "PC2689 .V56",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "polyglot glossaries, phrase books, etc",
+        "antwerp",
+        "early works to 1800",
+        "belgium"
+      ],
+      "timestamp": "2026-08-26T16:04:25.903Z",
+      "title": "Vocabulario para aprender franches, espannol y flaminco = Vocabulaire pour apprendre fra[n]choys, espagnol et flaming = Vocabulare om te leerene walsch, spaensch, ende vlaemsch",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059106/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059000",
+        "http://www.loc.gov/item/65059000/",
+        "https://search.catalog.loc.gov/instances/a72b2656-bcbc-54b9-9ce7-6af9913cf974",
+        "http://www.loc.gov/resource/rbc.2021rosen1147/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1147"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vorsterman, willem",
+        "lessing j. rosenwald collection (library of congress)",
+        "arenberg, prosper louis"
+      ],
+      "description": [
+        "Signatures: [A]-B\u2078 C\u2074. Library of Congress. Lessing J. Rosenwald collection, 1147 LC copy: Provenance: Duc d'Arenberg."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:06:44.580Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059000/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1147:0010/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1147:0010/full/pct:12.5/0/default.jpg#h=298&w=205",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1147:0010/full/pct:25.0/0/default.jpg#h=596&w=411",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1147:0010/full/pct:50.0/0/default.jpg#h=1193&w=822",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1147:0010/full/pct:100.0/0/default.jpg#h=2387&w=1645"
+      ],
+      "index": 11,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2026-08-24t13:45:52.500000",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1147",
+        "65059000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Hier beghint een seer goet ende deuoet boecxken voer eenen yegheliken kersten mensche",
+        "Berch van Calvarien"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 36.414696,
+      "shelf_id": "BV4839.D8 H5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "crucifixion",
+        "early works to 1800",
+        "belgium",
+        "jesus christ",
+        "meditations",
+        "devotional literature, dutch",
+        "passion",
+        "antwerp"
+      ],
+      "timestamp": "2026-08-26T16:04:25.903Z",
+      "title": "Hier beghint een seer goet en[de] douoet boecxke[n] voer eene[n] yegeliken Kersten me[n]sche. Hoeme[n] den Berch va[n] Caluarien op climme[n] sal ende helpe[n] Onsen Here Sijn swaer cruys draghen",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059000/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058993",
+        "http://www.loc.gov/item/65058993/",
+        "https://search.catalog.loc.gov/instances/efbcc451-55a7-5bb7-80dc-e4d3d2e2e896",
+        "http://www.loc.gov/resource/rbc.2021rosen1159/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1159"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vigo, giovanni da",
+        "joannes",
+        "arenberg, prosper louis",
+        "du bois, simon",
+        "vorsterman, willem",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1532",
+      "dates": [
+        "1532"
+      ],
+      "description": [
+        "Imprint from colophon. Engraved title page. Signatures: A\u00b2, B-K\u2076, L\u2074, M-Z\u2076, A-E\u2076. Gaps and errors in foliation. \"Joannis de Vigo 'Een boeck vanden pocken' (l. 1xxv-xciii) is the translation of his De morbo gallico tractatus.\" \"Joannis van Bourgondien 'Tractaet van die pestilencie' is the translation of the Latin plague tract beginning: Quoniam omnia inferiora tam elementa quam elementata\" ... cf. NLM (16 cent. printed books). Library of Congress. Lessing J. Rosenwald collection, 1159 National union catalog (pre-1956 imprints), NS 1113697 (vol. 580, p. 58) LC copy: Provenance: Clare Susteren Cloester tot Brussel; So. Eliz. Reynhove; Duc d'Arenberg."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:52.169Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058993/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1159:0010/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1159:0010/full/pct:6.25/0/default.jpg#h=306&w=214",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1159:0010/full/pct:12.5/0/default.jpg#h=613&w=429",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1159:0010/full/pct:25.0/0/default.jpg#h=1226&w=858",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1159:0010/full/pct:50.0/0/default.jpg#h=2453&w=1716",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1159:0010/full/pct:100.0/0/default.jpg#h=4906&w=3433"
+      ],
+      "index": 12,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "65058993",
+        "2026-08-24t13:45:53.600000",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1159"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Fundament der Medicinen ende Chirurgien"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 36.414696,
+      "shelf_id": "R128.6 .S94 1540",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "belgium",
+        "medicine",
+        "antwerp",
+        "plague"
+      ],
+      "timestamp": "2026-08-26T16:04:59.349Z",
+      "title": "Tfundament der Medicinen ende Chirurgien : een boeck vanden urinen ende andere teekenen der siecten ... enneen boek van die Pestilencie, een boec vanden Pocken wt Meester Joannes de Vigo, ende zyn beste Chirurgie door die experte goet beuonden",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058993/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059044",
+        "http://www.loc.gov/item/65059044/",
+        "https://search.catalog.loc.gov/instances/9d98d0ea-38da-5edc-ab66-d343a3fb61b0",
+        "http://www.loc.gov/resource/rbc.2017rosen1150/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1150.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "serrure, constant philippe",
+        "morsianus, petrus andreas",
+        "de meyer",
+        "joannes jacobi",
+        "grave, claes de",
+        "ketham, joannes de",
+        "arenberg, prosper louis",
+        "lessing j. rosenwald collection (library of congress)",
+        "tossignano, pietro da",
+        "mondino dei luzzi"
+      ],
+      "date": "1529",
+      "dates": [
+        "1529"
+      ],
+      "description": [
+        "\"Hier omme hebbe ic Petr[us] Antonianus ... ee[n] boeck wt de[n] Latijne in Duytsche spreake getra[n]slateert gehete[n] Fascicul[us] medicine ...\" Library of Congress. Lessing J. Rosenwald collection, 1150 Also available in digital form on the Library of Congress Web site. LC copy: Provenance: C.P. Serrure; De Meyer te Brugge; Duc d'Arenberg. LAC brd 2018-11-23 update (2 cards) LAC ddw 2022-08-24 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:48:54.559Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059044/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1150:0005/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1150:0005/full/pct:6.25/0/default.jpg#h=265&w=196",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1150:0005/full/pct:12.5/0/default.jpg#h=530&w=392",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1150:0005/full/pct:25.0/0/default.jpg#h=1060&w=784",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1150:0005/full/pct:50.0/0/default.jpg#h=2120&w=1568",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1150:0005/full/pct:100.0/0/default.jpg#h=4240&w=3136"
+      ],
+      "index": 13,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "65059044",
+        "http://www.loc.gov/resource/rbctos.2017rosen1150",
+        "2026-08-07t17:59:19.100000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Fasciculus medicine houdende in hem dese nauolghende tractaten de allen cyrurginen een andere menschen te wetene seere profitelijc een nootsakelijc zijn"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "tradition of science",
+        "catalog",
+        "rare book and special collections division"
+      ],
+      "score": 34.137947,
+      "shelf_id": "R128.6 .K393 1529",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "belgium",
+        "medicine",
+        "charts, diagrams, etc",
+        "human anatomy",
+        "antwerp"
+      ],
+      "timestamp": "2026-08-14T10:30:20.727Z",
+      "title": "Fascicul[us] medicine houdende in hem dese nauolghende tractaten de allen cyrurginen e[e]n andere mensche[n] te wetene seere profitelijc e[e]n nootsakelijc zijn",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059044/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059010",
+        "http://www.loc.gov/item/65059010/",
+        "https://search.catalog.loc.gov/instances/799d8ade-3c55-53fc-ae6f-cb207e5c1d0f",
+        "http://www.loc.gov/resource/rbc.2021rosen1138/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1138"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vorsterman, willem",
+        "lessing j. rosenwald collection (library of congress)",
+        "arenberg, prosper louis",
+        "sidrac"
+      ],
+      "date": "1516",
+      "dates": [
+        "1516"
+      ],
+      "description": [
+        "Signatures: A-B\u2074, C-I\u2076, K\u2074, L\u2076, M\u2074. Library of Congress. Lessing J. Rosenwald collection, 1138 LC copy: Provenance: Duc d'Arenberg."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:14:19.354Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059010/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1138:0022/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1138:0022/full/pct:6.25/0/default.jpg#h=285&w=207",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1138:0022/full/pct:12.5/0/default.jpg#h=570&w=415",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1138:0022/full/pct:25.0/0/default.jpg#h=1140&w=830",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1138:0022/full/pct:50.0/0/default.jpg#h=2281&w=1660",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1138:0022/full/pct:100.0/0/default.jpg#h=4562&w=3321"
+      ],
+      "index": 14,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen1138",
+        "65059010",
+        "2026-08-24t13:45:52.100000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 34.024582,
+      "shelf_id": "B765.S93 H5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "belgium",
+        "antwerp"
+      ],
+      "timestamp": "2026-08-26T16:03:47.998Z",
+      "title": "Hier beghint een schone Hystorie va[n]de[n] wysen philosooph Sydrac, die op aertrijc was duysent iaer voer Gods geoert en heeft bescreue cccc.xxi questie ... die de Coninc Boctus die philosooph Sydrac vraechde",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059010/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-06",
+      "catalog",
+      "main-catalog-split-06",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "wdlpartner",
+      "catalog-split-03",
+      "world-digital-library-partners",
+      "main-catalog-split-03",
+      "main-catalog",
+      "cosmos/catalog",
+      "cph",
+      "catalog-split-04",
+      "cosmos-with-carl-sagan-catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-04",
+      "ggbain",
+      "bain",
+      "catalog-split-02",
+      "main-catalog-split-02"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2017rosen1137",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.971228837966919,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2017rosen1137/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=9",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "9"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=9",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 9,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005051.90595,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "3467",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0009.jp2",
+      "segment_title": "",
+      "size": 1254001,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2017rosen1137/0009.jp2",
+      "width": "2413"
+    },
+    {
+      "height": 3467,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:100.0/0/default.jpg",
+      "width": 2413
+    },
+    {
+      "height": 1733,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:50.0/0/default.jpg",
+      "width": 1206
+    },
+    {
+      "height": 866,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:25.0/0/default.jpg",
+      "width": 603
+    },
+    {
+      "height": 433,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:12.5/0/default.jpg",
+      "width": 301
+    }
+  ],
+  "pagination": {
+    "current": 9,
+    "first": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1",
+    "from": 9,
+    "last": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=11",
+    "next": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=10",
+    "of": 124,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=7"
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": null
+      },
+      {
+        "number": 10,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=10"
+      },
+      {
+        "number": 11,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=11"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=8",
+    "results": "9 - 9",
+    "to": 9,
+    "total": 124
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021668370",
+        "http://www.loc.gov/resource/wdl.1102/",
+        "http://www.loc.gov/item/2021668370/",
+        "https://hdl.loc.gov/loc.wdl/wdl.1102",
+        "http://www.loc.gov/resource/gdcwdl.wdl_01102/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "allard, carel"
+      ],
+      "date": "1688-01-01",
+      "dates": [
+        "1688"
+      ],
+      "description": [
+        "This late-17th century map shows the Duchy of Brabant, including the cities of Antwerp and Mechelen. The duchy consisted of the modern-day Belgian provinces of Flemish Brabant, Walloon Brabant, Antwerp, and Brussels, as well as the province of North Brabant in the present-day Netherlands. The map was published in Amsterdam by Karel Allard (1648-1706) who, with his brother Abraham, had taken over the business of their father, the Amsterdam map publisher Hugo Allard. The Allard family was known more for publishing atlases of maps by others than for original cartography."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T13:28:49.554Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-03",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021668370/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:10:2:wdl_01102:cart528150/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:10:2:wdl_01102:cart528150/full/pct:6.25/0/default.jpg#h=423&w=505",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:10:2:wdl_01102:cart528150/full/pct:12.5/0/default.jpg#h=846&w=1010",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:10:2:wdl_01102:cart528150/full/pct:25/0/default.jpg#h=1693&w=2020",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:10:2:wdl_01102:cart528150/full/pct:50/0/default.jpg#h=3387&w=4041",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:10:2:wdl_01102:cart528150/full/pct:100/0/default.jpg#h=6775&w=8083"
+      ],
+      "index": 9,
+      "language": [
+        "dutch",
+        "flemish"
+      ],
+      "location": [
+        "belgium",
+        "antwerp",
+        "flanders",
+        "netherlands"
+      ],
+      "mime_type": [
+        "application/zip",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-07-14t08:37:51",
+        "2021668370"
+      ],
+      "online_format": [
+        "compressed data",
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "S[acri] R[omani] I[mperii] sive Antverpiae Marchionatus et Dominium Mechliniae : cum orientalioribus Flandriae et Brabantiae hisce consequentibus terminis / auctore Carolo Allard"
+      ],
+      "partof": [
+        "world digital library",
+        "world digital library - partner items",
+        "catalog",
+        "national library of brazil"
+      ],
+      "score": 19.343365,
+      "shelf_id": "http://lccn.loc.gov/2021668370",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "flanders",
+        "belgium",
+        "holy roman empire",
+        "antwerp",
+        "netherlands"
+      ],
+      "timestamp": "2022-09-11T21:44:03.819Z",
+      "title": "The Holy Roman Empires Duchy of Antwerp and the Dominium of Malines: With the Eastern Flemish Areas and the Boundaries of Brabant Following from These.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2021668370/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/92516364/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b41328",
+        "http://www.loc.gov/resource/cph.3b41328/",
+        "http://lccn.loc.gov/92516364",
+        "https://www.loc.gov/pictures/item/92516364/",
+        "http://www.loc.gov/pictures/item/92516364/",
+        "https://www.loc.gov/pictures/collection/cph/item/92516364/",
+        "http://www.loc.gov/pictures/collection/cph/item/92516364/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "apian, peter"
+      ],
+      "date": "1545",
+      "dates": [
+        "1545"
+      ],
+      "description": [
+        "Motionless earth in center of universe surrounded by seven concentric spheres which carry the sun, the moon, and the planets."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-04-24T19:53:01.698Z",
+      "group": [
+        "cosmos/catalog",
+        "cph",
+        "catalog-split-04",
+        "catalog",
+        "cosmos-with-carl-sagan-catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92516364/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41300/3b41328_150px.jpg#h=150&w=110",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41300/3b41328t.gif#h=150&w=110",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41300/3b41328r.jpg#h=640&w=470"
+      ],
+      "index": 10,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/92516364",
+        "http://www.loc.gov/item/11606782",
+        "2012-10-02t16:04:27",
+        "92516364"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division",
+        "catalog",
+        "miscellaneous items in high demand",
+        "finding our place in the cosmos: from galileo to sagan and beyond"
+      ],
+      "score": 19.343365,
+      "shelf_id": "Illus. in GA6.A5 1545",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "belgium",
+        "book illustrations",
+        "antwerp",
+        "astronomy"
+      ],
+      "timestamp": "2023-04-24T19:55:45.248Z",
+      "title": "De figuere vander divisien der spheren ...",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/92516364/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/ggbain/item/2010645492/",
+        "http://www.loc.gov/item/2010645492/",
+        "http://www.loc.gov/pictures/item/2010645492/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a38281",
+        "http://www.loc.gov/resource/cph.3a38281/",
+        "http://lccn.loc.gov/2010645492"
+      ],
+      "campaigns": [],
+      "date": "1910-01-01",
+      "dates": [
+        "1910"
+      ],
+      "description": [
+        "1 photographic print. | Photograph shows Theodore Roosevelt talking with a woman from a train car."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:07:56.047Z",
+      "group": [
+        "ggbain",
+        "catalog-split-01",
+        "catalog",
+        "bain",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2010645492/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38200/3a38281_150px.jpg#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38200/3a38281t.gif#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38200/3a38281r.jpg#h=640&w=457"
+      ],
+      "index": 11,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2010645492",
+        "http://www.loc.gov/item/16046424",
+        "2013-10-29t09:41:27"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "bain collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 15.362266,
+      "shelf_id": "PRES FILE - Roosevelt, Theodore--In Europe 1910 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "photographic prints",
+        "belgium",
+        "travel",
+        "antwerp",
+        "roosevelt, theodore"
+      ],
+      "timestamp": "2022-04-23T07:57:05.134Z",
+      "title": "Antwerp, Belgium. T. Roosevelt talking with woman on car step",
+      "url": "https://www.loc.gov/item/2010645492/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018645969/",
+        "http://www.loc.gov/item/2018645969/",
+        "http://www.loc.gov/pictures/item/2018645969/",
+        "https://www.loc.gov/pictures/collection/cph/item/2018645969/",
+        "http://www.loc.gov/pictures/collection/cph/item/2018645969/",
+        "http://www.loc.gov/resource/ppmsca.54701/",
+        "http://lccn.loc.gov/2018645969",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.54701"
+      ],
+      "campaigns": [],
+      "date": "1917-01-01",
+      "dates": [
+        "1917"
+      ],
+      "description": [
+        "1 photograph : gelatin silver print ; sheet 14 x 9 cm (postcard format) | Photograph shows group portrait of soldiers in front of the Knights of Columbus headquarters in the former Theatre des Varietes, Antwerp."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T23:44:37.082Z",
+      "group": [
+        "cph",
+        "catalog-split-02",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018645969/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54700/54701_150px.jpg#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54700/54701r.jpg#h=640&w=395",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54700/54701v.jpg#h=1024&w=631"
+      ],
+      "index": 12,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2018645969",
+        "sheet",
+        "2020-08-14t08:36:10",
+        "http://www.loc.gov/item/20361576"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division",
+        "lot 14183",
+        "catalog",
+        "miscellaneous items in high demand"
+      ],
+      "score": 15.362266,
+      "shelf_id": "LOT 14183-1, no. 66 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "united states",
+        "fraternal organizations",
+        "portrait photographs",
+        "military uniforms",
+        "group portraits",
+        "photographic prints",
+        "world war",
+        "soldiers",
+        "military life",
+        "belgium",
+        "people",
+        "military personnel",
+        "knights of columbus",
+        "american",
+        "photographic postcards",
+        "army",
+        "antwerp",
+        "facilities"
+      ],
+      "timestamp": "2022-05-02T08:04:29.586Z",
+      "title": "[Knights of Columbus Headquarters for American Soldiers and Sailors, Antwerp, Belgium]",
+      "url": "https://www.loc.gov/item/2018645969/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2015645633/",
+        "http://www.loc.gov/item/2015645633/",
+        "http://www.loc.gov/pictures/item/2015645633/",
+        "https://www.loc.gov/pictures/collection/cph/item/2015645633/",
+        "http://www.loc.gov/pictures/collection/cph/item/2015645633/",
+        "http://www.loc.gov/resource/ds.07162/",
+        "https://hdl.loc.gov/loc.pnp/ds.07162",
+        "http://lccn.loc.gov/2015645633"
+      ],
+      "campaigns": [],
+      "date": "1914-01-01",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "1 photograph : print ; sheet 11 x 17 cm, mount 36 x 28 cm. | Photograph shows destroyed buildings in Antwerp."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T00:15:44.610Z",
+      "group": [
+        "cph",
+        "catalog-split-03",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015645633/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/07100/07162_150px.jpg#h=104&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/07100/07162r.jpg#h=443&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/07100/07162v.jpg#h=708&w=1024"
+      ],
+      "index": 13,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/18595245",
+        "sheet",
+        "2015645633",
+        "2019-02-19t16:38:57"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "lot 8879",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division",
+        "catalog",
+        "miscellaneous items in high demand"
+      ],
+      "score": 15.362266,
+      "shelf_id": "LOT 8879 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "german",
+        "destruction & pillage",
+        "photographic prints",
+        "world war",
+        "belgium",
+        "war damage",
+        "antwerp"
+      ],
+      "timestamp": "2022-05-02T06:49:09.789Z",
+      "title": "Ruins of Antwerp after German bombardment",
+      "url": "https://www.loc.gov/item/2015645633/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2021631082/",
+        "http://www.loc.gov/item/2021631082/",
+        "http://www.loc.gov/pictures/item/2021631082/",
+        "https://www.loc.gov/pictures/collection/cph/item/2021631082/",
+        "http://www.loc.gov/pictures/collection/cph/item/2021631082/",
+        "https://hdl.loc.gov/loc.pnp/ds.14869",
+        "https://hdl.loc.gov/loc.pnp/ds.14869",
+        "http://www.loc.gov/resource/ds.14869/",
+        "http://lccn.loc.gov/2021631082"
+      ],
+      "campaigns": [],
+      "date": "1939-01-01",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 photograph : gelatin silver print ; 21 x 26 cm (8 x 10 in. format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-01-01T13:27:38.432Z",
+      "group": [
+        "cph",
+        "catalog-split-09",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021631082/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/14800/14869_150px.jpg#h=120&w=150"
+      ],
+      "index": 14,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2021-12-21t17:35:54",
+        "sheet",
+        "2021631082",
+        "http://www.loc.gov/item/22358377"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 15.362266,
+      "shelf_id": "NYWTS - SUBJ/GEOG--Immigration--General [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "children",
+        "photographic prints",
+        "world war",
+        "portholes",
+        "jews",
+        "refugees",
+        "belgium",
+        "people",
+        "st. louis (ship)",
+        "girls",
+        "antwerp"
+      ],
+      "timestamp": "2022-05-02T09:14:03.929Z",
+      "title": "Babes without a nation These little girls are some of the 907 Jewish refugees denied entrance to Cuba when the liner St. Louis tried to land them there recently and they are shown here looking wistfully out of a porthole of the ship as it brought them to Antwerp June 17. No decision has yet been made about where the refugees would be sent.",
+      "url": "https://www.loc.gov/item/2021631082/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbctos.2017rosen1137"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2017rosen1137/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:12.5/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2017rosen1137",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 6
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2017rosen1137/2017rosen1137.pdf",
+    "representative_index": 8,
+    "segment_count": 124,
+    "url": "https://www.loc.gov/resource/rbc.2017rosen1137/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbctos.2017rosen1137"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2017rosen1137/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:12.5/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2017rosen1137",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 6
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2017rosen1137/2017rosen1137.pdf",
+      "representative_index": 8,
+      "segment_count": 124,
+      "url": "https://www.loc.gov/resource/rbc.2017rosen1137/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2017rosen1137/?sp=9"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vorsterman, willem",
+        "lessing j. rosenwald collection (library of congress)",
+        "arenberg, prosper louis"
+      ],
+      "date": "1516",
+      "dates": [
+        "1516"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:53:07.573Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2017rosen1137/?sp=9",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:12.5/0/default.jpg#h=433&w=301",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:25.0/0/default.jpg#h=866&w=603",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:50.0/0/default.jpg#h=1733&w=1206",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017rosen1137:0009/full/pct:100.0/0/default.jpg#h=3467&w=2413"
+      ],
+      "index": 9,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "belgium",
+        "antwerp"
+      ],
+      "location_city": [
+        "antwerp"
+      ],
+      "location_country": [
+        "belgium"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "0000000009",
+        "2026-08-07t17:59:18.700000",
+        "65059076"
+      ],
+      "number_lccn": [
+        "65059076"
+      ],
+      "number_page": [
+        "0000000009"
+      ],
+      "number_source_modified": [
+        "2026-08-07t17:59:18.700000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "tradition of science",
+        "catalog",
+        "rare book and special collections division"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?sp=9"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2017rosen1137/"
+      ],
+      "shelf_id": "009",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "belgium",
+        "almanacs, dutch",
+        "antwerp",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-08-14T10:30:13.656Z",
+      "title": "Image 9 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?sp=9"
+    }
+  ],
+  "timestamp": 1797005055877,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 9,
+    "first": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1",
+    "from": 9,
+    "last": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=11",
+    "next": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=10",
+    "of": 124,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=7"
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": null
+      },
+      {
+        "number": 10,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=10"
+      },
+      {
+        "number": 11,
+        "url": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=11"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=8",
+    "results": "9 - 9",
+    "to": 9,
+    "total": 124
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=9",
+    "slideshow": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2017rosen1137/?fo=json&sp=9&st=text"
+  }
+}

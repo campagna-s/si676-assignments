@@ -1,0 +1,1818 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 6.930729,
+      "title": "In Your Mind\u2019s Eye: Strange Mental Architecture to Help You Remember",
+      "url": "https://blogs.loc.gov/bibliomania/2023/09/20/in-your-minds-eye-strange-mental-architecture-to-help-you-remember/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Butler, S., Holford, R. S., Holford, G. L. &amp; Lessing J. Rosenwald Collection. (1470) <cite>Ars memorandi per figuras Evangelistarum</cite>. [Germany] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/49039040/.",
+    "chicago": "Butler, Samuel, Former Owner, Robert Stayner Holford, George Lindsay Holford, and  Lessing J. Rosenwald Collection. <cite>Ars memorandi per figuras Evangelistarum</cite>. [Germany, 1470] Pdf. https://www.loc.gov/item/49039040/.",
+    "mla": "Butler, Samuel, Former Owner, et al. <cite>Ars memorandi per figuras Evangelistarum</cite>. [Germany, 1470] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/49039040/&gt;."
+  },
+  "item": {
+    "_version_": 1874599951567159296,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/49039040",
+      "http://www.loc.gov/item/49039040/",
+      "https://search.catalog.loc.gov/instances/397bf79b-f6fb-5dc1-8692-0b7b7aa04466",
+      "http://www.loc.gov/resource/rbc.2009rosen0021/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0021.1"
+    ],
+    "call_number": [
+      "Incun. X .A88"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Butler, Samuel, 1774-1839, former owner",
+      "Holford, Robert Stayner, 1808-1892, former owner",
+      "Holford, George Lindsay, 1860-1926, former owner",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "butler, samuel": "https://www.loc.gov/search/?fa=contributor:butler,+samuel&fo=json"
+      },
+      {
+        "holford, george lindsay": "https://www.loc.gov/search/?fa=contributor:holford,+george+lindsay&fo=json"
+      },
+      {
+        "holford, robert stayner": "https://www.loc.gov/search/?fa=contributor:holford,+robert+stayner&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[Germany, ca. 1470]"
+    ],
+    "date": "1470",
+    "dates": [
+      {
+        "1470": "https://www.loc.gov/search/?dates=1470/1470&fo=json"
+      }
+    ],
+    "description": [
+      "A block book printed in Germany in the early 1470s, was thought at one time to predate Gutenberg and the art of printing with movable type. This view was held until Allan Stevenson began his research into the paper stocks found in block books and his investigation reveled that only one example contained paper made before 1465. This block book was printed in sepia ink on one side of the leaf only, with the text and image facing alternating verso and recto leaves. In this copy the blank sides of the leaves have been pasted together to produce a continuous text. This book was designed as a memory guide for the reader. This copy was formerly in the libraries of Dr. Samuel Butler, Bishop of Lichfield and Robert and Sir George Holford."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:13:33.302Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2009rosen0021/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/49039040#catalog-split-13"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Incunabula--Germany--1470"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-13",
+      "catalog",
+      "main-catalog-split-13"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/49039040/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:12.5/0/default.jpg#h=508&w=362",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:25.0/0/default.jpg#h=1016&w=725",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:50.0/0/default.jpg#h=2033&w=1450",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:100.0/0/default.jpg#h=4067&w=2900"
+    ],
+    "index": 15,
+    "item": {
+      "call_number": [
+        "Incun. X .A88"
+      ],
+      "contributors": [
+        "Butler, Samuel, 1774-1839, former owner",
+        "Holford, Robert Stayner, 1808-1892, former owner",
+        "Holford, George Lindsay, 1860-1926, former owner",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[Germany, ca. 1470]"
+      ],
+      "date": "1470",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Incunabula--Germany--1470"
+      ],
+      "language": [
+        "lat"
+      ],
+      "location": [
+        "Germany"
+      ],
+      "medium": [
+        "[30] leaves. illus. 27 cm."
+      ],
+      "notes": [
+        "Block book.",
+        "Printed in brown ink on one side of leaves only, on versos and rectos alternately, so that pairs of printed and blank pages alternately face each other. Of each printed pair, one is text, the other illus.",
+        "Designed to aid in remembering the Gospels by means of symbols.",
+        "LC copy: illus. and initials hand-colored. From leaf [2] to [29] the blank sides are pasted together. Provenance: Bishop Butler, Holford.",
+        "Schreiber, W.L. Handbuch der Holz- und Metallschnitte des XV. Jahrhunderts (3. Aufl.), IV, p. 134-145",
+        "Library of Congress. Lessing J. Rosenwald collection, 21",
+        "Also available in digital form on the Library of Congress Web site."
+      ],
+      "subjects": [
+        "Bible.--Gospels--Study and teaching",
+        "Block books--Specimens",
+        "Germany"
+      ],
+      "summary": [
+        "A block book printed in Germany in the early 1470s, was thought at one time to predate Gutenberg and the art of printing with movable type. This view was held until Allan Stevenson began his research into the paper stocks found in block books and his investigation reveled that only one example contained paper made before 1465. This block book was printed in sepia ink on one side of the leaf only, with the text and image facing alternating verso and recto leaves. In this copy the blank sides of the leaves have been pasted together to produce a continuous text. This book was designed as a memory guide for the reader. This copy was formerly in the libraries of Dr. Samuel Butler, Bishop of Lichfield and Robert and Sir George Holford."
+      ],
+      "title": "Ars memorandi per figuras Evangelistarum"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "49039040",
+    "location": [
+      "germany"
+    ],
+    "location_country": [
+      "germany"
+    ],
+    "locations": [
+      {
+        "germany": "https://www.loc.gov/search/?fa=location:germany&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "germany": "https://www.loc.gov/search/?fa=location_country:germany&fo=json"
+      }
+    ],
+    "medium": [
+      "[30] leaves. illus. 27 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Block book.",
+      "Printed in brown ink on one side of leaves only, on versos and rectos alternately, so that pairs of printed and blank pages alternately face each other. Of each printed pair, one is text, the other illus.",
+      "Designed to aid in remembering the Gospels by means of symbols.",
+      "LC copy: illus. and initials hand-colored. From leaf [2] to [29] the blank sides are pasted together. Provenance: Bishop Butler, Holford.",
+      "Schreiber, W.L. Handbuch der Holz- und Metallschnitte des XV. Jahrhunderts (3. Aufl.), IV, p. 134-145",
+      "Library of Congress. Lessing J. Rosenwald collection, 21"
+    ],
+    "number": [
+      "2026-08-24t17:27:04.100000",
+      "http://www.loc.gov/resource/rbc0001.2009rosen0021",
+      "49039040"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2009rosen0021"
+    ],
+    "number_lccn": [
+      "49039040"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:04.100000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/49039040/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/49039040/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/49039040/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 68,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:12.5/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0021/2009rosen0021.pdf",
+        "representative_index": 8,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "Incun. X .A88",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "gospels",
+      "germany",
+      "study and teaching",
+      "bible",
+      "incunabula",
+      "specimens",
+      "block books"
+    ],
+    "subject_headings": [
+      "Bible.--Gospels--Study and teaching",
+      "Block books--Specimens",
+      "Germany"
+    ],
+    "subjects": [
+      {
+        "bible": "https://www.loc.gov/search/?fa=subject:bible&fo=json"
+      },
+      {
+        "block books": "https://www.loc.gov/search/?fa=subject:block+books&fo=json"
+      },
+      {
+        "germany": "https://www.loc.gov/search/?fa=subject:germany&fo=json"
+      },
+      {
+        "gospels": "https://www.loc.gov/search/?fa=subject:gospels&fo=json"
+      },
+      {
+        "incunabula": "https://www.loc.gov/search/?fa=subject:incunabula&fo=json"
+      },
+      {
+        "specimens": "https://www.loc.gov/search/?fa=subject:specimens&fo=json"
+      },
+      {
+        "study and teaching": "https://www.loc.gov/search/?fa=subject:study+and+teaching&fo=json"
+      }
+    ],
+    "summary": [
+      "A block book printed in Germany in the early 1470s, was thought at one time to predate Gutenberg and the art of printing with movable type. This view was held until Allan Stevenson began his research into the paper stocks found in block books and his investigation reveled that only one example contained paper made before 1465. This block book was printed in sepia ink on one side of the leaf only, with the text and image facing alternating verso and recto leaves. In this copy the blank sides of the leaves have been pasted together to produce a continuous text. This book was designed as a memory guide for the reader. This copy was formerly in the libraries of Dr. Samuel Butler, Bishop of Lichfield and Robert and Sir George Holford."
+    ],
+    "timestamp": "2026-08-26T15:23:47.015Z",
+    "title": "Ars memorandi per figuras Evangelistarum",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/49039040/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038879",
+        "http://www.loc.gov/item/49038879/",
+        "https://search.catalog.loc.gov/instances/2fa4ac40-5f11-53ab-a3fa-fb4d54c20c05",
+        "http://www.loc.gov/resource/rbc.2009rosen0019/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0019.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "holford, george lindsay",
+        "inglis, john bellingham",
+        "horn, alexander",
+        "hibbert, george",
+        "holford, robert stayner",
+        "vernon, george john warren",
+        "douce, francis",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1470",
+      "dates": [
+        "1470"
+      ],
+      "description": [
+        "One of the block books that has survived in the greatest numbers is the Biblia pauperum, a compendium of scripture prepared for the poor and the minor clergy, providing them with material for prayer and reflection. The general intent of the Biblia pauperum was to harmonize the Old and New Testaments. This block book presents 40 Biblical events illustrated by parallel passages from the Old and New Testaments. Subjects from the life of Christ are found in the central panel of the page accompanied by two parallels from Old Testament history and a witness from the prophets in the adjacent left and right panels. As with all block books, this copy is printed on one side of the leaf only and organized so the printed sides are facing one another. This copy is from the libraries of Alexander Horn, John Bellingham Inglis, Lord Vernon, (George Hibbert, Francis Douce) and Robert and George Holford."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:17:13.163Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038879/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0019:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0019:0006/full/pct:6.25/0/default.jpg#h=279&w=217",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0019:0006/full/pct:12.5/0/default.jpg#h=559&w=435",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0019:0006/full/pct:25.0/0/default.jpg#h=1119&w=870",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0019:0006/full/pct:50.0/0/default.jpg#h=2238&w=1741",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0019:0006/full/pct:100.0/0/default.jpg#h=4476&w=3483"
+      ],
+      "index": 15,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany",
+        "netherlands"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2009rosen0019",
+        "49038879",
+        "2026-08-24t17:27:01.300000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 31.86045,
+      "shelf_id": "Incun. X .B562",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "germany",
+        "netherlands",
+        "bible",
+        "picture bibles",
+        "incunabula"
+      ],
+      "timestamp": "2026-08-26T15:23:47.015Z",
+      "title": "Biblia pauperum",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49038879/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038880",
+        "http://www.loc.gov/item/49038880/",
+        "https://search.catalog.loc.gov/instances/8784c1f1-a5bd-5154-873c-ac3f0b5aed5c",
+        "http://www.loc.gov/resource/rbc.2009rosen0020/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0020.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "renouard, ant. aug. (antoine augustin)"
+      ],
+      "date": "1466",
+      "dates": [
+        "1466"
+      ],
+      "description": [
+        "Ars moriendi, or The Art of Dying is an important genre of book which reveals the medieval Church rituals surrounding the last rites of a dying Christian. The earliest known printing of the Ars moriendi is a block book edition produced in the southern Netherlands around 1450, though this date is still under debate by historians of the subject. By 1500, over eighty printed editions were produced from presses in Germany, France, Italy, the Low Countries, Spain and Great Britain. Hind wrote that its popularity probably comes from the fact that its was intended as a guide to clergy in giving comfort and counsel to the dying. It is composed of ten scenes organized in pairs depicting the countervailing forces of grace and temptation, faith and despair, and good over evil. This copy contains the bookplate of A. A. Renouard. Printed in black ink. Bound into this copy is a leaf from Biblia Pauperum and two additional woodcuts from a later edition of an Ars Memorandi was designed as an aid for semi-literate clergy in remembering the lessons of the Gospels by meands of symbols. Block books were printed from carved wood blocks, incorporating both images and text on only one side of paper."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:10:06.482Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038880/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0020:0020/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0020:0020/full/pct:6.25/0/default.jpg#h=275&w=206",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0020:0020/full/pct:12.5/0/default.jpg#h=550&w=412",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0020:0020/full/pct:25.0/0/default.jpg#h=1101&w=825",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0020:0020/full/pct:50.0/0/default.jpg#h=2203&w=1650",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0020:0020/full/pct:100.0/0/default.jpg#h=4407&w=3300"
+      ],
+      "index": 16,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany",
+        "[germany]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:04.600000",
+        "49038880",
+        "http://www.loc.gov/resource/rbc0001.2009rosen0020"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 27.596008,
+      "shelf_id": "Incun. X .A874",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "death",
+        "germany",
+        "[germany]",
+        "incunabula",
+        "specimens",
+        "block books"
+      ],
+      "timestamp": "2026-08-26T15:23:47.015Z",
+      "title": "Ars moriendi",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49038880/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48040717",
+        "http://www.loc.gov/item/48040717/",
+        "https://search.catalog.loc.gov/instances/3d5feb4a-9005-5302-8b9f-5c4856e934e9",
+        "http://www.loc.gov/resource/rbc.2011rosen0025/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0025.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "regiomontanus, joannes",
+        "lessing j. rosenwald collection (library of congress)",
+        "briefftruck, hans",
+        "stiftsbibliothek st. florian"
+      ],
+      "date": "1474",
+      "dates": [
+        "1474"
+      ],
+      "description": [
+        "Block book. LC copy partly hand colored in red, green, and yellow. Leaves [29-30] bound in after leaf [31]. Limp vellum binding with ms. notes inside. Stamp of the Library of St. Florian. Catalogue of books printed in the XVth century now in the British Museum, I, p. 7 (IA.26) (variations) Schreiber, W.L. Handbuch der Holz- und Metallschnitte des XV. Jahrhunderts (3. Aufl.), IV, p. 406-410 Library of Congress. Lessing J. Rosenwald collection, 25 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:06.274Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48040717/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0025:0004/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0025:0004/full/pct:12.5/0/default.jpg#h=421&w=305",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0025:0004/full/pct:25.0/0/default.jpg#h=843&w=611",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0025:0004/full/pct:50.0/0/default.jpg#h=1686&w=1222",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0025:0004/full/pct:100.0/0/default.jpg#h=3373&w=2445"
+      ],
+      "index": 17,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany",
+        "nuremberg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "48040717",
+        "http://www.loc.gov/resource/rbc0001.2011rosen0025",
+        "2026-08-24t17:27:02.300000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "finding our place in the cosmos: from galileo to sagan and beyond",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection"
+      ],
+      "score": 27.596008,
+      "shelf_id": "Incun. 1474 .M82",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "ephemerides",
+        "germany",
+        "calendar",
+        "nuremberg",
+        "incunabula",
+        "specimens",
+        "block books"
+      ],
+      "timestamp": "2026-08-26T15:25:19.856Z",
+      "title": "Calendarium",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48040717/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49039592",
+        "http://www.loc.gov/item/49039592/",
+        "https://search.catalog.loc.gov/instances/9045185e-c86a-59e7-a318-88b8d7bd6f5e",
+        "http://www.loc.gov/resource/rbc.2011rosen0026/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0026.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1475",
+      "dates": [
+        "1475"
+      ],
+      "description": [
+        "Block book. Leaves printed on both sides. Signatures: [a\u00b9\u2074]. Not clear which version of Ars moriendi, most likely a German translation of: Ars moriendi (Version beginning: Quamvis secundum philosophum tertio Ethicorum) LC copy: illustrations hand-colored. LC copy bound with: Passio Christi (Block book). German., ca. 1470?]. Schreiber, W.L. Handbuch der Holz- und Metallschnitte des XV. Jahrhunderts (3. Aufl.), IV, p. 267-312 (ed. XII, with slight variations) Catalogue of books printed in the XVth century now in the British Museum, I, p. 5 (IA.24) Library of Congress. Lessing J. Rosenwald collection, 26 Also available in digital form on the Library of Congress Web site. LAC ddw 2023-04-04 no edits (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:18:46.019Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49039592/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0026:0048/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0026:0048/full/pct:12.5/0/default.jpg#h=283&w=208",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0026:0048/full/pct:25.0/0/default.jpg#h=566&w=417",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0026:0048/full/pct:50.0/0/default.jpg#h=1132&w=834",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0026:0048/full/pct:100.0/0/default.jpg#h=2264&w=1668"
+      ],
+      "index": 18,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany",
+        "[germany.]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "49039592",
+        "2026-08-24t17:27:05.400000",
+        "http://www.loc.gov/resource/rbc0001.2011rosen0026"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 27.596008,
+      "shelf_id": "Incun. X .P27",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "death",
+        "germany",
+        "[germany.]",
+        "incunabula",
+        "specimens",
+        "block books"
+      ],
+      "timestamp": "2026-08-26T15:25:19.856Z",
+      "title": "Ars moriendi",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49039592/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48036725",
+        "http://www.loc.gov/item/48036725/",
+        "https://search.catalog.loc.gov/instances/3f4e2d71-ec5a-5114-8734-bb77f3d5d36b",
+        "http://www.loc.gov/resource/rbc.2013rosen0046/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0046.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "creussner, friedrich"
+      ],
+      "date": "1473",
+      "dates": [
+        "1473"
+      ],
+      "description": [
+        "Hybrid block book. This copy is illustrated with two leaves of images and text printed in block-book format. The xylographic illustrations contain 12 vignettes depicting lessons from the bible colored by contemporary hand. Initials and paragraph marks supplied are red or blue."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:17:56.734Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48036725/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0046:0007/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0046:0007/full/pct:6.25/0/default.jpg#h=286&w=219",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0046:0007/full/pct:12.5/0/default.jpg#h=573&w=438",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0046:0007/full/pct:25.0/0/default.jpg#h=1147&w=876",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0046:0007/full/pct:50.0/0/default.jpg#h=2295&w=1752",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0046:0007/full/pct:100.0/0/default.jpg#h=4591&w=3504"
+      ],
+      "index": 19,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany",
+        "nuremberg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2013rosen0046",
+        "2026-08-24t17:27:04",
+        "48036725"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 27.596008,
+      "shelf_id": "Incun. 1473 .A7",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "germany",
+        "nuremberg",
+        "incunabula",
+        "specimens",
+        "meditation",
+        "block books"
+      ],
+      "timestamp": "2026-08-26T15:29:11.867Z",
+      "title": "Ars vitae contemplativae",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48036725/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038878",
+        "http://www.loc.gov/item/49038878/",
+        "https://search.catalog.loc.gov/instances/2b63f0cc-db27-5718-8e8c-dbe5057faeff",
+        "http://www.loc.gov/resource/rbc.2023rosen0022/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0022"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1470",
+      "dates": [
+        "1470"
+      ],
+      "description": [
+        "Block book. Printed in brown ink on one side of leaves (22.2-23.5 cm.), which are mounted. The 11 full-page illus. are those described in Schreiber's Manuel, IV, p. 263, 267-312, as ed. VI (with slight variations). No text for ed. VI is known; the 3 pages of text in this version are leaves 1-2 and 4 of Schreiber's ed. IV A. LC copy bound in brown leather. Library of Congress. Lessing J. Rosenwald collection, 22 Schreiber, W.L. Handbuch der Holz- und Metallschnitte des XV. Jahrhunderts (3. Aufl.), IV, p. 263, 267-312, as ed. VI (with slight variations)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:41:38.830Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-15",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038878/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0022:0011/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0022:0011/full/pct:6.25/0/default.jpg#h=358&w=283",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0022:0011/full/pct:12.5/0/default.jpg#h=717&w=566",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0022:0011/full/pct:25.0/0/default.jpg#h=1435&w=1132",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0022:0011/full/pct:50.0/0/default.jpg#h=2870&w=2265",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0022:0011/full/pct:100.0/0/default.jpg#h=5741&w=4530"
+      ],
+      "index": 20,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "49038878",
+        "http://www.loc.gov/resource/rbc0001.2023rosen0022",
+        "2026-09-18t11:22:40.500000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 27.596008,
+      "shelf_id": "Incun. X .A873",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "death",
+        "germany",
+        "incunabula",
+        "specimens",
+        "block books"
+      ],
+      "timestamp": "2026-10-07T13:04:16.678Z",
+      "title": "Ars moriendi",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49038878/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-13",
+      "catalog",
+      "main-catalog-split-13",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "rbc/scd",
+      "rare-book-scan-on-demand-new",
+      "geospatial_applications",
+      "geospatial-applications",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-02",
+      "main-catalog-split-02"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2009rosen0021",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 21.736680507659912,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2009rosen0021/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=15",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "15"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=15",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 15,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797004401.556226,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4103",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0015.jp2",
+      "segment_title": "",
+      "size": 1776680,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0021/0015.jp2",
+      "width": "2889"
+    },
+    {
+      "height": 4103,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:100.0/0/default.jpg",
+      "width": 2889
+    },
+    {
+      "height": 2051,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:50.0/0/default.jpg",
+      "width": 1444
+    },
+    {
+      "height": 1025,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:25.0/0/default.jpg",
+      "width": 722
+    },
+    {
+      "height": 512,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:12.5/0/default.jpg",
+      "width": 361
+    }
+  ],
+  "pagination": {
+    "current": 15,
+    "first": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1",
+    "from": 15,
+    "last": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=17",
+    "next": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=16",
+    "of": 68,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=12"
+      },
+      {
+        "number": 13,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=13"
+      },
+      {
+        "number": 14,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=14"
+      },
+      {
+        "number": 15,
+        "url": null
+      },
+      {
+        "number": 16,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=16"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=17"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=14",
+    "results": "15 - 15",
+    "to": 15,
+    "total": 68
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/ghe/cascade/index.html?appid=580edae150234258a49a3eeb58d9121c",
+        "https://loc.maps.arcgis.com/sharing/rest/content/items/580edae150234258a49a3eeb58d9121c?f=json"
+      ],
+      "campaigns": [],
+      "date": "2019-09-18",
+      "dates": [
+        "2019-09-18T14:07:51Z"
+      ],
+      "description": [
+        "This Story Map will explore major themes in fifteenth-century (incunabula) printing, including: the transition from manuscript to print, early hand-printing methods, the invention typography, and the integration of woodcut illustrations with type."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T13:54:18.043Z",
+      "group": [
+        "geospatial_applications",
+        "geospatial-applications"
+      ],
+      "hassegments": false,
+      "id": "https://www.loc.gov/ghe/cascade/index.html?appid=580edae150234258a49a3eeb58d9121c",
+      "image_url": [
+        "https://loc.maps.arcgis.com/sharing/rest/content/items/580edae150234258a49a3eeb58d9121c/info/thumbnail/thumbnail.png"
+      ],
+      "index": 15,
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "geospatial applications",
+        "rare book and special collections division",
+        "story maps"
+      ],
+      "score": 22.2448,
+      "shelf_id": "https://www.loc.gov/ghe/cascade/index.html?appid=580edae150234258a49a3eeb58d9121c",
+      "subject": [
+        "low countries",
+        "medieval",
+        "germany",
+        "incunabula",
+        "rosenwald",
+        "printing",
+        "xylographic",
+        "renaissance",
+        "fifteenth century",
+        "rare books",
+        "england",
+        "europe",
+        "woodcut",
+        "gutenburg",
+        "france",
+        "incun",
+        "incunables",
+        "block books",
+        "history",
+        "italy",
+        "manuscript",
+        "early printing",
+        "typography",
+        "illustration",
+        "spain",
+        "graphic arts"
+      ],
+      "timestamp": "2026-12-05T20:22:43.585Z",
+      "title": "INCUNABULA",
+      "url": "https://www.loc.gov/ghe/cascade/index.html?appid=580edae150234258a49a3eeb58d9121c"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/24020701",
+        "http://www.loc.gov/item/24020701/",
+        "https://search.catalog.loc.gov/instances/95d47d19-1460-5c85-865e-c5dbf8a57756",
+        "http://www.loc.gov/resource/rbc.2024rosen020701/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.020701"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "joseph baer (firm)",
+        "lessing j. rosenwald reference collection (library of congress)"
+      ],
+      "date": "1923",
+      "dates": [
+        "[1923 TO 9999]"
+      ],
+      "description": [
+        "Serial. LAC ecr 2019-03-28 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-21T13:07:17.521Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-00",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/24020701/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:6.25/0/default.jpg#h=277&w=206",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:12.5/0/default.jpg#h=554&w=412",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:25.0/0/default.jpg#h=1108&w=824",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:50.0/0/default.jpg#h=2217&w=1649",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:100.0/0/default.jpg#h=4435&w=3298"
+      ],
+      "index": 16,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany",
+        "frankfurt am main"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-10-14t15:23:25.200000",
+        "http://www.loc.gov/resource/rbc0001.2024rosen020701",
+        "24020701"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "incunabula typographica (frankfurt a. m.) 1923-current"
+      ],
+      "score": 15.151568,
+      "shelf_id": "Z999 .B14 Z999 .B14 Set 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "bibliographies",
+        "germany",
+        "bibliography",
+        "frankfurt am main",
+        "incunabula",
+        "catalogs"
+      ],
+      "timestamp": "2026-10-21T13:24:20.572Z",
+      "title": "Incunabula typographica",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/24020701/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038723",
+        "http://www.loc.gov/item/49038723/",
+        "https://search.catalog.loc.gov/instances/3d516447-3bf6-5222-9258-40d1b93f7629",
+        "http://www.loc.gov/resource/rbc.2010rosen0018/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0018.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "15??",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "Manuscript on paper. Leaves [3]-[66] numb. 132-195. Leaves [1]-[2], and [67]-[70] on different paper, in different, apparently later, handwriting. Leaves [1]-[2]: Vorred auf das Schempartbuch (rhymed). Leaves [3]-[66]: 64 full page colored drawings of the participants in the Schembart Carnival in N\u00fcrnberg, 1449-1539, with their names, a description of their costumes, and, for some years, an account of the most important events. Leaves [67]-[70]: Gesellentechen vnd Tantz, 1539; Letzte Sch\u00f6nparts Gesellschaft vnd Metzgers Dantz, 1539; Bericht von der Metger vnd Messerer Tantz, auch Vrsprung der Sch\u00f6nbarts Gesellschaft; Sch\u00f6nbarts Krieg, 1503. LC copy bound with Copy 2 of: Solis, Virgil. Wappenb\u00fcchlein. [1555]. Library of Congress. Lessing J. Rosenwald collection, 18 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 167 Library of Congress. Rosenwald Collection (1954), 13 Also available in digital form on the Library of Congress Web site. LAC knj 2019-09-25 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:12.448Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038723/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:6.25/0/default.jpg#h=316&w=252",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:12.5/0/default.jpg#h=632&w=505",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:25.0/0/default.jpg#h=1264&w=1010",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:50.0/0/default.jpg#h=2528&w=2020",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:100.0/0/default.jpg#h=5056&w=4041"
+      ],
+      "index": 17,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany",
+        "nuremberg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2010rosen0018",
+        "2026-08-24t17:27:02.300000",
+        "49038723"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 14.088395,
+      "shelf_id": "Rosenwald 18 NE654.S65 A47",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "social life and customs",
+        "germany",
+        "costume",
+        "carnival",
+        "nuremberg",
+        "nuremberg (germany)"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "Sch\u00f6nbartbuch",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/49038723/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/map55000728",
+        "http://www.loc.gov/item/map55000728/",
+        "https://search.catalog.loc.gov/instances/1bf2058a-465b-58dd-802a-0ce931215629",
+        "http://www.loc.gov/resource/rbc.2003rosen0730/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0730.2"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mercator, rumold",
+        "lessing j. rosenwald collection (library of congress)",
+        "mercator, gerhard"
+      ],
+      "date": "1595",
+      "dates": [
+        "1595"
+      ],
+      "description": [
+        "The first part, originally published in 1585, is composed of three fascicles, each with a special t. p.: Galli\u00e6 tabul\u0119 geographic\u00e6 ; Belgii Inferioris geographic\u00e6 tabul\u0119 ; Germaniae tabul\u0119 geographic\u00e6. The second part, originally published in 1589, has special t. p.: Italiae, Sclavoni\u00e6, et Graeci\u00e6 tabul\u0119 geographic\u0119. The third part, under whose title the work is published, precedes the first and second parts. Left unfinished by the author, it was completed, and the whole work edited and published by his son, Rumold Mercator, in 1595. Relief shown pictorially. Includes indexes. LC copy bound in contemporary brown calf binding stamped in blind, with one border and some vignettes in gilt. The letters T. D. N. G. M. S. appear in gilt on front cover, and the date in gilt, on the back of the book. Library of Congress. Lessing J. Rosenwald collection, 730 List of geographical atlases in the Library of Congress, 3400, 5918 Also available in digital form on the Library of Congress Web site. LC copy from the library of F.E. Lauber, with his bookplate. Conserved; 04-84-021.1 1984 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda LAC knj 2019-07-02 update (2 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:06:44.580Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/map55000728/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0730:005/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0730:005/full/pct:12.5/0/default.jpg#h=307&w=431",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0730:005/full/pct:25.0/0/default.jpg#h=614&w=862",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0730:005/full/pct:50.0/0/default.jpg#h=1229&w=1724",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0730:005/full/pct:100.0/0/default.jpg#h=2458&w=3448"
+      ],
+      "index": 18,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "duisburg",
+        "d\u00fcsseldorf",
+        "germany"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "17315657",
+        "2026-08-24t17:27:04.300000",
+        "map55000728",
+        "http://www.loc.gov/resource/rbc0001.2003rosen0730"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Atlas",
+        "Cosmographicae meditationes de fabrica mvndi et fabricati figvra",
+        "Atlas sive Cosmographicae meditationes de fabrica mundi et fabricati figura"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 14.088395,
+      "shelf_id": "G1007 .A7 1595 G1007 .A7 1595 G1007 .A7 1595",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "duisburg",
+        "germany",
+        "d\u00fcsseldorf",
+        "early maps",
+        "geography",
+        "world atlases"
+      ],
+      "timestamp": "2026-08-26T15:20:20.301Z",
+      "title": "Atlas sive Cosmographicae meditationes de fabrica mvndi et fabricati figvra",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/map55000728/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50041710",
+        "http://www.loc.gov/item/50041710/",
+        "https://search.catalog.loc.gov/instances/480551a2-ddaa-5408-afd2-0d0720ccc51f",
+        "http://www.loc.gov/resource/rbc.2012rosen0013/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0013"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "f\u00fcrstlich oettingen-wallerstein'sche bibliothek",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1518",
+      "dates": [
+        "1518"
+      ],
+      "description": [
+        "Manuscript on paper. Title from label on spine (in modern writing). The illustrations are mounted and consist of colored drawings and woodcuts (South German, ca. 1450-ca. 1500). Cf. Engelbert Baumeister's Formschnitte des 15. Jahrhunderts in den Sammlungen des f\u00fcrstlichen Hauses Oettingen-Wallerstein. Strassburg, 1920, Bd. 2, where the woodcuts are described as no. 18, 23, 25-28, 36-38. No. 16-17, described as belonging to this ms., are wanting. Several other illus. appear to have been removed. Signatures: [a\u00b9\u2070, b\u00b2\u207d\u207a\u207e, c\u00b9\u00b2, d\u00b9\u2074, e\u2078, f\u00b9\u00b2, g-l\u2078, m\u00b9\u2070, n\u2078, o\u00b9\u2070\u207a\u00b9, p-q\u2078, r\u2078\u207a\u00b9, s-z\u2078, A-D\u2078, E\u2076] Cursive script in several hands. Rubricated. Leaf [1a] (in red): Hye nach folgent XV st\u00fccklin des lydens xp\u0304i vnsers he'ren; leaf [207b] (in red): Dsz ist ein bl\u016fm\u0113kr\u0113tzlin dem kindlin Jhs\u0304 vff sin krusses herlin 15\u00f818 vff nicolai dsz; leaves [209a]-[237a] contain more prayers ending: kum zu hilf min\u0113 lest\u0113 not am\u0113. Library of Congress. Lessing J. Rosenwald collection, 13 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 165 Library of Congress. Lessing J. Rosenwald collection (1954), 9 Also available in digital form on the Library of Congress Web site. LC copy: Stamped on several leaves: F. \u00d6ttingen Wallerstein'sche Bibliothek. LC copy: Old binding of stamped red leather over wooden boards; damaged; clasp broken. Formerly identified as Rosenwald ms. no. 4 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:46.508Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50041710/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:25.0/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:25.0/0/default.jpg#h=436&w=334",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:50.0/0/default.jpg#h=873&w=668",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:100.0/0/default.jpg#h=1747&w=1337"
+      ],
+      "index": 19,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2012rosen0013",
+        "2026-08-24t17:27:04.700000",
+        "50041710"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Leiden Christi"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 14.088395,
+      "shelf_id": "Rosenwald 13",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "germany",
+        "jesus christ",
+        "devotional literature",
+        "prayers",
+        "catholic church",
+        "prayers and devotions",
+        "passion"
+      ],
+      "timestamp": "2026-08-26T15:25:19.856Z",
+      "title": "Betrachtungen des Leidens Christi und Gebete f\u00fcr Klosterfrauen",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/50041710/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2008561383",
+        "http://www.loc.gov/item/2008561383/",
+        "https://search.catalog.loc.gov/instances/48485ba6-0f2a-57bd-bcae-3ca3e92d727a",
+        "http://www.loc.gov/resource/rbc.2019rosen0608/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0608"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "oeglin, erhard",
+        "celtis, konrad",
+        "lessing j. rosenwald collection (library of congress)",
+        "horace",
+        "tritonius, petrus"
+      ],
+      "date": "1507",
+      "dates": [
+        "1507"
+      ],
+      "description": [
+        "Settings of first lines of odes of Horace for 4 voices in parts on opposite pages. Library of Congress. Lessing J. Rosenwald collection, 608 Rosenwald Collection (1954 ed.) 438 LC copy not examined he11 2019-02-22 LAC knj 2019-08-26 no edits (2 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:39:40.917Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2008561383/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0608:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0608:0008/full/pct:6.25/0/default.jpg#h=313&w=217",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0608:0008/full/pct:12.5/0/default.jpg#h=626&w=434",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0608:0008/full/pct:25.0/0/default.jpg#h=1252&w=868",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0608:0008/full/pct:50.0/0/default.jpg#h=2504&w=1737",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0608:0008/full/pct:100.0/0/default.jpg#h=5009&w=3474"
+      ],
+      "index": 20,
+      "location": [
+        "germany",
+        "augsburg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2019rosen0608",
+        "2026-08-26t13:27:26.800000",
+        "2008561383"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "other_title": [
+        "Melopiae sive harmoniae tetracenticae"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 14.088395,
+      "shelf_id": "M1490.T83 M4 1507",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "musical settings",
+        "germany",
+        "horace",
+        "augsburg",
+        "part songs"
+      ],
+      "timestamp": "2026-08-29T11:46:52.685Z",
+      "title": "Melopi\u00e6 sive harmoni\u00e6 tetracentic\u00e6 super xxii genera carminum heroicor\u016b elegiacor\u016b,",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/2008561383/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2009rosen0021"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2009rosen0021/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:12.5/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2009rosen0021",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0021/2009rosen0021.pdf",
+    "representative_index": 8,
+    "segment_count": 68,
+    "url": "https://www.loc.gov/resource/rbc.2009rosen0021/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2009rosen0021"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2009rosen0021/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0009/full/pct:12.5/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2009rosen0021",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0021/2009rosen0021.pdf",
+      "representative_index": 8,
+      "segment_count": 68,
+      "url": "https://www.loc.gov/resource/rbc.2009rosen0021/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2009rosen0021/?sp=15"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "holford, george lindsay",
+        "lessing j. rosenwald collection (library of congress)",
+        "butler, samuel",
+        "holford, robert stayner"
+      ],
+      "date": "1470",
+      "dates": [
+        "1470"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:13:33.302Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2009rosen0021/?sp=15",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:12.5/0/default.jpg#h=512&w=361",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:25.0/0/default.jpg#h=1025&w=722",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:50.0/0/default.jpg#h=2051&w=1444",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0021:0015/full/pct:100.0/0/default.jpg#h=4103&w=2889"
+      ],
+      "index": 15,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany"
+      ],
+      "location_country": [
+        "germany"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2026-08-24t17:27:04.100000",
+        "0000000015",
+        "49039040"
+      ],
+      "number_lccn": [
+        "49039040"
+      ],
+      "number_page": [
+        "0000000015"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:04.100000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?sp=15"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2009rosen0021/"
+      ],
+      "shelf_id": "15",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "gospels",
+        "germany",
+        "study and teaching",
+        "bible",
+        "incunabula",
+        "specimens",
+        "block books"
+      ],
+      "timestamp": "2026-08-26T15:23:06.142Z",
+      "title": "Image 15 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?sp=15"
+    }
+  ],
+  "timestamp": 1797004423293,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 15,
+    "first": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1",
+    "from": 15,
+    "last": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=17",
+    "next": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=16",
+    "of": 68,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=12"
+      },
+      {
+        "number": 13,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=13"
+      },
+      {
+        "number": 14,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=14"
+      },
+      {
+        "number": 15,
+        "url": null
+      },
+      {
+        "number": 16,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=16"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=17"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=14",
+    "results": "15 - 15",
+    "to": 15,
+    "total": 68
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=15",
+    "slideshow": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2009rosen0021/?fo=json&sp=15&st=text"
+  }
+}

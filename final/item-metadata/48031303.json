@@ -1,0 +1,1856 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Landino, C., Miscomini, A., Miniatore, B., Perrins, C. W. D., Syston Park Library, F. O. &amp; Lessing J. Rosenwald Collection. (1492) <cite>Formulario DI Lettere & DI Orationi Uolgari Con La Proposta & Risposta</cite>. Florence, Antonio di Bartolommeo Miscomini. [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/48031303/.",
+    "chicago": "Landino, Cristoforo, Antonio Miscomini, Bartolommeo Miniatore, Charles William Dyson Perrins, Former Owner Syston Park Library, and  Lessing J. Rosenwald Collection. <cite>Formulario DI Lettere & DI Orationi Uolgari Con La Proposta & Risposta</cite>. Florence, Antonio di Bartolommeo Miscomini, 1492. Pdf. https://www.loc.gov/item/48031303/.",
+    "mla": "Landino, Cristoforo, et al. <cite>Formulario DI Lettere & DI Orationi Uolgari Con La Proposta & Risposta</cite>. Florence, Antonio di Bartolommeo Miscomini, 1492. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/48031303/&gt;."
+  },
+  "item": {
+    "_version_": 1874858508260737024,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/48031303",
+      "http://www.loc.gov/item/48031303/",
+      "https://search.catalog.loc.gov/instances/9514f035-d922-5a09-88de-17a6e3178832",
+      "http://www.loc.gov/resource/rbc.2020rosen0271/",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.0271"
+    ],
+    "call_number": [
+      "Incun. 1492 .L3 PC1481"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Landino, Cristoforo, 1424-1504",
+      "Miscomini, Antonio, active 1476-1494, printer",
+      "Miniatore, Bartolommeo, attributed name",
+      "Perrins, Charles William Dyson, 1864-1958, former owner",
+      "Syston Park Library (Lincolnshire, England), former owner",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "landino, cristoforo": "https://www.loc.gov/search/?fa=contributor:landino,+cristoforo&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "miniatore, bartolommeo": "https://www.loc.gov/search/?fa=contributor:miniatore,+bartolommeo&fo=json"
+      },
+      {
+        "miscomini, antonio": "https://www.loc.gov/search/?fa=contributor:miscomini,+antonio&fo=json"
+      },
+      {
+        "perrins, charles william dyson": "https://www.loc.gov/search/?fa=contributor:perrins,+charles+william+dyson&fo=json"
+      },
+      {
+        "syston park library (lincolnshire, england)": "https://www.loc.gov/search/?fa=contributor:syston+park+library+%28lincolnshire,+england%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Florence, Antonio di Bartolommeo Miscomini, 1492."
+    ],
+    "date": "1492",
+    "dates": [
+      {
+        "1492": "https://www.loc.gov/search/?dates=1492/1492&fo=json"
+      }
+    ],
+    "description": [
+      "In other editions authorship is attributed to Bartolomeo Miniatore. Library of Congress. Lessing J. Rosenwald collection, 271 Goff, F.R. Incunabula in American libraries, L-41 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 9862 Catalogue of books printed in the XVth century now in the British Museum, VI, p. 641 (IA.27203) IGI 5657 Also available in digital form on the Library of Congress Web site. LC copy: Provenance: Syston Park (bookplate); C.W. Dyson Perrins (bookplate)."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-29T11:35:12.410Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2020rosen0271/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/48031303#catalog-split-06"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Incunabula--Italy--Florence--1492"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-06",
+      "catalog",
+      "main-catalog-split-06"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/48031303/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:12.5/0/default.jpg#h=408&w=286",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:25.0/0/default.jpg#h=817&w=573",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:50.0/0/default.jpg#h=1634&w=1146",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:100.0/0/default.jpg#h=3268&w=2293"
+    ],
+    "index": 3,
+    "item": {
+      "call_number": [
+        "Incun. 1492 .L3 PC1481"
+      ],
+      "contributors": [
+        "Landino, Cristoforo, 1424-1504",
+        "Miscomini, Antonio, active 1476-1494, printer",
+        "Miniatore, Bartolommeo, attributed name",
+        "Perrins, Charles William Dyson, 1864-1958, former owner",
+        "Syston Park Library (Lincolnshire, England), former owner",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "Florence, Antonio di Bartolommeo Miscomini, 1492."
+      ],
+      "date": "1492",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Incunabula--Italy--Florence--1492"
+      ],
+      "language": [
+        "ita"
+      ],
+      "location": [
+        "Italy--Florence"
+      ],
+      "medium": [
+        "[42] leaves. woodcuts: 1 illus., printer's device. 20 cm. (4to)"
+      ],
+      "notes": [
+        "In other editions authorship is attributed to Bartolomeo Miniatore.",
+        "Library of Congress. Lessing J. Rosenwald collection, 271",
+        "Goff, F.R. Incunabula in American libraries, L-41",
+        "Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 9862",
+        "Catalogue of books printed in the XVth century now in the British Museum, VI, p. 641 (IA.27203)",
+        "IGI 5657",
+        "Also available in digital form on the Library of Congress Web site.",
+        "LC copy: Provenance: Syston Park (bookplate); C.W. Dyson Perrins (bookplate)."
+      ],
+      "other_title": [
+        "Formulario di lettere et di orationi volgari con la proposta et risposta"
+      ],
+      "subjects": [
+        "Letter writing, Italian--Early works to 1800",
+        "Italy--Florence"
+      ],
+      "title": "Formulario di lettere & di orationi uolgari con la proposta & risposta"
+    },
+    "language": [
+      "italian"
+    ],
+    "languages": [
+      {
+        "italian": "https://www.loc.gov/search/?fa=language:italian&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "48031303",
+    "location": [
+      "italy",
+      "florence"
+    ],
+    "location_city": [
+      "florence"
+    ],
+    "location_country": [
+      "italy"
+    ],
+    "locations": [
+      {
+        "florence": "https://www.loc.gov/search/?fa=location:florence&fo=json"
+      },
+      {
+        "italy": "https://www.loc.gov/search/?fa=location:italy&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "florence": "https://www.loc.gov/search/?fa=location_city:florence&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location_country:italy&fo=json"
+      }
+    ],
+    "medium": [
+      "[42] leaves. woodcuts: 1 illus., printer's device. 20 cm. (4to)"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "In other editions authorship is attributed to Bartolomeo Miniatore.",
+      "Library of Congress. Lessing J. Rosenwald collection, 271",
+      "Goff, F.R. Incunabula in American libraries, L-41",
+      "Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 9862",
+      "Catalogue of books printed in the XVth century now in the British Museum, VI, p. 641 (IA.27203)",
+      "IGI 5657",
+      "LC copy: Provenance: Syston Park (bookplate); C.W. Dyson Perrins (bookplate)."
+    ],
+    "number": [
+      "48031303",
+      "2026-08-26t13:27:27.200000",
+      "http://www.loc.gov/resource/rbc0001.2020rosen0271"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2020rosen0271"
+    ],
+    "number_lccn": [
+      "48031303"
+    ],
+    "number_source_modified": [
+      "2026-08-26t13:27:27.200000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/48031303/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/48031303/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/48031303/dc"
+      }
+    ],
+    "other_title": [
+      "Formulario di lettere et di orationi volgari con la proposta et risposta"
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 273,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:12.5/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0271/2020rosen0271.pdf",
+        "representative_index": 9,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "Incun. 1492 .L3 PC1481",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "italy",
+      "incunabula",
+      "early works to 1800",
+      "letter writing, italian",
+      "florence"
+    ],
+    "subject_headings": [
+      "Letter writing, Italian--Early works to 1800",
+      "Italy--Florence"
+    ],
+    "subjects": [
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "florence": "https://www.loc.gov/search/?fa=subject:florence&fo=json"
+      },
+      {
+        "incunabula": "https://www.loc.gov/search/?fa=subject:incunabula&fo=json"
+      },
+      {
+        "italy": "https://www.loc.gov/search/?fa=subject:italy&fo=json"
+      },
+      {
+        "letter writing, italian": "https://www.loc.gov/search/?fa=subject:letter+writing,+italian&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-29T11:53:25.284Z",
+    "title": "Formulario di lettere & di orationi uolgari con la proposta & risposta",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/48031303/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058976",
+        "http://www.loc.gov/item/65058976/",
+        "https://search.catalog.loc.gov/instances/68562574-b1a5-5589-afcd-b6909930062b",
+        "http://www.loc.gov/resource/rbc.2006rosen0257/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0257"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "miniatore, bartolommeo",
+        "libri, bartolommeo di",
+        "lessing j. rosenwald collection (library of congress)",
+        "landino, cristoforo"
+      ],
+      "date": "1490",
+      "dates": [
+        "1490"
+      ],
+      "description": [
+        "In other editions authorship is attributed to Bartolomeo Miniatore. Imprint suggested by ISTC. Goff, F.R. Incunabula in American libraries, L-40 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 587 Gesamtkatalog der Wiegendrucke, M16855 Catalogue of books printed in the XVth century now in the British Museum, volume 6, page 656 (IA.27450) Incunabula short title catalogue, il00040000 Library of Congress. Lessing J. Rosenwald collection, 257 Indice generale degli incunaboli delle biblioteche d'Italia, 5659 Sander, M. Livre \u00e0 figures italien depuis 1467 jusqu'\u00e0 1530, 3862 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:06:44.580Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058976/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0257:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0257:0008/full/pct:12.5/0/default.jpg#h=322&w=223",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0257:0008/full/pct:25.0/0/default.jpg#h=645&w=447",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0257:0008/full/pct:50.0/0/default.jpg#h=1290&w=895",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0257:0008/full/pct:100.0/0/default.jpg#h=2580&w=1791"
+      ],
+      "index": 3,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:01",
+        "65058976",
+        "http://www.loc.gov/resource/rbc0001.2006rosen0257"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Formulario di lettere & di orationi volgare con la proposta & risposta",
+        "Formulario di epistole uulagare missiue & reponsiue & altri fiori di ornati parlamenti"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 45.95259,
+      "shelf_id": "Incun. X .L26 PC1481 .E65 1490",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "incunabula",
+        "early works to 1800",
+        "letter writing, italian",
+        "florence"
+      ],
+      "timestamp": "2026-08-26T15:21:31.686Z",
+      "title": "Formulario di lettere & di orationi uolgare con la proposta & risposta",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058976/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/47043545",
+        "http://www.loc.gov/item/47043545/",
+        "https://search.catalog.loc.gov/instances/d241d17e-938d-55ce-81f9-b5d02ea901ff",
+        "http://www.loc.gov/resource/rbc.2020rosen0277/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0277"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "perrins, charles william dyson",
+        "lessing j. rosenwald collection (library of congress)",
+        "augustine",
+        "miscomini, antonio"
+      ],
+      "date": "1493",
+      "dates": [
+        "1493"
+      ],
+      "description": [
+        "Leaf [Ia] (t.p.): Sermoni volgari del venerando doctore Sancto & Aurelio Augustino: padre della regola heremitana, molto deuoti & spirituali ad acquistare lagloria del paradiso. Library of Congress. Lessing J. Rosenwald collection, 277 Goff, F.R. Incunabula in American libraries, A-1322 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 2010 (variation from Reichling) Catalogue of books printed in the XVth century now in the British Museum, VI, p. 642 (IA.27210) Gesamtkatalog der Wiegendrucke, 3010 IGI 1040 LC copy has bookplate of C.W. Dyson Perrins."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:38:24.199Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/47043545/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0277:0002/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0277:0002/full/pct:12.5/0/default.jpg#h=432&w=305",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0277:0002/full/pct:25.0/0/default.jpg#h=864&w=611",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0277:0002/full/pct:50.0/0/default.jpg#h=1729&w=1222",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0277:0002/full/pct:100.0/0/default.jpg#h=3459&w=2444"
+      ],
+      "index": 4,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2026-08-26t13:27:26.800000",
+        "47043545",
+        "http://www.loc.gov/resource/rbc0001.2020rosen0277"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 38.164356,
+      "shelf_id": "Incun. 1493 .A8 BR65",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "incunabula",
+        "translations into italian",
+        "early works to 1800",
+        "sermons, latin",
+        "florence"
+      ],
+      "timestamp": "2026-08-29T11:53:38.436Z",
+      "title": "Sermoni volgari del venerando doctore Sancto & Aurelio Augustino",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/47043545/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48032652",
+        "http://www.loc.gov/item/48032652/",
+        "https://search.catalog.loc.gov/instances/22f1af7e-4d80-5094-904f-0729f5bbe525",
+        "http://www.loc.gov/resource/rbc.2020rosen0295/",
+        "http://www.loc.gov/resource/rbc.2020rosen0295A/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0295.1",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0295A.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "marco",
+        "lessing j. rosenwald collection (library of congress)",
+        "essling, victor mass\u00e9na",
+        "miscomini, antonio"
+      ],
+      "date": "1494",
+      "dates": [
+        "1494"
+      ],
+      "description": [
+        "\"Libri necessarii alla salute humana corporale, temporale, spirituale, et eterna\" (leaf [1b]) contains 18 items. LC copy imperfect: leaves [2], [7], and [8] wanting. Goff, F.R. Incunabula in American libraries, M-257 Hain, L. Repertorium bibliographicum, 11596 (variant) Catalogue of books printed in the XVth century now in the British Museum, VI, p. 644 (IA.27227) Library of Congress. Lessing J. Rosenwald collection, 295 Indice generale degli incunaboli delle biblioteche d'Italia, 6164, 6165 (variant) Also available in digital form on the Library of Congress Web site. LC copy: Provenance: Superexlibris of Prince of Essling."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:01:52.003Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48032652/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0295:0010/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0295:0010/full/pct:12.5/0/default.jpg#h=425&w=278",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0295:0010/full/pct:25.0/0/default.jpg#h=850&w=557",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0295:0010/full/pct:50.0/0/default.jpg#h=1701&w=1115",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0295:0010/full/pct:100.0/0/default.jpg#h=3403&w=2231"
+      ],
+      "index": 5,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2020rosen0295a",
+        "2026-08-07t17:41:00.400000",
+        "http://www.loc.gov/resource/rbc0001.2020rosen0295",
+        "48032652"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Libro delli comandamenti di Dio del Testamento Vecchio et Nuovo et sacri canoni"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 33.915375,
+      "shelf_id": "Incun. 1494 .M3 BV4655 .M373 1494 Incun. 1494. M32",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "incunabula",
+        "ten commandments",
+        "early works to 1800",
+        "florence"
+      ],
+      "timestamp": "2026-08-19T09:56:22.266Z",
+      "title": "Da frate Marco dal Monte Sancta Maria in Gallo ... fv composto qvesto Libro delli comandamenti di Dio del Testamento Vecchio et Nvovo et sacri canoni",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48032652/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/51003495",
+        "http://www.loc.gov/item/51003495/",
+        "https://search.catalog.loc.gov/instances/7377216c-5b85-574c-9f26-b1f802c60eeb",
+        "http://www.loc.gov/resource/rbc.2021rosen0286/",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0286/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jacobus",
+        "lessing j. rosenwald collection (library of congress)",
+        "miscomini, antonio"
+      ],
+      "date": "1493",
+      "dates": [
+        "1493"
+      ],
+      "description": [
+        "Title extracted from leaf [Ia] (t.p.): Libro di givocho di scacchi intitolato de costumi deglhumini & degli offitii de nobili. Library of Congress. Lessing J. Rosenwald collection, 286 Goff, F.R. Incunabula in American libraries, C-419 Hain, L. Repertorium bibliographicum, 4899 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 4900 Catalogue of books printed in the XVth century now in the British Museum, VI, p. 642 (IA.27205) Gesamtkatalog der Wiegendrucke, 6534 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:10:06.482Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/51003495/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0286:0010/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0286:0010/full/pct:12.5/0/default.jpg#h=410&w=305",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0286:0010/full/pct:25.0/0/default.jpg#h=821&w=611",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0286:0010/full/pct:50.0/0/default.jpg#h=1642&w=1222",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0286:0010/full/pct:100.0/0/default.jpg#h=3284&w=2444"
+      ],
+      "index": 6,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0286",
+        "2026-08-24t13:45:53.100000",
+        "51003495"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Libro di givocho di scacchi intitolato De costumi deglhuomini et degli offitii de nobili"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 33.915375,
+      "shelf_id": "Incun. 1493 .C4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "chess",
+        "incunabula",
+        "early works to 1800",
+        "florence"
+      ],
+      "timestamp": "2026-08-26T15:47:43.489Z",
+      "title": "Libro di giuocho di scacchi intitolato De costumi deglhuomini & degli offitii de nobili",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/51003495/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058984",
+        "http://www.loc.gov/item/65058984/",
+        "https://search.catalog.loc.gov/instances/fc986758-865b-53b6-aae1-41239dba6408",
+        "http://www.loc.gov/resource/rbc.2021rosen0287/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0287"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "marco",
+        "lessing j. rosenwald collection (library of congress)",
+        "miscomini, antonio"
+      ],
+      "date": "1494",
+      "dates": [
+        "1494"
+      ],
+      "description": [
+        "Leaf [Ia] (t.p.): La tabvla della salvte. \"Libri necessarii alla salute humana corporale, temporale, spirituale, et eterna\" (leaf [1b]) contains 18 items, as in one of the issues of the author's Libro dei comandamenti di Dio published the same year by this printer. Library of Congress. Lessing J. Rosenwald collection, 287 Goff, F.R. Incunabula in American libraries, M-259 Hain, L. Repertorium bibliographicum, 15348 Catalogue of books printed in the XVth century now in the British Museum, VI, p. 643 (IA.27220) Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:07:26.088Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058984/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0287:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0287:0012/full/pct:12.5/0/default.jpg#h=439&w=312",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0287:0012/full/pct:25.0/0/default.jpg#h=878&w=625",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0287:0012/full/pct:50.0/0/default.jpg#h=1757&w=1251",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0287:0012/full/pct:100.0/0/default.jpg#h=3514&w=2502"
+      ],
+      "index": 7,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0287",
+        "65058984",
+        "2026-08-24t13:45:52.400000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 33.915375,
+      "shelf_id": "Incun. 1494 .M33",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "incunabula",
+        "early works to 1800",
+        "florence",
+        "hygiene"
+      ],
+      "timestamp": "2026-08-26T15:47:43.489Z",
+      "title": "La tabula della salute",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058984/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48033871",
+        "http://www.loc.gov/item/48033871/",
+        "https://search.catalog.loc.gov/instances/41d35697-7e18-545a-b00b-f32dc026c371",
+        "http://www.loc.gov/resource/rbc.2021rosen0281/",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0281/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "cavalca, domenico",
+        "lessing j. rosenwald collection (library of congress)",
+        "miscomini, antonio"
+      ],
+      "date": "1493",
+      "dates": [
+        "1493"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 281 Goff, F.R. Incunabula in American libraries, C-351 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 4788 (variation) Gesamtkatalog der Wiegendrucke, 6424 (variation) IGI 6424 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:11:31.845Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48033871/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0281:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0281:0008/full/pct:12.5/0/default.jpg#h=451&w=309",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0281:0008/full/pct:25.0/0/default.jpg#h=902&w=618",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0281:0008/full/pct:50.0/0/default.jpg#h=1805&w=1236",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0281:0008/full/pct:100.0/0/default.jpg#h=3611&w=2472"
+      ],
+      "index": 8,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0281",
+        "48033871",
+        "2026-08-24t13:45:56.400000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 33.915375,
+      "shelf_id": "Incun. 1493 .C38 BT200 .C3 1493",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "person and offices",
+        "incunabula",
+        "early works to 1800",
+        "jesus christ",
+        "florence"
+      ],
+      "timestamp": "2026-08-26T15:47:43.489Z",
+      "title": "Spechio di croce",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48033871/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-06",
+      "catalog",
+      "main-catalog-split-06",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "paprika-law",
+      "wdlpartner",
+      "catalog-split-01",
+      "world-digital-library-partners",
+      "main-catalog-split-01",
+      "main-catalog",
+      "cph",
+      "miscellaneous-items-high-demand",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "pos",
+      "artist-posters"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2020rosen0271",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.0097742080688477,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2020rosen0271/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=3",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "3"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=3",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 3,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005086.7362094,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "3264",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0003.jp2",
+      "segment_title": "",
+      "size": 1126849,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0271/0003.jp2",
+      "width": "2303"
+    },
+    {
+      "height": 3264,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:100.0/0/default.jpg",
+      "width": 2303
+    },
+    {
+      "height": 1632,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:50.0/0/default.jpg",
+      "width": 1151
+    },
+    {
+      "height": 816,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:25.0/0/default.jpg",
+      "width": 575
+    },
+    {
+      "height": 408,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:12.5/0/default.jpg",
+      "width": 287
+    }
+  ],
+  "pagination": {
+    "current": 3,
+    "first": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1",
+    "from": 3,
+    "last": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=5",
+    "next": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=4",
+    "of": 273,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1"
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": null
+      },
+      {
+        "number": 4,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=5"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=2",
+    "results": "3 - 3",
+    "to": 3,
+    "total": 273
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2022658009",
+        "http://www.loc.gov/item/2022658009/",
+        "https://search.catalog.loc.gov/instances/88b48d99-d8f9-50da-9387-07fb9b83af3b",
+        "http://www.loc.gov/resource/law.2022658009/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "tuscany (grand duchy)",
+        "francesco i"
+      ],
+      "date": "1577",
+      "dates": [
+        "1577"
+      ],
+      "description": [
+        "Commercial law statutes of the city of Florence, as approved on 1577 May 1. Organized in three books, proceeded by a table of contents (5 leaves) and an index (14 leaves)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-24T11:55:56.479Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2022658009/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:6.25/0/default.jpg#h=512&w=365",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:12.5/0/default.jpg#h=1024&w=731",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:25.0/0/default.jpg#h=2049&w=1462",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:50.0/0/default.jpg#h=4098&w=2925",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:100.0/0/default.jpg#h=8196&w=5850"
+      ],
+      "index": 3,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2022658009",
+        "2023-06-29t14:11:03"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Statuti nuoui dlla Corte dlla mercantia et universita de mercatanti dlla citta di Firenza pubblicati l'Anno MDLxxvii a di primo di Maggio Gregorio xiii Pontifice Maximo",
+        "Statuti nuovi della Corte della mercanzia et Universit\u00e0 de mercatanti della citt\u00e0 di Firenza pubblicati l'Anno MDLxxvii a di primo di Maggio Gregorio xiii Pontifice Maximo"
+      ],
+      "partof": [
+        "catalog",
+        "law library medieval and renaissance manuscript books to 1600",
+        "law library of congress"
+      ],
+      "score": 26.03634,
+      "shelf_id": "KKH9851.26 .S88 1577",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "guilds",
+        "politics and government",
+        "commercial law",
+        "early works to 1800",
+        "florence",
+        "law",
+        "florence (italy)"
+      ],
+      "timestamp": "2026-09-24T11:56:42.858Z",
+      "title": "Statuti nuoui d[e]lla Corte d[e]lla mercantia et universita de mercatanti d[e]lla citta di Firenza pubblicati l'Anno MDLxxvii a di primo di Maggio Gregorio xiii Pontifice Maximo : manuscript",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2022658009/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.14393",
+        "http://www.loc.gov/resource/wdl.14393/",
+        "http://lccn.loc.gov/2021670735",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14393/",
+        "http://www.loc.gov/item/2021670735/"
+      ],
+      "campaigns": [],
+      "date": "1557-01-01",
+      "dates": [
+        "1557"
+      ],
+      "description": [
+        "This panoramic view of Florence in 1557 is from the collection of cityscapes and broadsheets that once belonged to the Swedish statesman Count Magnus Gabriel De la Gardie (1622-86). On the left side of the engraving is the coat of arms of the Medici family; on the right, the coat of arms of the city of Florence. The Magnus Gabriel De la Gardie collection consists of 187 engravings from the late 1500s and early 1600s. The prints originally were bound, ordered, and assigned a number. The early provenance of the collection is uncertain. After perusing the correspondence of King Gustav II Adolf and the Dutch philologist and diplomat Johannes Rutgersius, the former national librarian of Sweden E.W. Dahlgren conjectured that the pictures were ordered by the king and purchased by Rutgersius. The collection later was incorporated into the library of Magnus Gabriel De la Gardie, then deposited in the Archive of Antiquities at the end of the 17th century, only to be transferred to the Royal Library in 1780. An exhaustive catalog of the collection was published by Isak Collijn in 1915, Magnus Gabriel de la Gardie's samling af a\u0308ldre stadsvyer och historiska planscher i Kungl. Biblioteket. Dahlgren provides an account of the early provenance of the collection in his article, \"Miscellanea\" in Nordisk tidskrift fo\u0308r bok- och biblioteksva\u0308sen (1920)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T06:24:27.338Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-01",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021670735/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:1.5625/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:1.5625/0/default.jpg#h=115&w=349",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:3.125/0/default.jpg#h=230&w=698",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:6.25/0/default.jpg#h=460&w=1397",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:12.5/0/default.jpg#h=921&w=2795",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:25/0/default.jpg#h=1842&w=5590",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:50/0/default.jpg#h=3685&w=11181",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:3:wdl_14393:DelaG_35_Florence/full/pct:100/0/default.jpg#h=7371&w=22362"
+      ],
+      "index": 4,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "tuscany",
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "application/zip",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-07-16t09:19:30",
+        "2021670735"
+      ],
+      "online_format": [
+        "compressed data",
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "other_title": [
+        "Florentia"
+      ],
+      "partof": [
+        "world digital library",
+        "national library of sweden",
+        "world digital library - partner items",
+        "catalog"
+      ],
+      "score": 17.517956,
+      "shelf_id": "http://lccn.loc.gov/2021670735",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "cityscapes",
+        "cities and towns",
+        "architecture, baroque",
+        "cherubs (art)",
+        "panoramic views",
+        "architecture, renaissance",
+        "florence",
+        "tuscany",
+        "city walls",
+        "santa maria del fiore (cathedral : florence, italy)"
+      ],
+      "timestamp": "2022-09-11T21:48:53.482Z",
+      "title": "Panorama of Florence, 1557.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2021670735/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2006681082",
+        "http://www.loc.gov/item/2006681082/",
+        "https://hdl.loc.gov/loc.pnp/cph.3c10324",
+        "http://www.loc.gov/resource/cph.3c10324/",
+        "https://www.loc.gov/pictures/item/2006681082/",
+        "http://www.loc.gov/pictures/item/2006681082/",
+        "https://www.loc.gov/pictures/collection/cph/item/2006681082/",
+        "http://www.loc.gov/pictures/collection/cph/item/2006681082/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "brunelleschi, filippo",
+        "sgrilli, bernardo sansone"
+      ],
+      "date": "1733-01-01",
+      "dates": [
+        "1733"
+      ],
+      "description": [
+        "Title from item. Illus. in: Descrizione e studj dell'insigne fabbrica di S. Maria del Fiore / Bernardo Sansone Sgrilli. Firenze : B. Paperini, 1733, Fig. IX. Published in: The tradition of technology : Landmarks of Western technology ... / Leonard C. Bruno. Washington, D.C. : Library of Congress, 1995, p. 73."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-08-02T19:49:54.702Z",
+      "group": [
+        "catalog",
+        "cph",
+        "catalog-split-01",
+        "main-catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2006681082/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10324_150px.jpg#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10324t.gif#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10324r.jpg#h=640&w=510",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10324v.jpg#h=1024&w=817"
+      ],
+      "index": 5,
+      "language": [
+        "italian",
+        "english"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2006681082",
+        "2022-06-22t11:11:43",
+        "http://www.loc.gov/item/14553647"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division",
+        "catalog",
+        "miscellaneous items in high demand",
+        "rare book and special collections division"
+      ],
+      "score": 15.014968,
+      "shelf_id": "Illus. in NA5621.F7 S5",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "italy",
+        "domes",
+        "engravings",
+        "cathedrals",
+        "book illustrations",
+        "cutaway drawings",
+        "florence",
+        "santa maria del fiore (cathedral : florence, italy)"
+      ],
+      "timestamp": "2022-08-02T19:51:43.069Z",
+      "title": "Taglio del tamburo, e cupola con sua lanterna",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2006681082/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50032645",
+        "http://www.loc.gov/item/50032645/",
+        "https://search.catalog.loc.gov/instances/5743e257-d500-55b4-ae4f-f7f8d155d9b0",
+        "http://www.loc.gov/resource/rbc.2003rosen1363/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.1363"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1600",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        "Manuscript on paper. Leaves 4-81 so numbered. Title devised by Library staff. Mainly pen and ink diagrsams and drawings, some painted with water colors. Francesco Tensini, whose work La fortificatione was first published in 1624, is quoted on leaves 29 and [102]. Library of Congress. Lessing J. Rosenwald collection, 1363 Also available in digital form on the Library of Congress Web site. The text accompanying part of the illustration is in Italian, a few pages are in Spanish. LAC ddw 2022-02-09 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:14:19.354Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50032645/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg#h=332&w=470",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:50.0/0/default.jpg#h=664&w=941",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:100.0/0/default.jpg#h=1329&w=1882"
+      ],
+      "index": 6,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "50032645",
+        "2026-08-24t17:27:01.700000",
+        "http://www.loc.gov/resource/rbc0001.2003rosen1363"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 14.073412,
+      "shelf_id": "Rosenwald Coll. ms. no. 27",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "military engineering",
+        "military topography"
+      ],
+      "timestamp": "2026-08-26T15:20:20.301Z",
+      "title": "[Sketchbook on military art, including geometry, fortifications, artillery, mechanics, and pyrotechnics]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/50032645/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2004675359/",
+        "http://www.loc.gov/item/2004675359/",
+        "http://www.loc.gov/pictures/item/2004675359/",
+        "https://www.loc.gov/pictures/collection/pos/item/2004675359/",
+        "http://www.loc.gov/pictures/collection/pos/item/2004675359/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g12497",
+        "http://www.loc.gov/resource/cph.3g12497/",
+        "http://lccn.loc.gov/2004675359"
+      ],
+      "campaigns": [],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "1 photomechanical print (poster) : halftone, color ; 100 x 68 cm. | Poster showing a historic street in Florence."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:50.624Z",
+      "group": [
+        "pos",
+        "catalog-split-09",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2004675359/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g12000/3g12400/3g12497_150px.jpg#h=150&w=122"
+      ],
+      "index": 7,
+      "language": [
+        "italian",
+        "english"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2004675359",
+        "http://www.loc.gov/item/13827504",
+        "2018-10-10t12:17:43"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 13.551626,
+      "shelf_id": "POS - It .A01, no. 101 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "italian",
+        "streets",
+        "italy",
+        "travel posters",
+        "color",
+        "florence",
+        "halftone photomechanical prints",
+        "florence (italy)"
+      ],
+      "timestamp": "2022-04-23T07:48:53.801Z",
+      "title": "Firenze",
+      "url": "https://www.loc.gov/item/2004675359/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2007676051/",
+        "http://www.loc.gov/item/2007676051/",
+        "http://www.loc.gov/pictures/item/2007676051/",
+        "https://www.loc.gov/pictures/collection/pos/item/2007676051/",
+        "http://www.loc.gov/pictures/collection/pos/item/2007676051/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13453",
+        "http://www.loc.gov/resource/cph.3g13453/",
+        "http://lccn.loc.gov/2007676051"
+      ],
+      "campaigns": [],
+      "date": "1930-01-01",
+      "dates": [
+        "1930"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 101 x 62 cm. | Poster shows Santa Maria del Fiore, the Duomo of Florence."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:52.588Z",
+      "group": [
+        "pos",
+        "catalog-split-02",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2007676051/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13400/3g13453_150px.jpg#h=150&w=120"
+      ],
+      "index": 8,
+      "language": [
+        "italian",
+        "english"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2008-10-29t11:09:54",
+        "2007676051",
+        "http://www.loc.gov/item/14689509"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 13.551626,
+      "shelf_id": "POS - It .I46, no. 1 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "italian",
+        "italy",
+        "travel posters",
+        "cathedrals",
+        "lithographs",
+        "color",
+        "florence",
+        "santa maria del fiore (cathedral : florence, italy)"
+      ],
+      "timestamp": "2022-04-23T07:51:36.755Z",
+      "title": "Firenze",
+      "url": "https://www.loc.gov/item/2007676051/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2020rosen0271"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2020rosen0271/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:12.5/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2020rosen0271",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 4
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0271/2020rosen0271.pdf",
+    "representative_index": 9,
+    "segment_count": 273,
+    "url": "https://www.loc.gov/resource/rbc.2020rosen0271/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2020rosen0271"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2020rosen0271/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0010/full/pct:12.5/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2020rosen0271",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 4
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0271/2020rosen0271.pdf",
+      "representative_index": 9,
+      "segment_count": 273,
+      "url": "https://www.loc.gov/resource/rbc.2020rosen0271/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2020rosen0271/?sp=3"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "miscomini, antonio",
+        "syston park library (lincolnshire, england)",
+        "perrins, charles william dyson",
+        "landino, cristoforo",
+        "lessing j. rosenwald collection (library of congress)",
+        "miniatore, bartolommeo"
+      ],
+      "date": "1492",
+      "dates": [
+        "1492"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:35:12.410Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2020rosen0271/?sp=3",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:12.5/0/default.jpg#h=408&w=287",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:25.0/0/default.jpg#h=816&w=575",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:50.0/0/default.jpg#h=1632&w=1151",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0271:0003/full/pct:100.0/0/default.jpg#h=3264&w=2303"
+      ],
+      "index": 3,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "location_city": [
+        "florence"
+      ],
+      "location_country": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "48031303",
+        "2026-08-26t13:27:27.200000",
+        "0000000003"
+      ],
+      "number_lccn": [
+        "48031303"
+      ],
+      "number_page": [
+        "0000000003"
+      ],
+      "number_source_modified": [
+        "2026-08-26t13:27:27.200000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Formulario di lettere et di orationi volgari con la proposta et risposta"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?sp=3"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2020rosen0271/"
+      ],
+      "shelf_id": "003",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "incunabula",
+        "early works to 1800",
+        "letter writing, italian",
+        "florence"
+      ],
+      "timestamp": "2026-08-29T11:53:10.094Z",
+      "title": "Image 3 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?sp=3"
+    }
+  ],
+  "timestamp": 1797005087746,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 3,
+    "first": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1",
+    "from": 3,
+    "last": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=5",
+    "next": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=4",
+    "of": 273,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1"
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": null
+      },
+      {
+        "number": 4,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=5"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=2",
+    "results": "3 - 3",
+    "to": 3,
+    "total": 273
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=3",
+    "slideshow": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2020rosen0271/?fo=json&sp=3&st=text"
+  }
+}

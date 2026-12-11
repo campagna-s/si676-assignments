@@ -1,0 +1,1917 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 15.295233,
+      "title": "Alphabet Venture",
+      "url": "https://blogs.loc.gov/international-collections/2018/06/alphabet-venture/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Durand, G., Fust, J., Sch\u00f6ffer, P., Rosenbach, A. S. W., Golitsyn, M. A., La Valli\u00e8re, L. C. D. L. L. D. &amp; Lessing J. Rosenwald Collection. (1459) <cite>Rationale Divinorum Officiorum</cite>. [Mainz Johann Fust and Peter Schoeffer, 6 Oct] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/47043536/.",
+    "chicago": "Durand, Guillaume, Approximately, Johannes Fust, Peter Sch\u00f6ffer, A. S. W Rosenbach, Michel Aleksandrovitsch Golitsyn, Louis C\u00e9sar De Labaume Leblanc De La Valli\u00e8re, and  Lessing J. Rosenwald Collection. <cite>Rationale Divinorum Officiorum</cite>. [Mainz Johann Fust and Peter Schoeffer, 6 Oct, 1459] Pdf. https://www.loc.gov/item/47043536/.",
+    "mla": "Durand, Guillaume, Approximately, et al. <cite>Rationale Divinorum Officiorum</cite>. [Mainz Johann Fust and Peter Schoeffer, 6 Oct, 1459] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/47043536/&gt;."
+  },
+  "item": {
+    "_version_": 1874600054247915520,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/47043536",
+      "http://www.loc.gov/item/47043536/",
+      "https://search.catalog.loc.gov/instances/73c1a3f4-d79c-5057-a7a5-20d306cc584e",
+      "http://www.loc.gov/resource/rbc.2012rosen0029/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0029"
+    ],
+    "call_number": [
+      "Incun. 1459 .D8",
+      "Incun. 1459 .D8 Copy 2 Bound in 2 v., measures 42.2 cm. Made-up copy, wanting leaves [119] and [120]. Two large initials (on leaves [1a], [82a]) printed in red and black, 5 (on leaves [1b], [14b] [27b], [68a], [140a]) in red and blue. For further description and provenance, cf. Thacher. Cat. of the J.B. Thacher coll. of incunabula, no. 1."
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Durand, Guillaume, approximately 1230-1296",
+      "Fust, Johannes, 1400-1466, printer",
+      "Sch\u00f6ffer, Peter, approximately 1425-approximately 1502, printer",
+      "Rosenbach, A. S. W. (Abraham Simon Wolf), 1876-1952, annotator",
+      "Golitsyn, Michel Aleksandrovitsch, 1804-1860, former owner",
+      "La Valli\u00e8re, Louis C\u00e9sar de LaBaume LeBlanc de, 1708-1780, former owner",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "durand, guillaume": "https://www.loc.gov/search/?fa=contributor:durand,+guillaume&fo=json"
+      },
+      {
+        "fust, johannes": "https://www.loc.gov/search/?fa=contributor:fust,+johannes&fo=json"
+      },
+      {
+        "golitsyn, michel aleksandrovitsch": "https://www.loc.gov/search/?fa=contributor:golitsyn,+michel+aleksandrovitsch&fo=json"
+      },
+      {
+        "la valli\u00e8re, louis c\u00e9sar de labaume leblanc de": "https://www.loc.gov/search/?fa=contributor:la+valli%C3%A8re,+louis+c%C3%A9sar+de+labaume+leblanc+de&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "rosenbach, a. s. w. (abraham simon wolf)": "https://www.loc.gov/search/?fa=contributor:rosenbach,+a.+s.+w.+%28abraham+simon+wolf%29&fo=json"
+      },
+      {
+        "sch\u00f6ffer, peter": "https://www.loc.gov/search/?fa=contributor:sch%C3%B6ffer,+peter&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[Mainz] Johann Fust and Peter Schoeffer, 6 Oct. 1459."
+    ],
+    "date": "1459",
+    "dates": [
+      {
+        "1459": "https://www.loc.gov/search/?dates=1459/1459&fo=json"
+      }
+    ],
+    "description": [
+      "Printed by Gutenberg associates Johann Fust and Peter Schoeffer, with in five years of the printing of the Gutenberg Bible. Six large initials (leaves [1a], [1b], [14b], [20a], [86a], [140a]) printed in red and blue, numerous initials and headlines printed in red. The color registration of the printed initials is remarkable."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:06:44.580Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2012rosen0029/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/47043536#catalog-split-00"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Incunabula"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-00",
+      "catalog",
+      "main-catalog-split-00"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/47043536/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:6.25/0/default.jpg#h=307&w=227",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:12.5/0/default.jpg#h=614&w=454",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:25.0/0/default.jpg#h=1229&w=909",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:50.0/0/default.jpg#h=2459&w=1819",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:100.0/0/default.jpg#h=4919&w=3639"
+    ],
+    "index": 9,
+    "item": {
+      "call_number": [
+        "Incun. 1459 .D8",
+        "Incun. 1459 .D8 Copy 2 Bound in 2 v., measures 42.2 cm. Made-up copy, wanting leaves [119] and [120]. Two large initials (on leaves [1a], [82a]) printed in red and black, 5 (on leaves [1b], [14b] [27b], [68a], [140a]) in red and blue. For further description and provenance, cf. Thacher. Cat. of the J.B. Thacher coll. of incunabula, no. 1."
+      ],
+      "contributors": [
+        "Durand, Guillaume, approximately 1230-1296",
+        "Fust, Johannes, 1400-1466, printer",
+        "Sch\u00f6ffer, Peter, approximately 1425-approximately 1502, printer",
+        "Rosenbach, A. S. W. (Abraham Simon Wolf), 1876-1952, annotator",
+        "Golitsyn, Michel Aleksandrovitsch, 1804-1860, former owner",
+        "La Valli\u00e8re, Louis C\u00e9sar de LaBaume LeBlanc de, 1708-1780, former owner",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[Mainz] Johann Fust and Peter Schoeffer, 6 Oct. 1459."
+      ],
+      "date": "1459",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Incunabula"
+      ],
+      "language": [
+        "lat"
+      ],
+      "medium": [
+        "[160] leaves. 41 cm. (fol.)"
+      ],
+      "notes": [
+        "On vellum. Printed in black, red, and blue.",
+        "LC copy: headlines, initials, initial-strokes and paragraph marks supplied in red. Galitzin copy. For binding and provenance, cf. Ricci. Cat. raisonn\u00e9 des premi\u00e8res impress. de Mayence, 65; 29.",
+        "LC copy: Note in Rosenbach's hand in inside front of book",
+        "Goff, F.R. Incunabula in American libraries, D-403",
+        "Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 6471 (variations from Reichling)",
+        "Gesamtkatalog der Wiegendrucke, 9101",
+        "Library of Congress. Lessing J. Rosenwald collection (1977), 29",
+        "Thacher 1",
+        "Also available in digital form on the Library of Congress Web site.",
+        "LC copy: Gift of Lessing J. Rosenwald, 1943-1975. Other provenance information: Duc de la Valliere; Galitzin, Prince Michel Alexadrovitch.",
+        "Copy 2 Volume 2 Conserved; 001444.9, 001883 1974, 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda"
+      ],
+      "subjects": [
+        "Catholic Church--Liturgy",
+        "Germany--Rhineland-Palatinate--Mainz"
+      ],
+      "summary": [
+        "Printed by Gutenberg associates Johann Fust and Peter Schoeffer, with in five years of the printing of the Gutenberg Bible. Six large initials (leaves [1a], [1b], [14b], [20a], [86a], [140a]) printed in red and blue, numerous initials and headlines printed in red. The color registration of the printed initials is remarkable."
+      ],
+      "title": "Rationale divinorum officiorum"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "47043536",
+    "location": [
+      "mainz",
+      "rhineland-palatinate",
+      "germany"
+    ],
+    "location_city": [
+      "mainz"
+    ],
+    "location_country": [
+      "germany"
+    ],
+    "location_state": [
+      "rhineland-palatinate"
+    ],
+    "locations": [
+      {
+        "germany": "https://www.loc.gov/search/?fa=location:germany&fo=json"
+      },
+      {
+        "mainz": "https://www.loc.gov/search/?fa=location:mainz&fo=json"
+      },
+      {
+        "rhineland-palatinate": "https://www.loc.gov/search/?fa=location:rhineland-palatinate&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "mainz": "https://www.loc.gov/search/?fa=location_city:mainz&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "germany": "https://www.loc.gov/search/?fa=location_country:germany&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "rhineland-palatinate": "https://www.loc.gov/search/?fa=location_state:rhineland-palatinate&fo=json"
+      }
+    ],
+    "medium": [
+      "[160] leaves. 41 cm. (fol.)"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "On vellum. Printed in black, red, and blue.",
+      "LC copy: headlines, initials, initial-strokes and paragraph marks supplied in red. Galitzin copy. For binding and provenance, cf. Ricci. Cat. raisonn\u00e9 des premi\u00e8res impress. de Mayence, 65; 29.",
+      "LC copy: Note in Rosenbach's hand in inside front of book",
+      "Goff, F.R. Incunabula in American libraries, D-403",
+      "Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 6471 (variations from Reichling)",
+      "Gesamtkatalog der Wiegendrucke, 9101",
+      "Library of Congress. Lessing J. Rosenwald collection (1977), 29",
+      "Thacher 1",
+      "LC copy: Gift of Lessing J. Rosenwald, 1943-1975. Other provenance information: Duc de la Valliere; Galitzin, Prince Michel Alexadrovitch.",
+      "Copy 2 Volume 2 Conserved; 001444.9, 001883 1974, 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda"
+    ],
+    "number": [
+      "2026-08-24t17:27:04.100000",
+      "47043536",
+      "http://www.loc.gov/resource/rbc0001.2012rosen0029"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2012rosen0029"
+    ],
+    "number_lccn": [
+      "47043536"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:04.100000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/47043536/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/47043536/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/47043536/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 336,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2012rosen0029/2012rosen0029.pdf",
+        "representative_index": 8,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "Incun. 1459 .D8 Incun. 1459 .D8 Copy 2",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "mainz",
+      "liturgy",
+      "incunabula",
+      "germany",
+      "catholic church",
+      "rhineland-palatinate"
+    ],
+    "subject_headings": [
+      "Catholic Church--Liturgy",
+      "Germany--Rhineland-Palatinate--Mainz"
+    ],
+    "subjects": [
+      {
+        "catholic church": "https://www.loc.gov/search/?fa=subject:catholic+church&fo=json"
+      },
+      {
+        "germany": "https://www.loc.gov/search/?fa=subject:germany&fo=json"
+      },
+      {
+        "incunabula": "https://www.loc.gov/search/?fa=subject:incunabula&fo=json"
+      },
+      {
+        "liturgy": "https://www.loc.gov/search/?fa=subject:liturgy&fo=json"
+      },
+      {
+        "mainz": "https://www.loc.gov/search/?fa=subject:mainz&fo=json"
+      },
+      {
+        "rhineland-palatinate": "https://www.loc.gov/search/?fa=subject:rhineland-palatinate&fo=json"
+      }
+    ],
+    "summary": [
+      "Printed by Gutenberg associates Johann Fust and Peter Schoeffer, with in five years of the printing of the Gutenberg Bible. Six large initials (leaves [1a], [1b], [14b], [20a], [86a], [140a]) printed in red and blue, numerous initials and headlines printed in red. The color registration of the printed initials is remarkable."
+    ],
+    "timestamp": "2026-08-26T15:25:25.167Z",
+    "title": "Rationale divinorum officiorum",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/47043536/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48043531",
+        "http://www.loc.gov/item/48043531/",
+        "https://search.catalog.loc.gov/instances/f81e907c-2e0e-50f7-8583-3b3bd61982e4",
+        "http://www.loc.gov/resource/rbc.2012rosen0030/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0030"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "clark, charles w. (charles walker)",
+        "catholic church. pope ( : john xxii)",
+        "sunderland, charles spencer",
+        "lessing j. rosenwald collection (library of congress)",
+        "catholic church. pope ( : clement v)",
+        "giovanni d'andrea",
+        "catholic church. pope ( : benedict xii)",
+        "fust, johannes",
+        "marlborough, george spencer churchill",
+        "brooke, thomas",
+        "sch\u00f6ffer, peter"
+      ],
+      "date": "1460",
+      "dates": [
+        "1460"
+      ],
+      "description": [
+        "Printed on vellum, in black and red. With the gloss of Giovanni d'Andrea. \"Exiui de paradiso\" (bull of Clemens V): leaves [49a]-[50b]. \"Constituc[i]o execrabilis Johannis Pape XXII\": leaf [51a-b]. \"Const[tituti]o extrauaga[n]s ad regime[n] B[e]n[e]dicti P[a]pe XII\": leaf [51b]. LC Quarterly Oct, '45 LC copy: illuminated initial with miniature of Pope on leaf [1a]; initials supplied alternately in red and blue, with ornaments of the other color, a few in red or blue only; some paragraph marks in red or blue. 2 pinholes in lower margin. Catchword in ms. at end of most signatures (verso of leaves [20], [30] and [40]). Cf. Ricci for provenance. Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 5410 Gesamtkatalog der Wiegendrucke, 7077, variant note 2. Ricci. Cat. Mayence, 66; 4 Library of Congress. Lessing J. Rosenwald collection, 30 Also available in digital form on the Library of Congress Web site. Gift of Lessing J. Rosenwald, 1943-1975. Other provenance information: Earl of Sunderland; Duke of Marlborough; Brooke, Sir Thomas; Clark, Charles W. (?). Conserved Library of Congress Conservation Division. Project ID 4601 2020 For treatment information, contact the Conservation Division. pda Conserved; 003408.2 1977 pda"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:04.539Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48043531/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0030:0011/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0030:0011/full/pct:6.25/0/default.jpg#h=360&w=260",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0030:0011/full/pct:12.5/0/default.jpg#h=720&w=521",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0030:0011/full/pct:25.0/0/default.jpg#h=1440&w=1043",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0030:0011/full/pct:50.0/0/default.jpg#h=2880&w=2086",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0030:0011/full/pct:100.0/0/default.jpg#h=5760&w=4172"
+      ],
+      "index": 9,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland",
+        "palatinate",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2012rosen0030",
+        "2026-08-24t17:27:03.400000",
+        "48043531"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 47.458958,
+      "shelf_id": "KBR1540 Incun. 1460 .C3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "incunabula",
+        "germany",
+        "rhineland-palatinate",
+        "canon law"
+      ],
+      "timestamp": "2026-08-26T15:26:40.393Z",
+      "title": "Constitutiones",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48043531/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50049560",
+        "http://www.loc.gov/item/50049560/",
+        "https://search.catalog.loc.gov/instances/0101d825-b7a3-5243-88ec-a0d0dcc1aaa8",
+        "http://www.loc.gov/resource/rbc.2011rosen0034/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0034.2"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hibbert, george",
+        "cicero, marcus tullius",
+        "phillipps, thomas",
+        "fust, johannes",
+        "wilks, john",
+        "lessing j. rosenwald collection (library of congress)",
+        "sch\u00f6ffer, peter"
+      ],
+      "date": "1465",
+      "dates": [
+        "1465"
+      ],
+      "description": [
+        "Printed in black and red on vellum. Includes Marci Tulij Ciceronis Paradoxa leaf [76b-85b] [V]ersus XII Sapientu[m] ... positi in epitaphio Marci Tulij Ciceronis leaf [86a-87b] and Manlio Torquato Flaccus de vite humane breuitate leaf [88a] LC copy: headings of books 1-3 (leaf [1a], [33a], [52a]), printed in red in all other copies described, are supplied in gold letters, with slight variations from printed text; illuminated initials and floral scrollwork at beginning of books 1-3 and the Paradoxa; smaller initials and some paragraph marks supplied in blue or red. LC copy has inscriptions on front flyleaf: From Hibbert's sale and catalogue; Sotheby March 12 1847 696. Other references: This volume was sold in Hibbert's sale of 1829, lot 2058, and in Wilks' sale of March 12 1847, lot 696. Goff, F.R. Incunabula in American libraries, C-575 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 5238 Gesamtkatalog der Wiegendrucke, 6921 Catalogue of books printed in the XVth century now in the British Museum, I, p. 23 (IC.113) Library of Congress. Lessing J. Rosenwald collection, 34 Ricci. Cat. Mayence, 84, 80 F\u00fcrstlich Liechtenstein'sche Fideikommissbibliothek. Katalog der Inkun., 72 Also available in digital form on the Library of Congress Web site. LC copy: Gift of Lessing J. Rosenwald, 1943-1975. Other provenance information: Hibbert, George; Wilks, John; Phillips, Sir Thomas. Conserved; 003408.4 1977 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:12.448Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50049560/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0034:0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0034:0007/full/pct:12.5/0/default.jpg#h=508&w=345",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0034:0007/full/pct:25.0/0/default.jpg#h=1016&w=690",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0034:0007/full/pct:50.0/0/default.jpg#h=2032&w=1380",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0034:0007/full/pct:100.0/0/default.jpg#h=4065&w=2760"
+      ],
+      "index": 10,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland",
+        "palatinate",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "50049560",
+        "http://www.loc.gov/resource/rbc0001.2011rosen0034",
+        "2026-08-24t17:27:01.900000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 47.458958,
+      "shelf_id": "Incun. 1465 .C5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "paradox",
+        "early works to 1800",
+        "ethics",
+        "incunabula",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "timestamp": "2026-08-26T15:25:19.856Z",
+      "title": "De officiis",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/50049560/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48031909",
+        "http://www.loc.gov/item/48031909/",
+        "https://search.catalog.loc.gov/instances/e12890f8-7e42-56bc-b960-ee68a040516c",
+        "http://www.loc.gov/resource/rbc.2013rosen0043/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0043.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "giovanni d'andrea",
+        "catholic church. pope ( : boniface viii)",
+        "fust, johannes",
+        "catholic church",
+        "bixby, william k. (william keeney)",
+        "lessing j. rosenwald collection (library of congress)",
+        "sch\u00f6ffer, peter"
+      ],
+      "date": "1473",
+      "dates": [
+        "1473"
+      ],
+      "description": [
+        "Printed in black and red. With the gloss of Joannes Andre\u00e6. On vellum. Initials and paragraph-marks supplied in red and blue alternately; number of book in red at head of each page; initial on leaf [1a\u0333] illuminated. Chapter headings in right upper corner and table of contents at end in contemporary hand. LC copy: Contemporary stamped calf over wooden boards, with brass corner and center bosses and clasps (one wanting); rebacked. Library of Congress. Lessing J. Rosenwald collection, 43 Goff, F.R. Incunabula in American libraries, B-981 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, *3590 (variations) Catalogue of books printed in the XVth century now in the British Museum, I, p. 29 (IC.177) Gesamtkatalog der Wiegendrucke, 4853, variant Also available in digital form on the Library of Congress Web site. LC copy: Ex libris W.K. Bixby. Rosenwald copy Conserved; 003408.6 1977 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:17:56.734Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48031909/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0043:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0043:0006/full/pct:6.25/0/default.jpg#h=413&w=302",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0043:0006/full/pct:12.5/0/default.jpg#h=827&w=605",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0043:0006/full/pct:25.0/0/default.jpg#h=1654&w=1210",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0043:0006/full/pct:50.0/0/default.jpg#h=3309&w=2420",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0043:0006/full/pct:100.0/0/default.jpg#h=6618&w=4840"
+      ],
+      "index": 11,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland",
+        "palatinate",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "48031909",
+        "2026-08-24t17:27:05.800000",
+        "http://www.loc.gov/resource/rbc0001.2013rosen0043"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 47.458958,
+      "shelf_id": "KBR1530 Incun. 1473 .C38 Incun. 1473 .C38 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "incunabula",
+        "germany",
+        "rhineland-palatinate",
+        "canon law"
+      ],
+      "timestamp": "2026-08-26T15:28:56.763Z",
+      "title": "Liber sextus decretalium",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48031909/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48033717",
+        "http://www.loc.gov/item/48033717/",
+        "https://search.catalog.loc.gov/instances/7764effd-e344-5247-a529-d4a5002fa735",
+        "http://www.loc.gov/resource/rbc.2013rosen0033/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0033.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "clark, charles w. (charles walker)",
+        "sunderland, charles spencer",
+        "ives, brayton",
+        "giovanni d'andrea",
+        "hoe, robert",
+        "catholic church. pope ( : boniface viii)",
+        "fust, johannes",
+        "catholic church",
+        "lessing j. rosenwald collection (library of congress)",
+        "sch\u00f6ffer, peter"
+      ],
+      "date": "1465",
+      "dates": [
+        "1465"
+      ],
+      "description": [
+        "Printed in red and black on vellum. With the gloss of Joannes Andreae. Includes Joannes Andreae's Super arboribus consanguinitatis et affinitatis (leaves [1a-4b]). LC copy: illuminated capital with miniature of the Pope on leaf [5a]; capitals supplied alternately in red and blue with ornaments of the other color. Cf. Ricci for provenance and binding. Provenance Notes: (Since Rebound) Other References: Library of Robert Hoe, I, p. 76 Goff, F.R. Incunabula in American libraries, B-976 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 3586. Gesamtkatalog der Wiegendrucke, 4848 Ricci. Cat. Mayence, 83; 23 Catalogue of books printed in the XVth century now in the British Museum, I, p. 23 (IC.113) Library of Congress. Lessing J. Rosenwald collection, 33 Also available in digital form on the Library of Congress Web site. Gift of Lessing J. Rosenwald, 1943-1975. Other provenance information: Earl of Sunderland; Ives, Brayton; Hoe, Robert; Clark, Charles W. Conserved; 003408.3 1977 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:46.508Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48033717/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0033:0015/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0033:0015/full/pct:6.25/0/default.jpg#h=427&w=329",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0033:0015/full/pct:12.5/0/default.jpg#h=854&w=658",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0033:0015/full/pct:25.0/0/default.jpg#h=1709&w=1316",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0033:0015/full/pct:50.0/0/default.jpg#h=3419&w=2633",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0033:0015/full/pct:100.0/0/default.jpg#h=6839&w=5266"
+      ],
+      "index": 12,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland",
+        "palatinate",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:03.100000",
+        "48033717",
+        "http://www.loc.gov/resource/rbc0001.2013rosen0033"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 47.458958,
+      "shelf_id": "KBR1530 Incun. 1465 .C35",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "incunabula",
+        "germany",
+        "rhineland-palatinate",
+        "canon law"
+      ],
+      "timestamp": "2026-08-26T15:28:35.743Z",
+      "title": "Liber sextus Decretalium",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48033717/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48037378",
+        "http://www.loc.gov/item/48037378/",
+        "https://search.catalog.loc.gov/instances/e356788b-bdef-55da-a399-db73c9568e72",
+        "http://www.loc.gov/resource/rbc.2013rosen0032v1/",
+        "http://www.loc.gov/resource/rbc.2013rosen0032v2/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0032v1.1",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0032v2.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bishop, cortlandt f. (cortlandt field)",
+        "lothian, william schomberg robert kerr",
+        "ellys, richard",
+        "otto vollbehr collection (library of congress)",
+        "fust, johannes",
+        "lessing j. rosenwald collection (library of congress)",
+        "sch\u00f6ffer, peter"
+      ],
+      "date": "1462",
+      "dates": [
+        "1462"
+      ],
+      "description": [
+        "Title from incipit, leaf [1]1. Imprint from colophon, leaf [49]6. Signatures: [1-8]\u00b9\u2070 [9-10]\u2078 [11-23]\u00b9\u2070 [24-25]\u2078, [26-38]\u00b9\u2070 [39]\u00b9\u00b2 [40-48]\u00b9\u2070 [49]\u2076([49]5+1). New Testament: leaves [40]1-[49]6. Printed in red and black; initials and chapter numbers in red or blue, some initials stamped blind. Spaces left for other initials and chapter numbers, and for some titles to be supplied by hand. With a printer's device and date (Anno Mcccclxij) in red on leaf [25]8; printer's device at colophon, leaf [49]6. LC copy: bound in 2 volumes (v. 1 ends with gathering [25], v. 2 begins with gathering [26].) Printed on paper. Initials on leaves volume 1, leaves [1]1 and [1]4 supplied in gold and colors; large pen-drawn initials in two or three colors: red, blue, and mauve; smaller initials and chapter numbers supplied in red or blue and some chapter headings in red where omitted by the printer; initial strokes in red; names of books written in alternate red/blue letters at top of each page. Contemporary marginal notes. Dutch 18th cent. red morocco binding, gold tooled. Goff, F.R. Incunabula in American libraries, B-529 Hain, L. Repertorium bibliographicum, 3050* (variant) Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 3050 Gesamtkatalog der Wiegendrucke, 4204 (with red incipits in both vols. and variant 1 of colophon) Catalogue of books printed in the XVth century now in the British Museum, volume I, pages 22-23 (IC. 101, IC. 102, IC. 103, IC. 104) Incunabula Short Title Catalogue, ib00529000 Library of Congress. Lessing J. Rosenwald collection (1977), 32 Library of Congress. Rosenwald collection (1954), 26 Also available in digital form on the Library of Congress Web site. LC copy: gift of Lessing J. Rosenwald. Inscriptions, leaves [1]1, [26]1: Ex Bibliotheca FF. Cruciferorum Coloniensium. Other former owners: Sir Richard Ellys; Marquess of Lothian. With the bookplate of Cortlandt F. Bishop. BS75 1462 Copy 1 formerly classed under Incun. 1462 .B5 Copy 1. he04 2019-08-23"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:48:48.031Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48037378/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0032v1:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0032v1:0008/full/pct:6.25/0/default.jpg#h=402&w=294",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0032v1:0008/full/pct:12.5/0/default.jpg#h=805&w=589",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0032v1:0008/full/pct:25.0/0/default.jpg#h=1610&w=1179",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0032v1:0008/full/pct:50.0/0/default.jpg#h=3221&w=2358",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0032v1:0008/full/pct:100.0/0/default.jpg#h=6442&w=4716"
+      ],
+      "index": 13,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland",
+        "palatinate",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-07t17:40:57.400000",
+        "48037378",
+        "http://www.loc.gov/resource/rbc0001.2013rosen0032v2",
+        "http://www.loc.gov/resource/rbc0001.2013rosen0032v1"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Uniform title : Bible. Latin. Vulgate. 1462"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 47.458958,
+      "shelf_id": "BS75 1462 BS75 1462 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "rhineland-palatinate",
+        "incunabula",
+        "germany"
+      ],
+      "timestamp": "2026-08-19T09:29:06.948Z",
+      "title": "Incip[it] ep[is]t[o]la s[an]c[t]i iheronimi ad paulinu[m] p[re]sbiteru[m], de om[ni]b[us] diuine historie libris",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48037378/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/55053205",
+        "http://www.loc.gov/item/55053205/",
+        "https://search.catalog.loc.gov/instances/126bdf6e-734d-5b51-83fc-83bc02a65552",
+        "http://www.loc.gov/resource/rbc.2013rosen0036/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0036.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "justinian i",
+        "herzogliche \u00f6ffentliche bibliothek (meiningen, germany)",
+        "bernhard i",
+        "accursius, franciscus",
+        "lessing j. rosenwald collection (library of congress)",
+        "sch\u00f6ffer, peter",
+        "accursius"
+      ],
+      "date": "1468",
+      "dates": [
+        "1468"
+      ],
+      "description": [
+        "One of four books of the Corpus juris civilis originally issued from 529 to 534 by order of Justinian I, Byzantine Emperor. The glosses variously attributed to Accursius glossator and Franciscus Accursius. Cf. Savigny, Geschichte des r\u00f6m. Rechts im Mittelalter, v. 5, p. 288; Bib. nat. LC copy wanting the printer's device on verso of last leaf. Ms. notes throughout text; motto of Bernhard, Herzog von Saxe-Meiningen (I.V.C.T.), in ms. on lower margin of 1st leaf. Hain, L. Repertorium bibliographicum, 9489 Goff, F.R. Incunabula in American libraries, J-506 Gesamtkatalog der Wiegendrucke, 7580 Catalogue of books printed in the XVth century now in the British Museum, I, p. 25 (IC.129) Library of Congress. Lessing J. Rosenwald collection, 36 Meinigen. Herzogl. \u00d6ffentliche Bibliothek. Sch\u00e4tze, p. 8 (Inc. 38) Also available in digital form on the Library of Congress Web site. LC copy: Initial abbreviation and date in lower margins of 1st leaf in ink (I.V.C.T. / 1675 / B.H.Z.S.) with a pencil expansion which reads \"In Vulneribus Christi Triumphi / 1675 / Bernhard Herzog zu Sachsen\" on the verso of the front free end paper; 19th century library stamp: Herzoglicher S. Meiningischer Bibliothek. LC copy: Gift of Lessing J. Rosenwald, 1943-1975. Other provenance information: Bernhard, Herzog von Saxe-Meiningen. Conserved; 003408.5 1977 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda Formerly identified in Rosenwald under Law."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:07:26.088Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/55053205/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0036:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0036:0006/full/pct:6.25/0/default.jpg#h=388&w=280",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0036:0006/full/pct:12.5/0/default.jpg#h=776&w=560",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0036:0006/full/pct:25.0/0/default.jpg#h=1553&w=1120",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0036:0006/full/pct:50.0/0/default.jpg#h=3107&w=2241",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2013rosen0036:0006/full/pct:100.0/0/default.jpg#h=6215&w=4482"
+      ],
+      "index": 14,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland",
+        "palatinate",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "55053205",
+        "2026-08-24t17:27:01.800000",
+        "http://www.loc.gov/resource/rbc0001.2013rosen0036"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 42.039124,
+      "shelf_id": "Incun. 1468 .C65",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "roman law",
+        "sources",
+        "incunabula",
+        "germany",
+        "rhineland-palatinate"
+      ],
+      "timestamp": "2026-08-26T15:28:35.743Z",
+      "title": "Institutiones, cum glossa",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/55053205/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-00",
+      "catalog",
+      "main-catalog-split-00",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "gmd.mar",
+      "general-maps",
+      "wdlpartner",
+      "world-digital-library-partners",
+      "main-catalog",
+      "rbc/scd",
+      "rare-book-scan-on-demand-new",
+      "geospatial_applications",
+      "geospatial-applications",
+      "cph",
+      "miscellaneous-items-high-demand"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2012rosen0029",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 5.665102243423462,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2012rosen0029/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=9",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "9"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=9",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 9,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797004369.2010121,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4919",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0009.jp2",
+      "segment_title": "",
+      "size": 2681973,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2012rosen0029/0009.jp2",
+      "width": "3639"
+    },
+    {
+      "height": 4919,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:100.0/0/default.jpg",
+      "width": 3639
+    },
+    {
+      "height": 2459,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:50.0/0/default.jpg",
+      "width": 1819
+    },
+    {
+      "height": 1229,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:25.0/0/default.jpg",
+      "width": 909
+    },
+    {
+      "height": 614,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:12.5/0/default.jpg",
+      "width": 454
+    },
+    {
+      "height": 307,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:6.25/0/default.jpg",
+      "width": 227
+    }
+  ],
+  "pagination": {
+    "current": 9,
+    "first": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1",
+    "from": 9,
+    "last": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=11",
+    "next": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=10",
+    "of": 336,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=7"
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": null
+      },
+      {
+        "number": 10,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=10"
+      },
+      {
+        "number": 11,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=11"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=8",
+    "results": "9 - 9",
+    "to": 9,
+    "total": 336
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018588066",
+        "http://www.loc.gov/item/2018588066/",
+        "https://search.catalog.loc.gov/instances/d6b83f60-930f-5b42-973f-7277661f8ef1",
+        "https://hdl.loc.gov/loc.gmd/g6299m.fi000238",
+        "http://www.loc.gov/resource/g6299m.fi000238/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "j\u00e4ck, c. (carl)",
+        "fillmore, millard",
+        "humbert, c. j."
+      ],
+      "date": "1793",
+      "dates": [
+        "1793"
+      ],
+      "description": [
+        "Relief shown by hachures. Includes indexes to troop emplacements. LC copy sectioned into 12 and mounted on cloth, folding to 20 x 24 cm. Dark stain in upper section, second section from the right. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:51.697Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-12",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-12"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018588066/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6299/g6299m/fi000238.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6299/g6299m/fi000238.gif#h=150&w=235",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6299:g6299m:fi000238/full/pct:12.5/0/default.jpg#h=866&w=1359",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6299:g6299m:fi000238/full/pct:25/0/default.jpg#h=1732&w=2718"
+      ],
+      "index": 9,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "mainz",
+        "rhineland",
+        "palatinate",
+        "germany",
+        "rhineland-palatinate",
+        "france"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t12:27:53",
+        "sheet",
+        "2025-06-07t08:58:16.700000",
+        "2018588066"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Manuscript title on verso: Environs of Mayenz",
+        "Environs of Mayenz"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns",
+        "general maps"
+      ],
+      "score": 41.385117,
+      "shelf_id": "G6299.M25 1794 .H8",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "revolution",
+        "mainz",
+        "early works to 1800",
+        "rhineland-palatinate",
+        "early maps",
+        "germany",
+        "maps",
+        "history",
+        "mainz (rhineland-palatinate, germany)",
+        "france"
+      ],
+      "timestamp": "2026-04-29T16:10:30.551Z",
+      "title": "Plan der Belagerung von Maynz : nebst den vorhergegangenen Positionen bey Wickert und Hochheim im Jahr 1793",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2018588066/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021669232",
+        "http://www.loc.gov/resource/wdl.595/",
+        "http://www.loc.gov/item/2021669232/",
+        "https://hdl.loc.gov/loc.wdl/wdl.595",
+        "http://www.loc.gov/resource/gdcwdl.wdl_00595/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "charlemagne, emperor, 742-814"
+      ],
+      "date": "0812-01-01",
+      "dates": [
+        "0812"
+      ],
+      "description": [
+        "Charlemagne (742--814) was crowned emperor of the Romans in 800. Yet coins bearing his imperial title are so rare that it is believed that he had them minted only after 812, when he received recognition as emperor of the West by the emperor of the Eastern Roman Empire. This denier silver coin is typical of those produced during the Carolingian Renaissance, a period in which art, culture, and religion flourished under the influence of Charlemagne. Such coins include a classical imperial bust and a reverse side often inspired by Roman coinage: a city gate (at Arles, Rouen, or Trier), a ship (at Quentovic or Dorestad), minting tools (at Melle), or a temple such as here. The coins were marked with letters under the bust indicating where they were made. The M on this coin stands for Mainz; those marked with C were made in Cologne, F in Frankfurt, and V in Worms. Specimens without letters are attributable to Aix-la-Chapelle. This coin contains what appears to be an actual portrait of Charlemagne, making it comparable in importance to the literary portrait by Einhard in his biography of Charlemagne written shortly after the emperor's death or to the ninth-century equestrian statue of Charlemagne now in the Louvre Museum."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T06:11:46.669Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-01",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021669232/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:59:5:wdl_00595:D0000001/full/pct:25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:59:5:wdl_00595:D0000001/full/pct:25/0/default.jpg#h=202&w=384",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:59:5:wdl_00595:D0000001/full/pct:50/0/default.jpg#h=405&w=768",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:59:5:wdl_00595:D0000001/full/pct:100/0/default.jpg#h=811&w=1536"
+      ],
+      "index": 10,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland palatinate",
+        "germany"
+      ],
+      "mime_type": [
+        "application/zip",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021669232",
+        "2021-07-16t09:09:38"
+      ],
+      "online_format": [
+        "compressed data",
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "national library of france",
+        "world digital library",
+        "catalog"
+      ],
+      "score": 19.1046,
+      "shelf_id": "http://lccn.loc.gov/2021669232",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "coins, carolingian",
+        "portraits",
+        "rhineland palatinate",
+        "charlemagne, emperor, 742-814",
+        "812 to 814",
+        "coins",
+        "kings and rulers",
+        "germany"
+      ],
+      "timestamp": "2022-09-11T21:46:38.035Z",
+      "title": "Denier.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2021669232/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50041710",
+        "http://www.loc.gov/item/50041710/",
+        "https://search.catalog.loc.gov/instances/480551a2-ddaa-5408-afd2-0d0720ccc51f",
+        "http://www.loc.gov/resource/rbc.2012rosen0013/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0013"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "f\u00fcrstlich oettingen-wallerstein'sche bibliothek"
+      ],
+      "date": "1518",
+      "dates": [
+        "1518"
+      ],
+      "description": [
+        "Manuscript on paper. Title from label on spine (in modern writing). The illustrations are mounted and consist of colored drawings and woodcuts (South German, ca. 1450-ca. 1500). Cf. Engelbert Baumeister's Formschnitte des 15. Jahrhunderts in den Sammlungen des f\u00fcrstlichen Hauses Oettingen-Wallerstein. Strassburg, 1920, Bd. 2, where the woodcuts are described as no. 18, 23, 25-28, 36-38. No. 16-17, described as belonging to this ms., are wanting. Several other illus. appear to have been removed. Signatures: [a\u00b9\u2070, b\u00b2\u207d\u207a\u207e, c\u00b9\u00b2, d\u00b9\u2074, e\u2078, f\u00b9\u00b2, g-l\u2078, m\u00b9\u2070, n\u2078, o\u00b9\u2070\u207a\u00b9, p-q\u2078, r\u2078\u207a\u00b9, s-z\u2078, A-D\u2078, E\u2076] Cursive script in several hands. Rubricated. Leaf [1a] (in red): Hye nach folgent XV st\u00fccklin des lydens xp\u0304i vnsers he'ren; leaf [207b] (in red): Dsz ist ein bl\u016fm\u0113kr\u0113tzlin dem kindlin Jhs\u0304 vff sin krusses herlin 15\u00f818 vff nicolai dsz; leaves [209a]-[237a] contain more prayers ending: kum zu hilf min\u0113 lest\u0113 not am\u0113. Library of Congress. Lessing J. Rosenwald collection, 13 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 165 Library of Congress. Lessing J. Rosenwald collection (1954), 9 Also available in digital form on the Library of Congress Web site. LC copy: Stamped on several leaves: F. \u00d6ttingen Wallerstein'sche Bibliothek. LC copy: Old binding of stamped red leather over wooden boards; damaged; clasp broken. Formerly identified as Rosenwald ms. no. 4 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:46.508Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50041710/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:25.0/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:25.0/0/default.jpg#h=436&w=334",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:50.0/0/default.jpg#h=873&w=668",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0013:0001/full/pct:100.0/0/default.jpg#h=1747&w=1337"
+      ],
+      "index": 11,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "50041710",
+        "2026-08-24t17:27:04.700000",
+        "http://www.loc.gov/resource/rbc0001.2012rosen0013"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Leiden Christi"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 17.46945,
+      "shelf_id": "Rosenwald 13",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "devotional literature",
+        "passion",
+        "jesus christ",
+        "prayers and devotions",
+        "germany",
+        "catholic church",
+        "prayers"
+      ],
+      "timestamp": "2026-08-26T15:25:19.856Z",
+      "title": "Betrachtungen des Leidens Christi und Gebete f\u00fcr Klosterfrauen",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/50041710/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/24020701",
+        "http://www.loc.gov/item/24020701/",
+        "https://search.catalog.loc.gov/instances/95d47d19-1460-5c85-865e-c5dbf8a57756",
+        "http://www.loc.gov/resource/rbc.2024rosen020701/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.020701"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "joseph baer (firm)",
+        "lessing j. rosenwald reference collection (library of congress)"
+      ],
+      "date": "1923",
+      "dates": [
+        "[1923 TO 9999]"
+      ],
+      "description": [
+        "Serial. LAC ecr 2019-03-28 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-21T13:07:17.521Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-00",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/24020701/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:6.25/0/default.jpg#h=277&w=206",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:12.5/0/default.jpg#h=554&w=412",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:25.0/0/default.jpg#h=1108&w=824",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:50.0/0/default.jpg#h=2217&w=1649",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen020701:0008/full/pct:100.0/0/default.jpg#h=4435&w=3298"
+      ],
+      "index": 12,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "frankfurt am main",
+        "germany"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-10-14t15:23:25.200000",
+        "24020701",
+        "http://www.loc.gov/resource/rbc0001.2024rosen020701"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "incunabula typographica (frankfurt a. m.) 1923-current",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog",
+        "rare book selections"
+      ],
+      "score": 15.151568,
+      "shelf_id": "Z999 .B14 Z999 .B14 Set 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "frankfurt am main",
+        "bibliography",
+        "bibliographies",
+        "incunabula",
+        "germany",
+        "catalogs"
+      ],
+      "timestamp": "2026-10-21T13:24:20.572Z",
+      "title": "Incunabula typographica",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/24020701/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/ghe/cascade/index.html?appid=968ad639b1534674925b785bf5ac8dae",
+        "https://loc.maps.arcgis.com/sharing/rest/content/items/968ad639b1534674925b785bf5ac8dae?f=json"
+      ],
+      "campaigns": [],
+      "date": "2023-02-27",
+      "dates": [
+        "2023-02-27T20:07:36Z"
+      ],
+      "description": [
+        "This Story Map provides a visual journey through the Giant Bible of Mainz, a lavish yet unfinished Middle-Rhenish manuscript written at the same time as Johannes Gutenberg was printing his famous bible."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T13:54:18.043Z",
+      "group": [
+        "geospatial_applications",
+        "geospatial-applications"
+      ],
+      "hassegments": false,
+      "id": "https://www.loc.gov/ghe/cascade/index.html?appid=968ad639b1534674925b785bf5ac8dae",
+      "image_url": [
+        "https://loc.maps.arcgis.com/sharing/rest/content/items/968ad639b1534674925b785bf5ac8dae/info/thumbnail/thumbnail1653484241361.png"
+      ],
+      "index": 13,
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "geospatial applications",
+        "rare book and special collections division",
+        "story maps"
+      ],
+      "score": 15.08459,
+      "shelf_id": "https://www.loc.gov/ghe/cascade/index.html?appid=968ad639b1534674925b785bf5ac8dae",
+      "subject": [
+        "mainz",
+        "scribe",
+        "bible",
+        "medieval manuscripts",
+        "germany",
+        "illumination",
+        "codex",
+        "gutenberg"
+      ],
+      "timestamp": "2026-12-05T20:22:43.585Z",
+      "title": "The Giant Bible of Mainz",
+      "url": "https://www.loc.gov/ghe/cascade/index.html?appid=968ad639b1534674925b785bf5ac8dae"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2017660183/",
+        "http://www.loc.gov/item/2017660183/",
+        "http://www.loc.gov/pictures/item/2017660183/",
+        "https://www.loc.gov/pictures/collection/cph/item/2017660183/",
+        "http://www.loc.gov/pictures/collection/cph/item/2017660183/",
+        "http://www.loc.gov/resource/ppmsca.52625/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.52625",
+        "http://lccn.loc.gov/2017660183"
+      ],
+      "campaigns": [],
+      "date": "1890-01-01",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : color photochrom ; sheet 12 x  17 cm. | Image shows Burg Gutenfels (also known as Caub Castle)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T02:22:54.686Z",
+      "group": [
+        "cph",
+        "catalog-split-02",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017660183/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52600/52625_150px.jpg#h=108&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52600/52625r.jpg#h=462&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52600/52625v.jpg#h=738&w=1024"
+      ],
+      "index": 14,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "rhineland",
+        "rhineland-palatinate",
+        "germany",
+        "palatinate"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "sheet",
+        "http://www.loc.gov/item/19831182",
+        "2017-07-28t09:03:26",
+        "2017660183"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "photochrom prints",
+        "miscellaneous items in high demand",
+        "catalog",
+        "prints & photographs online catalog (library of congress)",
+        "lot 14184",
+        "prints and photographs division"
+      ],
+      "score": 14.411981,
+      "shelf_id": "LOT 14184, no. 358 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "color",
+        "photochrom prints",
+        "germany",
+        "rivers",
+        "castles & palaces",
+        "rhineland-palatinate"
+      ],
+      "timestamp": "2022-05-02T08:01:15.769Z",
+      "title": "Pfalz.-Caub U. Gutenfels",
+      "url": "https://www.loc.gov/item/2017660183/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2012rosen0029"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2012rosen0029/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2012rosen0029",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2012rosen0029/2012rosen0029.pdf",
+    "representative_index": 8,
+    "segment_count": 336,
+    "url": "https://www.loc.gov/resource/rbc.2012rosen0029/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2012rosen0029"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2012rosen0029/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2012rosen0029",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2012rosen0029/2012rosen0029.pdf",
+      "representative_index": 8,
+      "segment_count": 336,
+      "url": "https://www.loc.gov/resource/rbc.2012rosen0029/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2012rosen0029/?sp=9"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "golitsyn, michel aleksandrovitsch",
+        "sch\u00f6ffer, peter",
+        "la valli\u00e8re, louis c\u00e9sar de labaume leblanc de",
+        "fust, johannes",
+        "durand, guillaume",
+        "lessing j. rosenwald collection (library of congress)",
+        "rosenbach, a. s. w. (abraham simon wolf)"
+      ],
+      "date": "1459",
+      "dates": [
+        "1459"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:06:44.580Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2012rosen0029/?sp=9",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:6.25/0/default.jpg#h=307&w=227",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:12.5/0/default.jpg#h=614&w=454",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:25.0/0/default.jpg#h=1229&w=909",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:50.0/0/default.jpg#h=2459&w=1819",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0029:0009/full/pct:100.0/0/default.jpg#h=4919&w=3639"
+      ],
+      "index": 9,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "mainz",
+        "rhineland-palatinate",
+        "germany"
+      ],
+      "location_city": [
+        "mainz"
+      ],
+      "location_country": [
+        "germany"
+      ],
+      "location_state": [
+        "rhineland-palatinate"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "0000000009",
+        "47043536",
+        "2026-08-24t17:27:04.100000"
+      ],
+      "number_lccn": [
+        "47043536"
+      ],
+      "number_page": [
+        "0000000009"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:04.100000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?sp=9"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2012rosen0029/"
+      ],
+      "shelf_id": "009",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mainz",
+        "liturgy",
+        "incunabula",
+        "germany",
+        "catholic church",
+        "rhineland-palatinate"
+      ],
+      "timestamp": "2026-08-26T15:25:22.479Z",
+      "title": "Image 9 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?sp=9"
+    }
+  ],
+  "timestamp": 1797004374876,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 9,
+    "first": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1",
+    "from": 9,
+    "last": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=11",
+    "next": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=10",
+    "of": 336,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=7"
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": null
+      },
+      {
+        "number": 10,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=10"
+      },
+      {
+        "number": 11,
+        "url": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=11"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=8",
+    "results": "9 - 9",
+    "to": 9,
+    "total": 336
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=9",
+    "slideshow": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2012rosen0029/?fo=json&sp=9&st=text"
+  }
+}

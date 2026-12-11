@@ -1,0 +1,1629 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Lessing J. Rosenwald Collection. (1600) <cite>Sketchbook on Military Art, Including Geometry, Fortifications, Artillery, Mechanics, and Pyrotechnics</cite>. [Italy? 17th cent] [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/50032645/.",
+    "chicago": "Lessing J. Rosenwald Collection. <cite>Sketchbook on Military Art, Including Geometry, Fortifications, Artillery, Mechanics, and Pyrotechnics</cite>. [Italy? 17th cent, 1600] Manuscript/Mixed Material. https://www.loc.gov/item/50032645/.",
+    "mla": "Lessing J. Rosenwald Collection. <cite>Sketchbook on Military Art, Including Geometry, Fortifications, Artillery, Mechanics, and Pyrotechnics</cite>. [Italy? 17th cent, 1600] Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/50032645/&gt;."
+  },
+  "item": {
+    "_version_": 1874599734702768128,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/50032645",
+      "http://www.loc.gov/item/50032645/",
+      "https://search.catalog.loc.gov/instances/5743e257-d500-55b4-ae4f-f7f8d155d9b0",
+      "http://www.loc.gov/resource/rbc.2003rosen1363/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.1363"
+    ],
+    "call_number": [
+      "Rosenwald Coll. ms. no. 27"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[Italy? 17th cent.]"
+    ],
+    "date": "1600",
+    "dates": [
+      {
+        "1600": "https://www.loc.gov/search/?dates=1600/1600&fo=json"
+      }
+    ],
+    "description": [
+      "Manuscript on paper. Leaves 4-81 so numbered. Title devised by Library staff. Mainly pen and ink diagrsams and drawings, some painted with water colors. Francesco Tensini, whose work La fortificatione was first published in 1624, is quoted on leaves 29 and [102]. Library of Congress. Lessing J. Rosenwald collection, 1363 Also available in digital form on the Library of Congress Web site. The text accompanying part of the illustration is in Italian, a few pages are in Spanish. LAC ddw 2022-02-09 update (1 card)"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:14:19.354Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2003rosen1363/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/50032645#catalog-split-09"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-09",
+      "catalog",
+      "main-catalog-split-09"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/50032645/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg#h=332&w=470",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:50.0/0/default.jpg#h=664&w=941",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:100.0/0/default.jpg#h=1329&w=1882"
+    ],
+    "index": 255,
+    "item": {
+      "call_number": [
+        "Rosenwald Coll. ms. no. 27"
+      ],
+      "contributors": [
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[Italy? 17th cent.]"
+      ],
+      "date": "1600",
+      "format": [
+        "manuscript"
+      ],
+      "language": [
+        "ita"
+      ],
+      "medium": [
+        "[275] l., illus. (part col.), 12 x 16 cm."
+      ],
+      "notes": [
+        "Manuscript on paper. Leaves 4-81 so numbered.",
+        "Title devised by Library staff.",
+        "Mainly pen and ink diagrsams and drawings, some painted with water colors.",
+        "Francesco Tensini, whose work La fortificatione was first published in 1624, is quoted on leaves 29 and [102].",
+        "Library of Congress. Lessing J. Rosenwald collection, 1363",
+        "Also available in digital form on the Library of Congress Web site.",
+        "The text accompanying part of the illustration is in Italian, a few pages are in Spanish.",
+        "LAC ddw 2022-02-09 update (1 card)"
+      ],
+      "subjects": [
+        "Military topography",
+        "Military engineering",
+        "Italy"
+      ],
+      "title": "[Sketchbook on military art, including geometry, fortifications, artillery, mechanics, and pyrotechnics]"
+    },
+    "language": [
+      "italian"
+    ],
+    "languages": [
+      {
+        "italian": "https://www.loc.gov/search/?fa=language:italian&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "50032645",
+    "location": [
+      "italy"
+    ],
+    "location_country": [
+      "italy"
+    ],
+    "locations": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location:italy&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location_country:italy&fo=json"
+      }
+    ],
+    "medium": [
+      "[275] l., illus. (part col.), 12 x 16 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Manuscript on paper. Leaves 4-81 so numbered.",
+      "Title devised by Library staff.",
+      "Mainly pen and ink diagrsams and drawings, some painted with water colors.",
+      "Francesco Tensini, whose work La fortificatione was first published in 1624, is quoted on leaves 29 and [102].",
+      "Library of Congress. Lessing J. Rosenwald collection, 1363",
+      "The text accompanying part of the illustration is in Italian, a few pages are in Spanish.",
+      "LAC ddw 2022-02-09 update (1 card)"
+    ],
+    "number": [
+      "50032645",
+      "2026-08-24t17:27:01.700000",
+      "http://www.loc.gov/resource/rbc0001.2003rosen1363"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2003rosen1363"
+    ],
+    "number_lccn": [
+      "50032645"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:01.700000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/50032645/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/50032645/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/50032645/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 601,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2003rosen1363/2003rosen1363.pdf",
+        "representative_index": 5,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "Rosenwald Coll. ms. no. 27",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "italy",
+      "military engineering",
+      "military topography"
+    ],
+    "subject_headings": [
+      "Military topography",
+      "Military engineering",
+      "Italy"
+    ],
+    "subjects": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=subject:italy&fo=json"
+      },
+      {
+        "military engineering": "https://www.loc.gov/search/?fa=subject:military+engineering&fo=json"
+      },
+      {
+        "military topography": "https://www.loc.gov/search/?fa=subject:military+topography&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-26T15:20:20.301Z",
+    "title": "[Sketchbook on military art, including geometry, fortifications, artillery, mechanics, and pyrotechnics]",
+    "type": [
+      "manuscript"
+    ],
+    "url": "https://www.loc.gov/item/50032645/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018657054",
+        "http://www.loc.gov/item/2018657054/",
+        "https://search.catalog.loc.gov/instances/40d4e649-0c31-515c-a9e8-b82a18f674b1",
+        "http://www.loc.gov/resource/law.2018657054/",
+        "https://hdl.loc.gov/loc.law/llmedmss.2018657054"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gaeta, goffredo di"
+      ],
+      "date": "1600",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        "Goffredo di Gaeta was the Master of Accounts for Alfonso V of Aragon and Ferdinand I of Naples. A manuscript copy of his Ritus Regiae Camerae Summaria regni Neapolis. Title from title page. From the collection of Rev. L. Kuenzel, whose stamped ex libris is on front pastedown. Place of production inferred by cataloger. Date of production from Padiglione, Carlo. La biblioteca del museo nazionale nella Certosa di S. Martino in Napoli ed in suoi manoscritti, p. 169 (\u00e8 del secolo XVII) Signed (?) at end: Lugdunicus, et Joannes F. In one hand, in brown ink; foliations and catchwords. Bound in limp vellum with \"Goffride Gaeta\" on spine in ms."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-14T11:22:59.087Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018657054/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:6.25/0/default.jpg#h=462&w=320",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:12.5/0/default.jpg#h=925&w=641",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:25.0/0/default.jpg#h=1851&w=1282",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:50.0/0/default.jpg#h=3703&w=2565",
+        "https://tile.loc.gov/image-services/iiif/public:law:2018657054:0005/full/pct:100.0/0/default.jpg#h=7406&w=5131"
+      ],
+      "index": 255,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "italy",
+        "kingdom",
+        "naples"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2018657054",
+        "http://www.loc.gov/resource/llmedmss.2018657054",
+        "2026-04-30t14:55:21.100000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "law library medieval and renaissance manuscript books to 1600",
+        "law library of congress"
+      ],
+      "score": 10.379176,
+      "shelf_id": "KKH6708.6 .G34 1600z",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "law and legislation",
+        "italy",
+        "naples (kingdom)",
+        "regia camera della summaria",
+        "taxation"
+      ],
+      "timestamp": "2026-05-14T11:25:09.047Z",
+      "title": "Lectura seu Declarationes U.J.D. domini Goffredi de Gaeta praesidentis et locumtenentis illustris Magni Camerarij regni Siciliae : quas idem auctor composuit ad releuandum legentes \u00e0 labore corrigendi et interpetrandi Ritus Regiae Camerae summarie : manuscript",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2018657054/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/94175600",
+        "http://www.loc.gov/item/94175600/",
+        "https://search.catalog.loc.gov/instances/5100cecb-137b-5161-8937-78ab97720647",
+        "http://www.loc.gov/resource/law.94175600/",
+        "https://hdl.loc.gov/loc.law/llmedmss.94175600"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "venice (republic, to 1797)",
+        "negropont (venetian colony)"
+      ],
+      "date": "1453",
+      "dates": [
+        "1453"
+      ],
+      "description": [
+        "Ms. In Venetian dialect of Italian; authorization by Venetian Republic in Latin. Title from caption on prelim. leaf 1b. The primary text begins (leaf 1a): Questo si he lo libro dele vxance delo Imperio de Romania ... Spine title: Uxanze de lo Imperio d\u00e8 Romania. The text on leaves 1a-46a is a version, with a prologue and 219 chapters, of a code known as Liber (legum et) consuetudinum Imperii Romanie, or Assizes of Romania, which preexisted by a century or more the issuance in 1453 by Venetian authorities (Doge Foscari and the Consiglio dei rogati) of the present version, expressly edited for use in the Venetian colony of Negropont. In the present codex, the ducal letter envelopes (precedes and concludes) the ancient code together with 37 \"Capitolli azonti.\" Purchased in 1947 from H.P. Kraus (order no. LL 5452F18; for a time referred to as no. L5 in LC Law Library). The ducal letter, the Capitolli azonti, 6 other chapters of uncertain status, and a list of captions at end are written in a mercantile hand strikingly different from the humanistic script, captioned in red, in which the old code is copied. Colophon on 46r identifying the primary scribe as Fel(l)ix was probably copied from a 13th-cent. exemplar. Cataloged as manuscript. vj04 23jun94"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-14T11:22:59.087Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/94175600/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:6.25/0/default.jpg#h=364&w=267",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:12.5/0/default.jpg#h=729&w=534",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:25.0/0/default.jpg#h=1459&w=1069",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:50.0/0/default.jpg#h=2918&w=2139",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:100.0/0/default.jpg#h=5836&w=4278"
+      ],
+      "index": 256,
+      "language": [
+        "italian",
+        "latin"
+      ],
+      "location": [
+        "negropont",
+        "venice",
+        "venetian colony",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "94175600",
+        "http://www.loc.gov/resource/llmedmss.94175600",
+        "2026-04-30t14:55:20.500000",
+        "30914922"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "law library medieval and renaissance manuscript books to 1600",
+        "law library of congress"
+      ],
+      "score": 10.379176,
+      "shelf_id": "KKH8501.A17 N44 1453",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "sources",
+        "negropont (venetian colony)",
+        "colonies",
+        "history",
+        "venice (italy)",
+        "manuscripts, italian",
+        "law",
+        "venice"
+      ],
+      "timestamp": "2026-05-14T11:26:25.053Z",
+      "title": "Liber legu[m] et co[n]suetudinu[m] Imperij Romanie, app[ro]batar[um] in [Con]sillio [sic] Rogator[um] vigore part[is] capte in dicto Consilio q[ue] est anotata in principio huius librj",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/94175600/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2022658009",
+        "http://www.loc.gov/item/2022658009/",
+        "https://search.catalog.loc.gov/instances/88b48d99-d8f9-50da-9387-07fb9b83af3b",
+        "http://www.loc.gov/resource/law.2022658009/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "tuscany (grand duchy)",
+        "francesco i"
+      ],
+      "date": "1577",
+      "dates": [
+        "1577"
+      ],
+      "description": [
+        "Commercial law statutes of the city of Florence, as approved on 1577 May 1. Organized in three books, proceeded by a table of contents (5 leaves) and an index (14 leaves)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-24T11:55:56.479Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2022658009/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:6.25/0/default.jpg#h=512&w=365",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:12.5/0/default.jpg#h=1024&w=731",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:25.0/0/default.jpg#h=2049&w=1462",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:50.0/0/default.jpg#h=4098&w=2925",
+        "https://tile.loc.gov/image-services/iiif/public:law:2022658009:0023/full/pct:100.0/0/default.jpg#h=8196&w=5850"
+      ],
+      "index": 257,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2022658009",
+        "2023-06-29t14:11:03"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Statuti nuoui dlla Corte dlla mercantia et universita de mercatanti dlla citta di Firenza pubblicati l'Anno MDLxxvii a di primo di Maggio Gregorio xiii Pontifice Maximo",
+        "Statuti nuovi della Corte della mercanzia et Universit\u00e0 de mercatanti della citt\u00e0 di Firenza pubblicati l'Anno MDLxxvii a di primo di Maggio Gregorio xiii Pontifice Maximo"
+      ],
+      "partof": [
+        "catalog",
+        "law library medieval and renaissance manuscript books to 1600",
+        "law library of congress"
+      ],
+      "score": 10.379176,
+      "shelf_id": "KKH9851.26 .S88 1577",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "guilds",
+        "politics and government",
+        "commercial law",
+        "early works to 1800",
+        "florence",
+        "law",
+        "florence (italy)"
+      ],
+      "timestamp": "2026-09-24T11:56:42.858Z",
+      "title": "Statuti nuoui d[e]lla Corte d[e]lla mercantia et universita de mercatanti d[e]lla citta di Firenza pubblicati l'Anno MDLxxvii a di primo di Maggio Gregorio xiii Pontifice Maximo : manuscript",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2022658009/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2001554023",
+        "http://www.loc.gov/item/2001554023/",
+        "https://search.catalog.loc.gov/instances/ffbaf182-58cc-5a0f-8f94-f58cdcb3706f",
+        "https://hdl.loc.gov/loc.law/llscd.2001554023",
+        "http://www.loc.gov/resource/law.2001554023/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ubaldi, baldo degli",
+        "library of congress"
+      ],
+      "date": "1370",
+      "dates": [
+        "1370"
+      ],
+      "description": [
+        "Ms. Script of Baldo's consilium is a hybrid (prehumanistic gothic with letters s and f extending below the base line); that of the case presentation, professional documentary cursive. The presentation of the legal case, p. [1-3] includes full text of the letter given in 1370, by virtue of an authorization by Pope Urban V, to the town of Recanati by Anglicus, Vicar-General for papal possessions in the area, confirming and extending privileges granted earlier and establishing, in particular, the town's jurisdiction in matters of criminal justice. The primary content, Baldo degli Ubaldi's consilium, i.e. legal expertise, begins with last 13 lines on p. [3], continuing and concluding with 23 lines on p. 4. The 23rd line (if not the whole consilium) may be Baldo's autograph; it is followed by his seal, and two (autograph?) statements of concurrence, by Petrus de Perusio and Angelus de Perusio (with traces of seals). Transcript of the text of the ms., with introductory study by Jolande Goldberg and reduced photoreproduction of p. [1] and [4], appeared in 1988 in Studi senesi, C (III serie, XXXVII) 1988 (p. [522]-534) (see also the offprint, LCCN 95216337). Written area 24.5-27.5 x 120-130 mm. On full p. [2], 51 lines. Written in Italy, the two major parts by two different scribes. Dobbs & Haun. Law Library at LC, p. 21, 31 Newly boxed in 2001 (?). Two copies of the transcript/study (LCCN 95216337) are included in the box. Old shelf mark: LAW <Office MS. B31>; LAW <Office MS. B3>."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-07T14:52:39.693Z",
+      "group": [
+        "ll/scd",
+        "paprika-law",
+        "catalog-split-06",
+        "catalog",
+        "law-scan-on-demand",
+        "main-catalog-split-06"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2001554023/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:2001554023:00001/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:2001554023:00001/full/pct:6.25/0/default.jpg#h=306&w=242",
+        "https://tile.loc.gov/image-services/iiif/public:law:2001554023:00001/full/pct:12.5/0/default.jpg#h=612&w=484",
+        "https://tile.loc.gov/image-services/iiif/public:law:2001554023:00001/full/pct:25.0/0/default.jpg#h=1224&w=968",
+        "https://tile.loc.gov/image-services/iiif/public:law:2001554023:00001/full/pct:50.0/0/default.jpg#h=2448&w=1936",
+        "https://tile.loc.gov/image-services/iiif/public:law:2001554023:00001/full/pct:100.0/0/default.jpg#h=4897&w=3873"
+      ],
+      "index": 258,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "italy",
+        "papal states",
+        "washington d.c.",
+        "recanati",
+        "marche",
+        "porto recanati"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-10-09t12:38:04",
+        "http://www.loc.gov/resource/llscd.2001554023",
+        "2001554023"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Initium of Baldo's text: In Christi nomine amen. Causarum criminalium cognitio necessario merum includit imperium",
+        "Initium of prelim. matter: In Dei nomine amen Factum tale esse proponitur",
+        "Title on container: (Baldo degli Ubaldi) Manuscript consilium"
+      ],
+      "partof": [
+        "catalog",
+        "law library of congress"
+      ],
+      "score": 10.379176,
+      "shelf_id": "KJA2150.U23 A34 1370 Microfilm 84/10001 <LL>",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "privileges and immunities",
+        "papal states",
+        "washington (d.c.)",
+        "jurisdiction (roman law)",
+        "justice, administration of",
+        "recanati",
+        "history",
+        "manuscripts, latin (medieval and modern)",
+        "customs privileges",
+        "marche",
+        "porto recanati"
+      ],
+      "timestamp": "2026-11-07T14:55:51.227Z",
+      "title": "[Consilium in casu privilegiorum Recanatensium]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2001554023/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-09",
+      "catalog",
+      "main-catalog-split-09",
+      "paprika-law",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "ll/scd",
+      "law-scan-on-demand",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-07",
+      "main-catalog-split-07"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2003rosen1363",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.203376531600952,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2003rosen1363/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=255",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "255"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=255",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 255,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005042.8387818,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "1395",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0255.jp2",
+      "segment_title": "",
+      "size": 466257,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2003rosen1363/0255.jp2",
+      "width": "2230"
+    },
+    {
+      "height": 1395,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:100.0/0/default.jpg",
+      "width": 2230
+    },
+    {
+      "height": 697,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:50.0/0/default.jpg",
+      "width": 1115
+    },
+    {
+      "height": 348,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:25.0/0/default.jpg",
+      "width": 557
+    },
+    {
+      "height": 174,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:12.5/0/default.jpg",
+      "width": 278
+    }
+  ],
+  "pagination": {
+    "current": 255,
+    "first": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=1",
+    "from": 255,
+    "last": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=257",
+    "next": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=256",
+    "of": 601,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=252"
+      },
+      {
+        "number": 253,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=253"
+      },
+      {
+        "number": 254,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=254"
+      },
+      {
+        "number": 255,
+        "url": null
+      },
+      {
+        "number": 256,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=256"
+      },
+      {
+        "number": 257,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=257"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=254",
+    "results": "255 - 255",
+    "to": 255,
+    "total": 601
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/78388422",
+        "http://www.loc.gov/item/78388422/",
+        "https://search.catalog.loc.gov/instances/1ebeb8f3-eaa4-5d9c-8cd9-b8c9871745a0",
+        "http://www.loc.gov/resource/rbc.2023rosen88422/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.88422",
+        "http://www.loc.gov/resource/rbc0001.2023rosen88422/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bachot, ambroise",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1598",
+      "dates": [
+        "1598"
+      ],
+      "description": [
+        "Illustrated by the author. The typeset text was printed at Melun by C. Bruneval. The number of plates in other copies varies Cf. P. Renouard. Imprimeurs & libraires parisiens du XVIe si\u00e8cle, t. 2, 1969, no. 4. LC copy has 58 leaves of plates after p. 44, including sections with engraved text, entitled: La practique de geometrie, Discours des mesurables, Discours du perspectifz, and Des machines et mouvemens divers. One armorial plate follows 2nd prelim. leaf. LC copy: Inscription: Di Antonio Orsetti. LAC tnb 2019-04-08 update (2 cards) LAC rwp 2019-04-17 review"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-21T13:06:18.807Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/78388422/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen88422:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen88422:0008/full/pct:6.25/0/default.jpg#h=361&w=260",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen88422:0008/full/pct:12.5/0/default.jpg#h=723&w=520",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen88422:0008/full/pct:25.0/0/default.jpg#h=1446&w=1041",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen88422:0008/full/pct:50.0/0/default.jpg#h=2892&w=2083",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen88422:0008/full/pct:100.0/0/default.jpg#h=5784&w=4167"
+      ],
+      "index": 255,
+      "language": [
+        "french"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "78388422",
+        "2026-10-14t12:44:28.900000",
+        "http://www.loc.gov/resource/rbc0001.2023rosen88422"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 14.875773,
+      "shelf_id": "UG144 .B3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military engineering",
+        "early works to 1800",
+        "military art and science"
+      ],
+      "timestamp": "2026-10-21T13:16:38.914Z",
+      "title": "Le gouvernail d'Ambroise Bachot, capitaine ingenieur du roy : lequel conduira le curieux de geometrie en perspectiue dedans l'architecture de fortifications, machine de guerre & plusieurs autres particularitez y contenues",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/78388422/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48038502",
+        "http://www.loc.gov/item/48038502/",
+        "https://search.catalog.loc.gov/instances/61b78a23-40d8-5c7c-8ecb-7083536724b9",
+        "http://www.loc.gov/resource/rbc.2021rosen0876A/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0876A"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gualterotti, raffaello",
+        "bibliotheca lindesiana",
+        "joly, antoine",
+        "bulgarini, belisario",
+        "haeredes bernardi iuntae",
+        "crawford, james ludovic lindsay",
+        "essling, fran\u00e7ois-victor mass\u00e9na",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1579",
+      "dates": [
+        "1579"
+      ],
+      "description": [
+        "\"Le inventioni e disegni ... [delle] stampe sono del sig. Raffaello Gvalterotti, intagliate da Accvrsio Baldi e Bastiano Marsili.\" \"Vaghezze di Pratolino, & Epitalamio\" : 24 p. at end. Plates in colored ink. Discussed in: Edelstein, J.M. \"Two autographs of a 'Sienese gentleman' in the Library of Congress.\" The Papers of the Bibliographical Society of America, 54: 4 (1960), pages 291-293. LC copy has inscription under colophon: Di Bellisario Bulgarini comprosi da esso in Siena lire tre di denari da M'o Anton maria libraro il di 9 di decembre del 1579. Library of Congress. Lessing J. Rosenwald collection, 876 Rhodes, D.E. Biblioteca di Belisario Bulgarini, 576 (Rosenwald copy 1) Also available in digital form on the Library of Congress Web site. LC copy has bookplate: Bibliotheca Lindesiana LAC ael 2019-03-19 update (2 cards) LAC rwp 2019-03-27 review"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:46.508Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48038502/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0876A:0006/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0876A:0006/full/pct:12.5/0/default.jpg#h=470&w=326",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0876A:0006/full/pct:25.0/0/default.jpg#h=941&w=653",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0876A:0006/full/pct:50.0/0/default.jpg#h=1882&w=1307",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0876A:0006/full/pct:100.0/0/default.jpg#h=3765&w=2614"
+      ],
+      "index": 256,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0876a",
+        "2026-08-24t13:45:53",
+        "48038502"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 14.073412,
+      "shelf_id": "DG738.19 .G8 DG738.19 .G8 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "grand-duke of tuscany",
+        "i",
+        "florence",
+        "francesco"
+      ],
+      "timestamp": "2026-08-26T15:48:42.285Z",
+      "title": "Feste nelle nozze del serenissimo don Francesco Medici gran dvca di Toscana; et della sereniss. sua consorte la sig. Bianca Cappello. Con particolar descrizione della sbarra, & apparato di essa nel Palazzo de' Pitti... Conaggiunta, & correzionie... & con tutti i disegni de' carri, & inuenzioni comparse alla sbarra",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48038502/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/15001139",
+        "http://www.loc.gov/item/15001139/",
+        "https://search.catalog.loc.gov/instances/53e1605a-3e9b-5f83-8abe-14d5fad350b7",
+        "http://www.loc.gov/resource/rbc.2021rosen0877/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0877"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "derome, nicolas-denis",
+        "lavezzola, alberto",
+        "ariosto, lodovico",
+        "rota, giovanni battista",
+        "ruscelli, girolamo",
+        "pigna, giovan battista",
+        "camilli, camillo",
+        "franceschi, francesco de",
+        "groto, luigi",
+        "lessing j. rosenwald collection (library of congress)",
+        "eugenico, niccol",
+        "porro, girolamo"
+      ],
+      "date": "1584",
+      "dates": [
+        "1584"
+      ],
+      "description": [
+        "Engraved t.-p., with architectural border and portrait of author. Initials; engraved full page illustration and head-piece precede each canto. Illustrations before cantos 33 and 34 are identical. Signature u8 blank. Includes: Annotationi di I. Ruscelli; La vita dell'auttore, descritta da G. B. Pigna; Dichiaratione di tutte l'istorie ... di N. Eugenico; Tauola de principij di tutte le stanze [di G. B. Rota]; L' osseruationi sopra tutto l'Ariosto di A. Lauezola; La vita dell'Ariosto, descritta da G, Garofolo; Vna allegoria vniuersale sopra tutta l'opera dell'Ariosto fatta da G. Bononome, Gli epiteti, \u00f2 aggiunti vsati dall'Ariosto, raccolti ... da C. Camilli. \"I cinqve canti di m. Lodovico Ariosto ... co gli argomenti in rima, & discorsi di m. Luigi Grotta\" (p. [533]-588) and \"Osservationi del sig. Alberto Lavezvola\" (43 numb. l.) have special t.-p., engraved. Library of Congress. Lessing J. Rosenwald collection, 877 LAC knj 2019-11-19 update (3 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:45.627Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/15001139/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0877:0010/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0877:0010/full/pct:6.25/0/default.jpg#h=294&w=207",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0877:0010/full/pct:12.5/0/default.jpg#h=589&w=414",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0877:0010/full/pct:25.0/0/default.jpg#h=1178&w=828",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0877:0010/full/pct:50.0/0/default.jpg#h=2356&w=1656",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0877:0010/full/pct:100.0/0/default.jpg#h=4713&w=3313"
+      ],
+      "index": 257,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "venice"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0877",
+        "15001139",
+        "2026-08-24t13:45:54.600000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 14.073412,
+      "shelf_id": "PQ4567 .A2 1584 PQ4567 .A2 1584 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "venice"
+      ],
+      "timestamp": "2026-08-26T15:48:42.285Z",
+      "title": "Orlando fvrioso di m. Lodovico Ariosto, nuouamente adornato di figure di rame da Girolamo Porro. Padouano. Et di altre cose che saranno notate nella segvente facciata",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/15001139/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48032382",
+        "http://www.loc.gov/item/48032382/",
+        "https://search.catalog.loc.gov/instances/8556d643-b66d-54d9-a1e3-6a4b218eed81",
+        "http://www.loc.gov/resource/rbc.2021rosen0290/",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0290/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "dati, giuliano",
+        "mayr, sigismund",
+        "besicken, johann"
+      ],
+      "date": "1494",
+      "dates": [
+        "1494"
+      ],
+      "description": [
+        "Continuation of the author's La gran magnificenza del prete Gianni. Library of Congress. Lessing J. Rosenwald collection, 290 Goff, F.R. Incunabula in American libraries, D-48 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 5964 (variations) Gesamtkatalog der Wiegendrucke, 7994 (variations) IGI 3313 Sander, M. Livre \u00e0 figures italien depuis 1467 jusqu'\u00e0 1530, 2360 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:45.627Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48032382/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:12.5/0/default.jpg#h=422&w=323",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:25.0/0/default.jpg#h=845&w=646",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:50.0/0/default.jpg#h=1691&w=1293",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:100.0/0/default.jpg#h=3382&w=2586"
+      ],
+      "index": 258,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "america",
+        "rome"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0290",
+        "2026-08-24t13:45:53.200000",
+        "48032382"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 14.073412,
+      "shelf_id": "Incun. X .D22",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "discovery and exploration",
+        "incunabula",
+        "rome",
+        "early works to 1800",
+        "spanish",
+        "america"
+      ],
+      "timestamp": "2026-08-26T15:48:25.654Z",
+      "title": "Il secondo cantare dell'India",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48032382/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49043924",
+        "http://www.loc.gov/item/49043924/",
+        "https://search.catalog.loc.gov/instances/f90551f4-acf4-5f80-b6b8-426a5800ce3b",
+        "http://www.loc.gov/resource/rbc.2021rosen0838/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0838"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "heredi di lucantonio giunta",
+        "schiff, mortimer l.",
+        "lessing j. rosenwald collection (library of congress)",
+        "galen"
+      ],
+      "date": "1541",
+      "dates": [
+        "1541"
+      ],
+      "description": [
+        "With this is bound: Galenus. Spurious and doubtful works. Galeno ascripti llibri. Venetiis, 1541. Library of Congress. Lessing J. Rosenwald collection, 838 National union catalog, pre-1956 imprints, NG 0017304 (volume 189, page 273) In \"Canevari\" (i.e. Pier Luigi Franese?) binding. Cf. G.B. Hobson. Maioli, Canevari and others. Boston, 1926, p. 150, no. 4 (also for provenance. Last owner: Mortimer L. Schiff, not Morgan Library, as stated in Hobson). Conserved; 001184.3 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda Input from NUC-pre56; he11 2020-02-22"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:12.448Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49043924/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0838:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0838:0008/full/pct:6.25/0/default.jpg#h=362&w=239",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0838:0008/full/pct:12.5/0/default.jpg#h=724&w=478",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0838:0008/full/pct:25.0/0/default.jpg#h=1448&w=957",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0838:0008/full/pct:50.0/0/default.jpg#h=2897&w=1914",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0838:0008/full/pct:100.0/0/default.jpg#h=5794&w=3828"
+      ],
+      "index": 259,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "italy",
+        "venice"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0838",
+        "2026-08-24t13:45:52.100000",
+        "49043924"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Extra ordinem classium libri"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 14.073412,
+      "shelf_id": "http://lccn.loc.gov/49043924#catalog-split-03",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "aphorisms",
+        "latin",
+        "hippocrates",
+        "medicine, greek and roman",
+        "venice"
+      ],
+      "timestamp": "2026-08-26T15:48:25.654Z",
+      "title": "Galeni extra ordinem classium libri, in quibus ea difiniuntur, quae exercitatum in superioribus lectorem requirunt. [motto in Greek]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49043924/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50014319",
+        "http://www.loc.gov/item/50014319/",
+        "https://search.catalog.loc.gov/instances/4859ff8a-2781-5220-8425-f686176845f1",
+        "http://www.loc.gov/resource/rbc.2021rosen1073/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1073"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mauduit, antoine-ren\u00e9",
+        "lessing j. rosenwald collection (library of congress)",
+        "androuet du cerceau, jacques"
+      ],
+      "date": "15??",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "LC copy has manuscript title page. LC copy: Plates have headings in ms. and are slightly colored by hand. They were published, in a different state, in 1560, under title: Liber movus, complectens multas et varias omnis ordinis ... fabricas. Cf. H. de Guym\u00fcller. Les Du Cerceau. Paris, 1887, p. 302-304. LC copy: At end 9 ms. pages by Mauduit, with heading: Notes sur d'Alembert. Pr\u00e9tendue raison de la haine implacable de cet acad\u00e9micien contre moi, par suite de laquelle j'ai toujours \u00e9t\u00e9 exclu de l'acad\u00e9mie des sciences et de l'institut qui a pris la place de ce corps. Library of Congress. Lessing J. Rosenwald collection, 1073 Also available in digital form on the Library of Congress Web site. LAC ecr 2019-10-17 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:45.627Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50014319/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1073:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1073:0008/full/pct:6.25/0/default.jpg#h=268&w=201",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1073:0008/full/pct:12.5/0/default.jpg#h=536&w=403",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1073:0008/full/pct:25.0/0/default.jpg#h=1072&w=806",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1073:0008/full/pct:50.0/0/default.jpg#h=2144&w=1612",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1073:0008/full/pct:100.0/0/default.jpg#h=4288&w=3225"
+      ],
+      "index": 260,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "italy"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen1073",
+        "50014319",
+        "2026-08-24t13:45:53.400000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 14.073412,
+      "shelf_id": "NA2625 .A5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "architecture",
+        "alembert, jean le rond d",
+        "details"
+      ],
+      "timestamp": "2026-08-26T15:58:01.574Z",
+      "title": "Partie des plus beaux monumens d'Italie et autres tres renomm\u00e9s dans diferentes parties du monde",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/50014319/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2003rosen1363"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2003rosen1363/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2003rosen1363",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2003rosen1363/2003rosen1363.pdf",
+    "representative_index": 5,
+    "segment_count": 601,
+    "url": "https://www.loc.gov/resource/rbc.2003rosen1363/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2003rosen1363"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2003rosen1363/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2003rosen1363",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2003rosen1363/2003rosen1363.pdf",
+      "representative_index": 5,
+      "segment_count": 601,
+      "url": "https://www.loc.gov/resource/rbc.2003rosen1363/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2003rosen1363/?sp=255"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1600",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:14:19.354Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2003rosen1363/?sp=255",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:12.5/0/default.jpg#h=174&w=278",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:25.0/0/default.jpg#h=348&w=557",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:50.0/0/default.jpg#h=697&w=1115",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0255/full/pct:100.0/0/default.jpg#h=1395&w=2230"
+      ],
+      "index": 255,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy"
+      ],
+      "location_country": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "50032645",
+        "0000000255",
+        "2026-08-24t17:27:01.700000"
+      ],
+      "number_lccn": [
+        "50032645"
+      ],
+      "number_page": [
+        "0000000255"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:01.700000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?sp=255"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2003rosen1363/"
+      ],
+      "shelf_id": "255",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "military engineering",
+        "military topography"
+      ],
+      "timestamp": "2026-08-26T15:20:14.893Z",
+      "title": "Image 255 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?sp=255"
+    }
+  ],
+  "timestamp": 1797005045042,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 255,
+    "first": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=1",
+    "from": 255,
+    "last": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=257",
+    "next": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=256",
+    "of": 601,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=252"
+      },
+      {
+        "number": 253,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=253"
+      },
+      {
+        "number": 254,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=254"
+      },
+      {
+        "number": 255,
+        "url": null
+      },
+      {
+        "number": 256,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=256"
+      },
+      {
+        "number": 257,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=257"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=254",
+    "results": "255 - 255",
+    "to": 255,
+    "total": 601
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=7&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=3&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=11&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=255",
+    "slideshow": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=3&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2003rosen1363/?fo=json&sp=255&st=text"
+  }
+}

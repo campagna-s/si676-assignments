@@ -1,0 +1,1856 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Jarry, N., Trautz, G., Bishop, C. F., Debure, J., Heiss, J., Hoe, R. [...] Lessing J. Rosenwald Collection. (1670) <cite>Airs Novveaux De La Covr</cite>. [Paris? 167-?] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/51007065/.",
+    "chicago": "Jarry, Nicolas, Approximately Approximately 1666, Georges Trautz, Cortlandt F Bishop, Jean Debure, Joseph-Louis Heiss, Robert Hoe, Alexandre Lurde, Alphonse De Ruble, Lucius Wilmerding, and  Lessing J. Rosenwald Collection. <cite>Airs Novveaux De La Covr</cite>. [Paris? 167-?, 1670] Pdf. https://www.loc.gov/item/51007065/.",
+    "mla": "Jarry, Nicolas, Approximately Approximately 1666, et al. <cite>Airs Novveaux De La Covr</cite>. [Paris? 167-?, 1670] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/51007065/&gt;."
+  },
+  "item": {
+    "_version_": 1873943705253052416,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/51007065",
+      "http://www.loc.gov/item/51007065/",
+      "https://search.catalog.loc.gov/instances/af7ad0d5-4745-5a3f-8f21-710405eab496",
+      "http://www.loc.gov/resource/rbc.2015rosen1415/",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.1415.1"
+    ],
+    "call_number": [
+      "M2.1 .A4"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Jarry, Nicolas, approximately 1605-approximately 1666",
+      "Trautz, Georges, 1808-1879, binder",
+      "Bishop, Cortlandt F. (Cortlandt Field), 1870-1935, former owner",
+      "Debure, Jean, 1702-1786, former owner",
+      "Heiss, Joseph-Louis, Baron d', active 18th century, former owner",
+      "Hoe, Robert, 1839-1909, former owner",
+      "Lurde, Alexandre, comte de, 1800-1872, former owner",
+      "Ruble, Alphonse de, 1831-1898, former owner",
+      "Wilmerding, Lucius, 1880-1949, former owner",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "bishop, cortlandt f. (cortlandt field)": "https://www.loc.gov/search/?fa=contributor:bishop,+cortlandt+f.+%28cortlandt+field%29&fo=json"
+      },
+      {
+        "debure, jean": "https://www.loc.gov/search/?fa=contributor:debure,+jean&fo=json"
+      },
+      {
+        "heiss, joseph-louis": "https://www.loc.gov/search/?fa=contributor:heiss,+joseph-louis&fo=json"
+      },
+      {
+        "hoe, robert": "https://www.loc.gov/search/?fa=contributor:hoe,+robert&fo=json"
+      },
+      {
+        "jarry, nicolas": "https://www.loc.gov/search/?fa=contributor:jarry,+nicolas&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "lurde, alexandre": "https://www.loc.gov/search/?fa=contributor:lurde,+alexandre&fo=json"
+      },
+      {
+        "ruble, alphonse de": "https://www.loc.gov/search/?fa=contributor:ruble,+alphonse+de&fo=json"
+      },
+      {
+        "trautz, georges": "https://www.loc.gov/search/?fa=contributor:trautz,+georges&fo=json"
+      },
+      {
+        "wilmerding, lucius": "https://www.loc.gov/search/?fa=contributor:wilmerding,+lucius&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[Paris? 167-?]"
+    ],
+    "date": "1670",
+    "dates": [
+      {
+        "1670": "https://www.loc.gov/search/?dates=1670/1670&fo=json"
+      }
+    ],
+    "description": [
+      "Manuscript on vellum. Headlines in red; initials in gold and various colors; coat of arms (apparently of a lady of the Painel-Marcel family) in gold and colors on first leaf. Dessus and bassus parts on confronting pages; the bassus part principally vocal. LC copy in a box fashioned to look like a plain black book. The reader must open the book-like box, use the ribbon on the left to lift a marbled panel, to reveal the book within. The box measures 22 cm. Library of Congress. Lessing J. Rosenwald collection, 1415 Also available in digital form on the Library of Congress Web site. LC copy: Provenance: Baron d'Heis, J. J. de Bure l'ain\u00e9 (inscription on flyleaf), Comte de Lurde (bookplate), Baron de Ruble, Robert Hoe (bookplate), C.F. Bishop (bookplate), L. Wilmerding (bookplate). LC copy: Mosaic binding by Trautz-Bauzonnet, dated 1854, with monogram of the Comte de Lurde; inserted is a ms. note by the binder, reading \"Les airs de la cour manuscrit Jarry ... est la reliure qui m'a donn\u00e9 le plus de satisfaction et je la regarde comme une des mes meilleures productions. G. Trautz.\" Conserved; 001180.1 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda Updated per Ocat card + hdgs. he06 2019-04-02 LAC knj 2019-08-26 no edits (2 cards) LAC ddw 2022-02-15 update (1 card)"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-19T09:03:58.634Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2015rosen1415/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/51007065#catalog-split-08"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Mosaic bindings"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-08",
+      "catalog",
+      "main-catalog-split-08"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/51007065/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:12.5/0/default.jpg#h=388&w=273",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:25.0/0/default.jpg#h=776&w=546",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:50.0/0/default.jpg#h=1553&w=1093",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:100.0/0/default.jpg#h=3107&w=2187"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "M2.1 .A4"
+      ],
+      "contributors": [
+        "Jarry, Nicolas, approximately 1605-approximately 1666",
+        "Trautz, Georges, 1808-1879, binder",
+        "Bishop, Cortlandt F. (Cortlandt Field), 1870-1935, former owner",
+        "Debure, Jean, 1702-1786, former owner",
+        "Heiss, Joseph-Louis, Baron d', active 18th century, former owner",
+        "Hoe, Robert, 1839-1909, former owner",
+        "Lurde, Alexandre, comte de, 1800-1872, former owner",
+        "Ruble, Alphonse de, 1831-1898, former owner",
+        "Wilmerding, Lucius, 1880-1949, former owner",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[Paris? 167-?]"
+      ],
+      "date": "1670",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Mosaic bindings"
+      ],
+      "language": [
+        "fre"
+      ],
+      "medium": [
+        "[2], 24 leaves 19 cm"
+      ],
+      "notes": [
+        "Manuscript on vellum.  Headlines in red; initials in gold and various colors; coat of arms (apparently of a lady of the Painel-Marcel family) in gold and colors on first leaf.",
+        "Dessus and bassus parts on confronting pages; the bassus part principally vocal.",
+        "LC copy in a box fashioned to look like a plain black book. The reader must open the book-like box, use the ribbon on the left to lift a marbled panel, to reveal the book within. The box measures 22 cm.",
+        "Library of Congress. Lessing J. Rosenwald collection, 1415",
+        "Also available in digital form on the Library of Congress Web site.",
+        "LC copy: Provenance: Baron d'Heis, J. J. de Bure l'ain\u00e9 (inscription on flyleaf), Comte de Lurde (bookplate), Baron de Ruble, Robert Hoe (bookplate), C.F. Bishop (bookplate), L. Wilmerding (bookplate).",
+        "LC copy: Mosaic binding by Trautz-Bauzonnet, dated 1854, with monogram of the Comte de Lurde; inserted is a ms. note by the binder, reading \"Les airs de la cour manuscrit Jarry ... est la reliure qui m'a donn\u00e9 le plus de satisfaction et je la regarde comme une des mes meilleures productions. G. Trautz.\"",
+        "Conserved; 001180.1 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+        "Updated per Ocat card + hdgs. he06 2019-04-02",
+        "LAC knj 2019-08-26 no edits (2 cards)",
+        "LAC ddw 2022-02-15 update (1 card)"
+      ],
+      "other_title": [
+        "Airs nouveaux de la cour"
+      ],
+      "subjects": [
+        "Part songs, French",
+        "Music--Manuscripts",
+        "France--Paris"
+      ],
+      "title": "Airs novveaux de la covr,"
+    },
+    "language": [
+      "french"
+    ],
+    "languages": [
+      {
+        "french": "https://www.loc.gov/search/?fa=language:french&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "51007065",
+    "location": [
+      "france",
+      "paris"
+    ],
+    "location_city": [
+      "paris"
+    ],
+    "location_country": [
+      "france"
+    ],
+    "locations": [
+      {
+        "france": "https://www.loc.gov/search/?fa=location:france&fo=json"
+      },
+      {
+        "paris": "https://www.loc.gov/search/?fa=location:paris&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "paris": "https://www.loc.gov/search/?fa=location_city:paris&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "france": "https://www.loc.gov/search/?fa=location_country:france&fo=json"
+      }
+    ],
+    "medium": [
+      "[2], 24 leaves 19 cm"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Manuscript on vellum.  Headlines in red; initials in gold and various colors; coat of arms (apparently of a lady of the Painel-Marcel family) in gold and colors on first leaf.",
+      "Dessus and bassus parts on confronting pages; the bassus part principally vocal.",
+      "LC copy in a box fashioned to look like a plain black book. The reader must open the book-like box, use the ribbon on the left to lift a marbled panel, to reveal the book within. The box measures 22 cm.",
+      "Library of Congress. Lessing J. Rosenwald collection, 1415",
+      "LC copy: Provenance: Baron d'Heis, J. J. de Bure l'ain\u00e9 (inscription on flyleaf), Comte de Lurde (bookplate), Baron de Ruble, Robert Hoe (bookplate), C.F. Bishop (bookplate), L. Wilmerding (bookplate).",
+      "LC copy: Mosaic binding by Trautz-Bauzonnet, dated 1854, with monogram of the Comte de Lurde; inserted is a ms. note by the binder, reading \"Les airs de la cour manuscrit Jarry ... est la reliure qui m'a donn\u00e9 le plus de satisfaction et je la regarde comme une des mes meilleures productions. G. Trautz.\"",
+      "Conserved; 001180.1 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+      "Updated per Ocat card + hdgs. he06 2019-04-02",
+      "LAC knj 2019-08-26 no edits (2 cards)",
+      "LAC ddw 2022-02-15 update (1 card)"
+    ],
+    "number": [
+      "51007065",
+      "2026-08-17t15:04:23.500000",
+      "http://www.loc.gov/resource/rbc0001.2015rosen1415"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2015rosen1415"
+    ],
+    "number_lccn": [
+      "51007065"
+    ],
+    "number_source_modified": [
+      "2026-08-17t15:04:23.500000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/51007065/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/51007065/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/51007065/dc"
+      }
+    ],
+    "other_title": [
+      "Airs nouveaux de la cour"
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 64,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:12.5/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2015rosen1415/2015rosen1415.pdf",
+        "representative_index": 12,
+        "url": "https://www.loc.gov/resource/rbc.2015rosen1415/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "M2.1 .A4",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "paris",
+      "music",
+      "france",
+      "part songs, french",
+      "mosaic bindings",
+      "manuscripts"
+    ],
+    "subject_headings": [
+      "Part songs, French",
+      "Music--Manuscripts",
+      "France--Paris"
+    ],
+    "subjects": [
+      {
+        "france": "https://www.loc.gov/search/?fa=subject:france&fo=json"
+      },
+      {
+        "manuscripts": "https://www.loc.gov/search/?fa=subject:manuscripts&fo=json"
+      },
+      {
+        "mosaic bindings": "https://www.loc.gov/search/?fa=subject:mosaic+bindings&fo=json"
+      },
+      {
+        "music": "https://www.loc.gov/search/?fa=subject:music&fo=json"
+      },
+      {
+        "paris": "https://www.loc.gov/search/?fa=subject:paris&fo=json"
+      },
+      {
+        "part songs, french": "https://www.loc.gov/search/?fa=subject:part+songs,+french&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-19T09:33:01.196Z",
+    "title": "Airs novveaux de la covr,",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/51007065/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49032039",
+        "http://www.loc.gov/item/49032039/",
+        "https://search.catalog.loc.gov/instances/052afe02-1171-5b55-9ee0-35f1cfe9f80f",
+        "http://www.loc.gov/resource/rbc.2021rosen1018/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1018"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bishop, cortlandt f. (cortlandt field)",
+        "hoe, robert",
+        "catholic church",
+        "lessing j. rosenwald collection (library of congress)",
+        "tory, geoffroy",
+        "mallard, olivier"
+      ],
+      "date": "1541",
+      "dates": [
+        "1541"
+      ],
+      "description": [
+        "Title page printed in red and black. Borders and illustrations by Geoffroy Tory. Signatures : A-Y\u2078. LC copy: Illustrator's name stamped on book. Library of Congress. Lessing J. Rosenwald collection, 1018 Also available in digital form on the Library of Congress Web site. LC copy: Exlibris of Robert Hoe and Cortlandt F. Bishop. LC copy: Contemporary mosaic binding. LAC brd 2019-01-24 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:06.274Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49032039/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1018:0006/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1018:0006/full/pct:12.5/0/default.jpg#h=319&w=206",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1018:0006/full/pct:25.0/0/default.jpg#h=639&w=412",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1018:0006/full/pct:50.0/0/default.jpg#h=1279&w=824",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1018:0006/full/pct:100.0/0/default.jpg#h=2559&w=1649"
+      ],
+      "index": 1,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "49032039",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1018",
+        "2026-08-24t13:45:52.400000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Horae in laudem beatissim\u0119 Virginia Marie ad usum Romanum"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 34.53812,
+      "shelf_id": "BX2080 .A2 1541",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "paris",
+        "mary",
+        "prayers",
+        "early works to 1800",
+        "blessed virgin, saint",
+        "france",
+        "mosaic bindings",
+        "prayers and devotions",
+        "devotional literature"
+      ],
+      "timestamp": "2026-08-26T15:53:12.424Z",
+      "title": "Horae in laudem beatissim[a]e Virginis Mari[a]e ad vsum Romanum",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49032039/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49031997",
+        "http://www.loc.gov/item/49031997/",
+        "https://search.catalog.loc.gov/instances/8e94aa2e-c68d-5313-9dcd-156a419dc5d4",
+        "http://www.loc.gov/resource/rbc.2020rosen1016/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1016"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bishop, cortlandt f. (cortlandt field)",
+        "lessing j. rosenwald collection (library of congress)",
+        "mallard, olivier",
+        "catholic church"
+      ],
+      "date": "1536",
+      "dates": [
+        "1536"
+      ],
+      "description": [
+        "Printed by Olivier Mallard, successor to Geoffroy Tory. Dated 1539 at the end of the Hours proper (p. [224]). For use of the Roman Catholic Archdiocese of Bourges. Signatures: a\u2078 b\u2074 c\u2078 def\u2078 g-l\u2078 m\u2074 A-I\u2078. Library of Congress. Lessing J. Rosenwald collection, 1016 Also available in digital form on the Library of Congress Web site. LC copy: Ex libris Cortlandt F. Bishop. LC copy: Contemporary mosaic binding."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:36:28.682Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49031997/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen1016:0002/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen1016:0002/full/pct:12.5/0/default.jpg#h=309&w=208",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen1016:0002/full/pct:25.0/0/default.jpg#h=618&w=416",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen1016:0002/full/pct:50.0/0/default.jpg#h=1237&w=832",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen1016:0002/full/pct:100.0/0/default.jpg#h=2475&w=1664"
+      ],
+      "index": 2,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "49031997",
+        "http://www.loc.gov/resource/rbc0001.2020rosen1016",
+        "2026-08-26t13:27:30.200000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 30.2343,
+      "shelf_id": "BX2080 .A2 1539",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "paris",
+        "mary",
+        "prayers",
+        "early works to 1800",
+        "blessed virgin, saint",
+        "france",
+        "mosaic bindings",
+        "prayers and devotions",
+        "devotional literature"
+      ],
+      "timestamp": "2026-08-29T12:01:49.994Z",
+      "title": "Hore in laud\u0113 Beatissim\u00e6 Virginis Mari\u00e6 ad vsum Bituric\u0113",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49031997/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/51008352",
+        "http://www.loc.gov/item/51008352/",
+        "https://search.catalog.loc.gov/instances/271c2ec9-d12c-58c3-9b33-dcf51356454c",
+        "http://www.loc.gov/resource/rbc.2020rosen0989/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0989"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "petit, jean",
+        "gringore, pierre",
+        "catholic church",
+        "lessing j. rosenwald collection (library of congress)",
+        "wilmerding, lucius"
+      ],
+      "description": [
+        "Signatures: [A]-B\u2074, a-p\u2074\u2078, q\u00b2; a-h\u2074. \"Chantz royaulx ... auec plusieurs deuotes oraisons et rondeaux cont\u0113platifz, composez par Pierre Gringoire\": [32] leaves at end, with special t. p. LC copy has Latin text of Hours on margin. Library of Congress. Lessing J. Rosenwald collection, 989 LC copy has Bookplate of Lucius Wilmerding. LAC ael 2019-10-30 update (2 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:33:54.286Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/51008352/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0989:0002/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0989:0002/full/pct:12.5/0/default.jpg#h=415&w=301",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0989:0002/full/pct:25.0/0/default.jpg#h=831&w=603",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0989:0002/full/pct:50.0/0/default.jpg#h=1663&w=1206",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0989:0002/full/pct:100.0/0/default.jpg#h=3327&w=2412"
+      ],
+      "index": 3,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2020rosen0989",
+        "2026-08-26t13:27:29.500000",
+        "51008352"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 24.26892,
+      "shelf_id": "PQ1625.G7 A68",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "paris",
+        "prayers",
+        "early works to 1800",
+        "catholic church",
+        "songs, french",
+        "france",
+        "prayers and devotions",
+        "devotional literature",
+        "to 1800"
+      ],
+      "timestamp": "2026-08-29T12:00:26.235Z",
+      "title": "Heures de Nostre Dame, translatees de latin en francoys et mises en ryme, additionnees de plusieurs ch\u0101tz royaulx figurez et moralisez, sur les misteres miraculeux de la Passion de Nostre Redempteur Jesuschrist, auec plusieurs belles oraisons rondeaux c\u014dt\u0113platifz,",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/51008352/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/55003436",
+        "http://www.loc.gov/item/55003436/",
+        "https://search.catalog.loc.gov/instances/29ff9832-6b47-59df-9227-3bc7d7cb6144",
+        "http://www.loc.gov/resource/rbc.2020rosen0998/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0998"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "colines, simon de",
+        "marchmont, hugh hume",
+        "marchmont, alexander hume-campbell",
+        "sangorski & sutcliffe",
+        "lessing j. rosenwald collection (library of congress)",
+        "tory, geoffroy",
+        "wilmerding, lucius"
+      ],
+      "date": "1530",
+      "dates": [
+        "1530"
+      ],
+      "description": [
+        "Border on title page; italic type. Signatures a-c\u2078 (b[\u2084] and c[\u2084] blank and wanting). Library of Congress. Lessing J. Rosenwald collection, 998 LC copy: Full seal-brown levant morocco binding by Sangorski & Sutcliffe, London. With bookplate of the Earl of Marchmont and Lucius Wilmerding. LAC scc 2019-10-11 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:40:18.967Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/55003436/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0998:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0998:0012/full/pct:12.5/0/default.jpg#h=332&w=226",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0998:0012/full/pct:25.0/0/default.jpg#h=665&w=453",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0998:0012/full/pct:50.0/0/default.jpg#h=1330&w=907",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0998:0012/full/pct:100.0/0/default.jpg#h=2660&w=1814"
+      ],
+      "index": 4,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2020rosen0998",
+        "55003436",
+        "2026-08-26t13:27:31.300000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Aediloquim ceu disticha, partibus aedium urbanarum"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 24.26892,
+      "shelf_id": "PA8585.T65 A65",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "france",
+        "paris"
+      ],
+      "timestamp": "2026-08-29T12:00:58.742Z",
+      "title": "Aediloqvivm ceu disticha, partibus aedium vrbanarum & rusticarum suis quaeq[ue] locis adscribenda. Item, Epitaphia septem, de amorum aliquot passionibus antiquo more, & sermone veteri, vieto[s]q[ue] conficta",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/55003436/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/17005379",
+        "http://www.loc.gov/item/17005379/",
+        "https://search.catalog.loc.gov/instances/3ae01aad-5761-59de-8f0d-47e9edb696d2",
+        "http://www.loc.gov/resource/rbc.2021rosen1647v03/",
+        "http://www.loc.gov/resource/rbc.2021rosen1647v04/",
+        "http://www.loc.gov/resource/rbc.2021rosen1647v02/",
+        "http://www.loc.gov/resource/rbc.2021rosen1647v05/",
+        "http://www.loc.gov/resource/rbc.2021rosen1647v01/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1647v01",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1647v02",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1647v03",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1647v04",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1647v05"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hoe, robert",
+        "schiff, mortimer l.",
+        "le ma\u00e7on, antoine-jean",
+        "prault, laurent fran\u00e7ois",
+        "yudin collection (library of congress)",
+        "villani, filippo",
+        "gravelot, hubert fran\u00e7ois",
+        "aliamet, jacques",
+        "lempereur, louis simon",
+        "utterson, edward vernon",
+        "lessing j. rosenwald collection (library of congress)",
+        "boccaccio, giovanni"
+      ],
+      "date": "1757",
+      "dates": [
+        "1757"
+      ],
+      "description": [
+        "Engraved t.p.; head and tail pieces. Engravings, chiefly after the drawings of Hubert Fran\u00e7ois Bourguignon, called Gravelot, by J. Aliamet, L.S. Lempereur, and other eighteenth century engravers. Translated from the Italian by A.J. Le Ma\u00e7on; first edition of this translation, 1545. \"Vie de Jean Bocace...traduite de l'italien de Philippe-Mattieu Villani\": v. 1, p.[i]-viii. English Short Title Catalogue, T143783 Library of Congress. Lessing J. Rosenwald collection, 1647 Also available in digital form on the Library of Congress Web site. LC copy from the collection of G. V. Yudin, with his bookplate. LAC knj 2019-11-04 update (2 cards) LAC ddw 2022-03-18 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:53:26.661Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/17005379/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1647v01:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1647v01:0008/full/pct:12.5/0/default.jpg#h=433&w=291",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1647v01:0008/full/pct:25.0/0/default.jpg#h=867&w=583",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1647v01:0008/full/pct:50.0/0/default.jpg#h=1735&w=1167",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1647v01:0008/full/pct:100.0/0/default.jpg#h=3470&w=2334"
+      ],
+      "index": 5,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "17005379",
+        "20176401",
+        "2026-08-07t17:40:59.200000",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1647v03",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1647v01",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1647v05",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1647v04",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1647v02"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 23.589136,
+      "shelf_id": "PQ4272.F5 A34 1757 PQ4272.F5 A34 1757 Copy 2 PQ4272.F5 A34 1757 Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "france",
+        "paris"
+      ],
+      "timestamp": "2026-08-19T10:06:42.820Z",
+      "title": "Le Decameron de Jean Boccace",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/17005379/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059087",
+        "http://www.loc.gov/item/65059087/",
+        "https://search.catalog.loc.gov/instances/c0ceac99-1c7e-5fad-b575-f09ba3aae6e0",
+        "http://www.loc.gov/resource/rbc.2020rosen0935/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0935"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hoe, robert",
+        "higman, nicolas",
+        "lortic, marcelin",
+        "catholic church",
+        "brunschwig, silvain s.",
+        "lessing j. rosenwald collection (library of congress)",
+        "vostre, simon"
+      ],
+      "date": "1510",
+      "dates": [
+        "1510"
+      ],
+      "description": [
+        "All texts in Spanish. Signatures: [a]-p\u2078. Moreau, B. Inv. chron. des \u00e9ds. parisiennes (1510)117. LC copy: Bound by Lortic. Library of Congress. Lessing J. Rosenwald collection, 935 Gift of Lessing J. Rosenwald, 1943-1975. Provenance: Bibliotheca Ambrosii Firmini Didoti (ex libris); Robert Hoe (bookplate); Sylvain Brunschwig (bookplate). LAC brd 2019-01-24 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:38:24.199Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059087/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0935:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0935:0012/full/pct:12.5/0/default.jpg#h=312&w=219",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0935:0012/full/pct:25.0/0/default.jpg#h=625&w=438",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0935:0012/full/pct:50.0/0/default.jpg#h=1251&w=877",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0935:0012/full/pct:100.0/0/default.jpg#h=2502&w=1755"
+      ],
+      "index": 6,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2026-08-26t13:27:29.500000",
+        "65059087",
+        "http://www.loc.gov/resource/rbc0001.2020rosen0935"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 23.589136,
+      "shelf_id": "BX2080.A5 S6 1510",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "france",
+        "paris"
+      ],
+      "timestamp": "2026-08-29T11:58:36.167Z",
+      "title": "Las horas de Nuestra Se\u00f1ora con muchos otros offi\u00e7ios y ora\u00e7iones",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059087/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-08",
+      "catalog",
+      "main-catalog-split-08",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "sgppanama/dlc",
+      "world-newspapers",
+      "sgpstarsandstripes/dlc",
+      "wwi-stars-and-stripes"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2015rosen1415",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.185093641281128,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2015rosen1415/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=1",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "1"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=1",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 1,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005084.9909394,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "3095",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0001.jp2",
+      "segment_title": "",
+      "size": 987135,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2015rosen1415/0001.jp2",
+      "width": "2127"
+    },
+    {
+      "height": 3095,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:100.0/0/default.jpg",
+      "width": 2127
+    },
+    {
+      "height": 1547,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:50.0/0/default.jpg",
+      "width": 1063
+    },
+    {
+      "height": 773,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:25.0/0/default.jpg",
+      "width": 531
+    },
+    {
+      "height": 386,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:12.5/0/default.jpg",
+      "width": 265
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=3",
+    "next": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=2",
+    "of": 64,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=3"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 64
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2022270747/1880-10-03/ed-1/",
+        "http://www.loc.gov/resource/2022270747/1880-10-03/ed-1/"
+      ],
+      "batch": [
+        "dlc_panamafilm4_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1880-10-03",
+      "dates": [
+        "1880-10-03"
+      ],
+      "description": [
+        "Paris"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-02T13:13:06.488Z",
+      "group": [
+        "sgppanama/dlc",
+        "world-newspapers"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2022270747/1880-10-03/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_panamafilm4_ver02:data:2022270747:00517179644:1880100301:0003/full/pct:6.25/0/default.jpg#h=321&w=234",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_panamafilm4_ver02:data:2022270747:00517179644:1880100301:0003/full/pct:12.5/0/default.jpg#h=642&w=469"
+      ],
+      "index": 1,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "00517179644",
+        "1",
+        "2022270747"
+      ],
+      "numeric_shelf_id": 188010031,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "le journal de la bourse (paris) 1877-1??? [online resource]",
+        "world newspapers",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 27.224052,
+      "shelf_id": "2022270747, 1880-10-03, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "newspapers",
+        "paris",
+        "france",
+        "paris (france)"
+      ],
+      "timestamp": "2026-02-02T15:47:13.511Z",
+      "title": "Le journal de la bourse (Paris), October 3, 1880",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/2022270747/1880-10-03/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/20001931/1919-04-11/ed-1/",
+        "http://www.loc.gov/resource/20001931/1919-04-11/ed-1/"
+      ],
+      "batch": [
+        "dlc_argonne_ver03"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1919-04-11",
+      "dates": [
+        "1919-04-11"
+      ],
+      "description": [
+        "Paris, France"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T00:32:24.488Z",
+      "group": [
+        "sgpstarsandstripes/dlc",
+        "wwi-stars-and-stripes"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/20001931/1919-04-11/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919041101:0001/full/pct:6.25/0/default.jpg#h=412&w=318",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919041101:0001/full/pct:12.5/0/default.jpg#h=825&w=637"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "paris",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "1",
+        "20001931"
+      ],
+      "numeric_shelf_id": 191904111,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "stars and stripes: the american soldiers' newspaper of world war i, 1918-1919",
+        "the stars and stripes (paris, france) 1918-1919",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 24.803318,
+      "shelf_id": "20001931, 1919-04-11, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "paris",
+        "united states",
+        "world war",
+        "france",
+        "periodicals"
+      ],
+      "timestamp": "2022-10-27T11:27:31.241Z",
+      "title": "The stars and stripes (Paris, France), April 11, 1919",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/20001931/1919-04-11/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/20001931/1919-03-14/ed-1/",
+        "http://www.loc.gov/resource/20001931/1919-03-14/ed-1/"
+      ],
+      "batch": [
+        "dlc_argonne_ver03"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1919-03-14",
+      "dates": [
+        "1919-03-14"
+      ],
+      "description": [
+        "Paris, France"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T00:32:24.488Z",
+      "group": [
+        "sgpstarsandstripes/dlc",
+        "wwi-stars-and-stripes"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/20001931/1919-03-14/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919031401:0001/full/pct:6.25/0/default.jpg#h=421&w=325",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919031401:0001/full/pct:12.5/0/default.jpg#h=843&w=650"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "paris",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "1",
+        "20001931"
+      ],
+      "numeric_shelf_id": 191903141,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "stars and stripes: the american soldiers' newspaper of world war i, 1918-1919",
+        "the stars and stripes (paris, france) 1918-1919",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 24.803318,
+      "shelf_id": "20001931, 1919-03-14, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "paris",
+        "united states",
+        "world war",
+        "france",
+        "periodicals"
+      ],
+      "timestamp": "2022-10-27T11:27:31.241Z",
+      "title": "The stars and stripes (Paris, France), March 14, 1919",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/20001931/1919-03-14/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/20001931/1919-04-04/ed-1/",
+        "http://www.loc.gov/resource/20001931/1919-04-04/ed-1/"
+      ],
+      "batch": [
+        "dlc_argonne_ver03"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1919-04-04",
+      "dates": [
+        "1919-04-04"
+      ],
+      "description": [
+        "Paris, France"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T00:32:24.488Z",
+      "group": [
+        "sgpstarsandstripes/dlc",
+        "wwi-stars-and-stripes"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/20001931/1919-04-04/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919040401:0001/full/pct:6.25/0/default.jpg#h=416&w=324",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919040401:0001/full/pct:12.5/0/default.jpg#h=833&w=648"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "paris",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "1",
+        "20001931"
+      ],
+      "numeric_shelf_id": 191904041,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "stars and stripes: the american soldiers' newspaper of world war i, 1918-1919",
+        "the stars and stripes (paris, france) 1918-1919",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 24.803318,
+      "shelf_id": "20001931, 1919-04-04, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "paris",
+        "united states",
+        "world war",
+        "france",
+        "periodicals"
+      ],
+      "timestamp": "2022-10-27T11:27:31.241Z",
+      "title": "The stars and stripes (Paris, France), April 4, 1919",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/20001931/1919-04-04/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/20001931/1919-03-21/ed-1/",
+        "http://www.loc.gov/resource/20001931/1919-03-21/ed-1/"
+      ],
+      "batch": [
+        "dlc_argonne_ver03"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1919-03-21",
+      "dates": [
+        "1919-03-21"
+      ],
+      "description": [
+        "Paris, France"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T00:32:24.488Z",
+      "group": [
+        "sgpstarsandstripes/dlc",
+        "wwi-stars-and-stripes"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/20001931/1919-03-21/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919032101:0001/full/pct:6.25/0/default.jpg#h=421&w=325",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919032101:0001/full/pct:12.5/0/default.jpg#h=843&w=650"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "paris",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "1",
+        "20001931"
+      ],
+      "numeric_shelf_id": 191903211,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "stars and stripes: the american soldiers' newspaper of world war i, 1918-1919",
+        "the stars and stripes (paris, france) 1918-1919",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 24.803318,
+      "shelf_id": "20001931, 1919-03-21, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "paris",
+        "united states",
+        "world war",
+        "france",
+        "periodicals"
+      ],
+      "timestamp": "2022-10-27T11:27:31.241Z",
+      "title": "The stars and stripes (Paris, France), March 21, 1919",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/20001931/1919-03-21/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/20001931/1919-03-28/ed-1/",
+        "http://www.loc.gov/resource/20001931/1919-03-28/ed-1/"
+      ],
+      "batch": [
+        "dlc_argonne_ver03"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1919-03-28",
+      "dates": [
+        "1919-03-28"
+      ],
+      "description": [
+        "Paris, France"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T00:32:24.488Z",
+      "group": [
+        "sgpstarsandstripes/dlc",
+        "wwi-stars-and-stripes"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/20001931/1919-03-28/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919032801:0001/full/pct:6.25/0/default.jpg#h=421&w=325",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_argonne_ver03:data:20001931:print:1919032801:0001/full/pct:12.5/0/default.jpg#h=843&w=650"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "paris",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "1",
+        "20001931"
+      ],
+      "numeric_shelf_id": 191903281,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "stars and stripes: the american soldiers' newspaper of world war i, 1918-1919",
+        "the stars and stripes (paris, france) 1918-1919",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 24.803318,
+      "shelf_id": "20001931, 1919-03-28, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "paris",
+        "united states",
+        "world war",
+        "france",
+        "periodicals"
+      ],
+      "timestamp": "2022-10-27T11:27:31.241Z",
+      "title": "The stars and stripes (Paris, France), March 28, 1919",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/20001931/1919-03-28/ed-1/"
+    }
+  ],
+  "resource": {
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2015rosen1415"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2015rosen1415/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:12.5/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2015rosen1415",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2015rosen1415/2015rosen1415.pdf",
+    "representative_index": 12,
+    "segment_count": 64,
+    "url": "https://www.loc.gov/resource/rbc.2015rosen1415/"
+  },
+  "resources": [
+    {
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2015rosen1415"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2015rosen1415/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0013/full/pct:12.5/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2015rosen1415",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2015rosen1415/2015rosen1415.pdf",
+      "representative_index": 12,
+      "segment_count": 64,
+      "url": "https://www.loc.gov/resource/rbc.2015rosen1415/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2015rosen1415/?sp=1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bishop, cortlandt f. (cortlandt field)",
+        "hoe, robert",
+        "heiss, joseph-louis",
+        "ruble, alphonse de",
+        "jarry, nicolas",
+        "debure, jean",
+        "lessing j. rosenwald collection (library of congress)",
+        "lurde, alexandre",
+        "trautz, georges",
+        "wilmerding, lucius"
+      ],
+      "date": "1670",
+      "dates": [
+        "1670"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:03:58.634Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2015rosen1415/?sp=1",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:12.5/0/default.jpg#h=386&w=265",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:25.0/0/default.jpg#h=773&w=531",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:50.0/0/default.jpg#h=1547&w=1063",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015rosen1415:0001/full/pct:100.0/0/default.jpg#h=3095&w=2127"
+      ],
+      "index": 1,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "location_city": [
+        "paris"
+      ],
+      "location_country": [
+        "france"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "51007065",
+        "2026-08-17t15:04:23.500000",
+        "0000000001"
+      ],
+      "number_lccn": [
+        "51007065"
+      ],
+      "number_page": [
+        "0000000001"
+      ],
+      "number_source_modified": [
+        "2026-08-17t15:04:23.500000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Airs nouveaux de la cour"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2015rosen1415/?sp=1"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2015rosen1415/"
+      ],
+      "shelf_id": "01",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "paris",
+        "music",
+        "france",
+        "part songs, french",
+        "mosaic bindings",
+        "manuscripts"
+      ],
+      "timestamp": "2026-08-19T09:32:53.380Z",
+      "title": "Image 1 of Airs novveaux de la covr, ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2015rosen1415/?sp=1"
+    }
+  ],
+  "timestamp": 1797005086176,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=3",
+    "next": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=2",
+    "of": 64,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=3"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 64
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=1",
+    "slideshow": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2015rosen1415/?fo=json&sp=1&st=text"
+  }
+}

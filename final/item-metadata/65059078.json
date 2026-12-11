@@ -1,0 +1,2026 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Cort\u00e9s, H., Savorgnano, P., Mendel, B., Anghiera, P. M. D., Lilly Library, F. O., Riviere & Son, B. [...] Jay I. Kislak Collection. (1524) <cite>Praeclara Ferdinandi Cortesii de noua maris oceani Hyspania narratio sacratissimo, ac inuictissimo Carolo Romanorum Imperatori semper Augusto, Hyspaniarum &c. Regi anno Domini M.D.XX. transmissa: in qua continentur plurima scitu, & admiratione digna circa egregias earum prouintiarum urbes, incolarum mores, puerorum sacrificia, & reliogiosas personas, potissimumque de celebri ciuitate Temixtitan variisque illius mirabilibus, quae legentem mirifice delectabunt</cite>. [Impressa in celebri ciuitate Norimberga: Per Fridericum Peypus, anno Domini kalendis Martii] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/65059078/.",
+    "chicago": "Cort\u00e9s, Hern\u00e1n, Pietro Savorgnano, Bernardo Mendel, Pietro Martire D' Anghiera, Former Owner Lilly Library, Binder Riviere & Son,  Lessing J. Rosenwald Collection, and  Jay I. Kislak Collection. <cite>Praeclara Ferdinandi Cortesii de noua maris oceani Hyspania narratio sacratissimo, ac inuictissimo Carolo Romanorum Imperatori semper Augusto, Hyspaniarum &c. Regi anno Domini M.D.XX. transmissa: in qua continentur plurima scitu, & admiratione digna circa egregias earum prouintiarum urbes, incolarum mores, puerorum sacrificia, & reliogiosas personas, potissimumque de celebri ciuitate Temixtitan variisque illius mirabilibus, quae legentem mirifice delectabunt</cite>. [Impressa in celebri ciuitate Norimberga: Per Fridericum Peypus, anno Domini kalendis Martii, 1524] Pdf. https://www.loc.gov/item/65059078/.",
+    "mla": "Cort\u00e9s, Hern\u00e1n, et al. <cite>Praeclara Ferdinandi Cortesii de noua maris oceani Hyspania narratio sacratissimo, ac inuictissimo Carolo Romanorum Imperatori semper Augusto, Hyspaniarum &c. Regi anno Domini M.D.XX. transmissa: in qua continentur plurima scitu, & admiratione digna circa egregias earum prouintiarum urbes, incolarum mores, puerorum sacrificia, & reliogiosas personas, potissimumque de celebri ciuitate Temixtitan variisque illius mirabilibus, quae legentem mirifice delectabunt</cite>. [Impressa in celebri ciuitate Norimberga: Per Fridericum Peypus, anno Domini kalendis Martii, 1524] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/65059078/&gt;."
+  },
+  "item": {
+    "_version_": 1874599784775417856,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/65059078",
+      "http://www.loc.gov/item/65059078/",
+      "https://search.catalog.loc.gov/instances/a7c24566-33a9-52ec-a2b2-9d556724efac",
+      "http://www.loc.gov/resource/rbc.2004rosen0654/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0654"
+    ],
+    "call_number": [
+      "F1230 .C883 1524m",
+      "F1230 .C883 1524l Copy 1 Wanting the map. Under current cataloging rules not considered a variant.",
+      "F1230 .C883 1524m Copy 2 Provenance: Gift of Jay I. Kislak Foundation.  Riviere & Sons binding. Bookplates of Marvyn Carton and B. Mendel.  With the duplicate ink stamp of the Lilly Library, Indiana University."
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Cort\u00e9s, Hern\u00e1n, 1485-1547",
+      "Savorgnano, Pietro, active 1523-1530",
+      "Mendel, Bernardo, former owner",
+      "Anghiera, Pietro Martire d', 1457-1526",
+      "Lilly Library (Indiana University, Bloomington), former owner",
+      "Riviere & Son, binder",
+      "Lessing J. Rosenwald Collection (Library of Congress)",
+      "Jay I. Kislak Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "anghiera, pietro martire d": "https://www.loc.gov/search/?fa=contributor:anghiera,+pietro+martire+d&fo=json"
+      },
+      {
+        "cort\u00e9s, hern\u00e1n": "https://www.loc.gov/search/?fa=contributor:cort%C3%A9s,+hern%C3%A1n&fo=json"
+      },
+      {
+        "jay i. kislak collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:jay+i.+kislak+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "lilly library (indiana university, bloomington)": "https://www.loc.gov/search/?fa=contributor:lilly+library+%28indiana+university,+bloomington%29&fo=json"
+      },
+      {
+        "mendel, bernardo": "https://www.loc.gov/search/?fa=contributor:mendel,+bernardo&fo=json"
+      },
+      {
+        "riviere & son": "https://www.loc.gov/search/?fa=contributor:riviere+%26+son&fo=json"
+      },
+      {
+        "savorgnano, pietro": "https://www.loc.gov/search/?fa=contributor:savorgnano,+pietro&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Impressa in celebri ciuitate Norimberga : Per Fridericum Peypus, anno D[omi]ni 1524 k[a]l[endis] Martii."
+    ],
+    "date": "1524",
+    "dates": [
+      {
+        "1524": "https://www.loc.gov/search/?dates=1524/1524&fo=json"
+      }
+    ],
+    "description": [
+      "Place of publication and publisher from colophon on recto of leaf XLIX; date in the colophon reads: anno D[om]ini M.D.XXIIII: quar. no. Mar. Signatures: a\u2074 A-G\u2076 H\u2078 2a-2b\u2076 (H8 blank). Fol. VIII (1st sequence) misfoliated XI. \"De rebus, et insulis nouiter repertis a Sereniss. Carolo Imperatore, et variis earum gentium moribus\" by Pietro Martire d'Anghiera: fol. i-xii at end. LC copy has green morocco binding signed by Riviere & Son. Library of Congress. Lessing J. Rosenwald collection, 654 Alden, J.E. European Americana 524/5 Church, E.D. Discovery 53 Sabin 16947 Also available in digital form on the Library of Congress Web site. Latin translation of Cortes' second Carta de relaci\u00f3n to Charles V, Holy Roman Emperor. Kislak accession no.: 1987.051.00.0001. LAC ael 2019-06-14 no edits (4 cards)"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:11:31.845Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2004rosen0654/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/65059078#catalog-split-08"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Morocco bindings",
+      "Maps"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-08",
+      "catalog",
+      "main-catalog-split-08"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/65059078/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:6.25/0/default.jpg#h=265&w=362",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:12.5/0/default.jpg#h=530&w=724",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:25.0/0/default.jpg#h=1060&w=1448",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:50.0/0/default.jpg#h=2120&w=2897",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:100.0/0/default.jpg#h=4240&w=5795"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "F1230 .C883 1524m",
+        "F1230 .C883 1524l Copy 1 Wanting the map. Under current cataloging rules not considered a variant.",
+        "F1230 .C883 1524m Copy 2 Provenance: Gift of Jay I. Kislak Foundation.  Riviere & Sons binding. Bookplates of Marvyn Carton and B. Mendel.  With the duplicate ink stamp of the Lilly Library, Indiana University."
+      ],
+      "contributors": [
+        "Cort\u00e9s, Hern\u00e1n, 1485-1547",
+        "Savorgnano, Pietro, active 1523-1530",
+        "Mendel, Bernardo, former owner",
+        "Anghiera, Pietro Martire d', 1457-1526",
+        "Lilly Library (Indiana University, Bloomington), former owner",
+        "Riviere & Son, binder",
+        "Lessing J. Rosenwald Collection (Library of Congress)",
+        "Jay I. Kislak Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "Impressa in celebri ciuitate Norimberga : Per Fridericum Peypus, anno D[omi]ni 1524 k[a]l[endis] Martii."
+      ],
+      "date": "1524",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Morocco bindings",
+        "Maps"
+      ],
+      "language": [
+        "lat"
+      ],
+      "location": [
+        "Mexico",
+        "Mexico City (Mexico)",
+        "America"
+      ],
+      "medium": [
+        "[4], XLIX, [1], XII leaves, [1] folded leaf of plates : coat of arms, map, port. (woodcuts) ; 31 cm. (fol.)"
+      ],
+      "notes": [
+        "Place of publication and publisher from colophon on recto of leaf XLIX; date in the colophon reads: anno D[om]ini M.D.XXIIII: quar. no. Mar.",
+        "Signatures: a\u2074 A-G\u2076 H\u2078 2a-2b\u2076 (H8 blank).",
+        "Fol. VIII (1st sequence) misfoliated XI.",
+        "\"De rebus, et insulis nouiter repertis a Sereniss. Carolo Imperatore, et variis earum gentium moribus\" by Pietro Martire d'Anghiera: fol. i-xii at end.",
+        "LC copy has green morocco binding signed by Riviere & Son.",
+        "Library of Congress. Lessing J. Rosenwald collection, 654",
+        "Alden, J.E.  European Americana 524/5",
+        "Church, E.D.  Discovery 53",
+        "Sabin 16947",
+        "Also available in digital form on the Library of Congress Web site.",
+        "Latin translation of Cortes' second Carta de relaci\u00f3n to Charles V, Holy Roman Emperor.",
+        "Kislak accession no.: 1987.051.00.0001.",
+        "LAC ael 2019-06-14 no edits (4 cards)"
+      ],
+      "other_title": [
+        "Praeclara Ferdinandi Cortesii de nova maris oceani Hyspania narratio sacratissimo, ac invictissimo Carolo Romanorum Imperatori semper Augusto, Hyspaniarum &c. Regi anno Domini M.D.XX. transmissa"
+      ],
+      "subjects": [
+        "Mexico--History--Conquest, 1519-1540",
+        "Mexico City (Mexico)--Maps",
+        "America--Discovery and exploration--Spanish--Early works to 1800",
+        "America--Early accounts to 1600",
+        "Germany--Nuremberg"
+      ],
+      "title": "Praeclara Ferdina[n]di Cortesii de noua maris oceani Hyspania narratio sacratissimo, ac inuictissimo Carolo Romanoru[m] Imperatori semper Augusto, Hyspaniaru[m] &c. Regi anno Domini M.D.XX. transmissa : in qua continentur plurima scitu, & admiratione digna circa egregias earu[m] p[ro]uintiaru[m] urbes, incolaru[m] mores, pueroru[m] sacrificia, & reliogiosas personas, potissimu[m]q[ue] de celebri ciuitate Temixtitan variisq[ue] illi[us] mirabilib[us], qu[a]e lege[n]te[m] mirifice delectabu[n]t"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "65059078",
+    "location": [
+      "mexico city",
+      "germany",
+      "america",
+      "mexico",
+      "nuremberg"
+    ],
+    "location_city": [
+      "nuremberg"
+    ],
+    "location_country": [
+      "germany"
+    ],
+    "locations": [
+      {
+        "america": "https://www.loc.gov/search/?fa=location:america&fo=json"
+      },
+      {
+        "germany": "https://www.loc.gov/search/?fa=location:germany&fo=json"
+      },
+      {
+        "mexico": "https://www.loc.gov/search/?fa=location:mexico&fo=json"
+      },
+      {
+        "mexico city": "https://www.loc.gov/search/?fa=location:mexico+city&fo=json"
+      },
+      {
+        "nuremberg": "https://www.loc.gov/search/?fa=location:nuremberg&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "nuremberg": "https://www.loc.gov/search/?fa=location_city:nuremberg&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "germany": "https://www.loc.gov/search/?fa=location_country:germany&fo=json"
+      }
+    ],
+    "medium": [
+      "[4], XLIX, [1], XII leaves, [1] folded leaf of plates : coat of arms, map, port. (woodcuts) ; 31 cm. (fol.)"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Place of publication and publisher from colophon on recto of leaf XLIX; date in the colophon reads: anno D[om]ini M.D.XXIIII: quar. no. Mar.",
+      "Signatures: a\u2074 A-G\u2076 H\u2078 2a-2b\u2076 (H8 blank).",
+      "Fol. VIII (1st sequence) misfoliated XI.",
+      "\"De rebus, et insulis nouiter repertis a Sereniss. Carolo Imperatore, et variis earum gentium moribus\" by Pietro Martire d'Anghiera: fol. i-xii at end.",
+      "LC copy has green morocco binding signed by Riviere & Son.",
+      "Library of Congress. Lessing J. Rosenwald collection, 654",
+      "Alden, J.E.  European Americana 524/5",
+      "Church, E.D.  Discovery 53",
+      "Sabin 16947",
+      "Latin translation of Cortes' second Carta de relaci\u00f3n to Charles V, Holy Roman Emperor.",
+      "Kislak accession no.: 1987.051.00.0001.",
+      "LAC ael 2019-06-14 no edits (4 cards)"
+    ],
+    "number": [
+      "65059078",
+      "2026-08-24t17:27:04.200000",
+      "http://www.loc.gov/resource/rbc0001.2004rosen0654"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2004rosen0654"
+    ],
+    "number_lccn": [
+      "65059078"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:04.200000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/65059078/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/65059078/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/65059078/dc"
+      }
+    ],
+    "other_title": [
+      "Praeclara Ferdinandi Cortesii de nova maris oceani Hyspania narratio sacratissimo, ac invictissimo Carolo Romanorum Imperatori semper Augusto, Hyspaniarum &c. Regi anno Domini M.D.XX. transmissa"
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy; Page view of map",
+        "files": 1,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2004rosen0654/2004rosen0654.pdf",
+        "url": "https://www.loc.gov/resource/rbc.2004rosen0654/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "F1230 .C883 1524m F1230 .C883 1524l Copy 1 F1230 .C883 1524m Copy 2",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "discovery and exploration",
+      "germany",
+      "morocco bindings",
+      "early accounts to 1600",
+      "maps",
+      "early works to 1800",
+      "nuremberg",
+      "history",
+      "america",
+      "spanish",
+      "conquest",
+      "mexico",
+      "mexico city (mexico)"
+    ],
+    "subject_headings": [
+      "Mexico--History--Conquest, 1519-1540",
+      "Mexico City (Mexico)--Maps",
+      "America--Discovery and exploration--Spanish--Early works to 1800",
+      "America--Early accounts to 1600",
+      "Germany--Nuremberg"
+    ],
+    "subjects": [
+      {
+        "america": "https://www.loc.gov/search/?fa=subject:america&fo=json"
+      },
+      {
+        "conquest": "https://www.loc.gov/search/?fa=subject:conquest&fo=json"
+      },
+      {
+        "discovery and exploration": "https://www.loc.gov/search/?fa=subject:discovery+and+exploration&fo=json"
+      },
+      {
+        "early accounts to 1600": "https://www.loc.gov/search/?fa=subject:early+accounts+to+1600&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "germany": "https://www.loc.gov/search/?fa=subject:germany&fo=json"
+      },
+      {
+        "history": "https://www.loc.gov/search/?fa=subject:history&fo=json"
+      },
+      {
+        "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+      },
+      {
+        "mexico": "https://www.loc.gov/search/?fa=subject:mexico&fo=json"
+      },
+      {
+        "mexico city (mexico)": "https://www.loc.gov/search/?fa=subject:mexico+city+%28mexico%29&fo=json"
+      },
+      {
+        "morocco bindings": "https://www.loc.gov/search/?fa=subject:morocco+bindings&fo=json"
+      },
+      {
+        "nuremberg": "https://www.loc.gov/search/?fa=subject:nuremberg&fo=json"
+      },
+      {
+        "spanish": "https://www.loc.gov/search/?fa=subject:spanish&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-26T15:21:08.038Z",
+    "title": "Praeclara Ferdina[n]di Cortesii de noua maris oceani Hyspania narratio sacratissimo, ac inuictissimo Carolo Romanoru[m] Imperatori semper Augusto, Hyspaniaru[m] &c. Regi anno Domini M.D.XX. transmissa : in qua continentur plurima scitu, & admiratione digna circa egregias earu[m] p[ro]uintiaru[m] urbes, incolaru[m] mores, pueroru[m] sacrificia, & reliogiosas personas, potissimu[m]q[ue] de celebri ciuitate Temixtitan variisq[ue] illi[us] mirabilib[us], qu[a]e lege[n]te[m] mirifice delectabu[n]t",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/65059078/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/04009545",
+        "http://www.loc.gov/item/04009545/",
+        "https://search.catalog.loc.gov/instances/1f2a3aee-9448-592c-b569-e66cc55e668b",
+        "http://www.loc.gov/resource/rbc.2026kislak04009545/",
+        "https://hdl.loc.gov/loc.rbc/Kislak.04009545"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "neuss, melchior von",
+        "birckmann, arnold",
+        "mart\u00edn",
+        "jay i. kislak collection (library of congress)",
+        "zum\u00e1rraga, juan de",
+        "anghiera, pietro martire d",
+        "herborn, nikolaus",
+        "cort\u00e9s, hern\u00e1n",
+        "savorgnano, pietro",
+        "john davis batchelder collection (library of congress)"
+      ],
+      "date": "1532",
+      "dates": [
+        "1532"
+      ],
+      "description": [
+        "Imprint from colophons: colophon (recto of last leaf): Coloniae ex officina Melchioris Nouesiani, anno M.D.XXXII. decimo kalendas mensis Septembris; (verso): Coloniae, impensis honesti ciuis Arnoldi Birckman. Anno Domini M.D.XXXII. mense Septembri. \"Venduntur in pingui Gallina, anno M.D. XXXII\". Signatures: A\u2074, Aa-Bb\u2074, A-K\u2076, [L\u2074] M\u2076. Title within ornamental border composed of 25 escutcheons of Spanish provinces and towns; head and tail pieces. \"This edition contains besides the Second and Third letters of Cort\u00e9s in Latin [translated by Pietro Savorgnano], Peter Martyr's De insulis ... and a letter from Martin De Valencia, with others sent from Mexico by Bishop Zumarraga ...\"--Church cat., no. 63. LC copy imperfect: 5 leaves wanting (sig. L1-L3, M3-M4). Kislak accession no.: 1998.092.00.0001. LAC ael 2019-06-14 no edits (4 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:33:15.582Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/04009545/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak04009545:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak04009545:0008/full/pct:6.25/0/default.jpg#h=269&w=191",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak04009545:0008/full/pct:12.5/0/default.jpg#h=538&w=383",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak04009545:0008/full/pct:25.0/0/default.jpg#h=1077&w=767",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak04009545:0008/full/pct:50.0/0/default.jpg#h=2154&w=1535",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak04009545:0008/full/pct:100.0/0/default.jpg#h=4308&w=3070"
+      ],
+      "index": 1,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany",
+        "cologne",
+        "america",
+        "latin america",
+        "mexico"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2026kislak04009545",
+        "04009545",
+        "2026-08-24t16:44:12.900000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "De insvlis nvper inventis Ferdinandi Cortesii ad Carolum v. Rom. imperatorem narrationes, cum alio quodam Petri Martyris ad Clementem VII. pontificem maximum consimilis argumenti libello"
+      ],
+      "partof": [
+        "jay i. kislak collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 56.628002,
+      "shelf_id": "F1230 .C883 1532l F1230 .C883 1532l Copy 2 F1230 .C883 1532l Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "discovery and exploration",
+        "sources",
+        "germany",
+        "early accounts to 1600",
+        "cologne",
+        "history",
+        "spanish",
+        "indians of mexico",
+        "latin america",
+        "america",
+        "conquest",
+        "mexico"
+      ],
+      "timestamp": "2026-08-29T12:12:50.659Z",
+      "title": "De insulis nuper inuentis Ferdinandi Cortesii ad Carolum V. Rom. imperatorem narrationes, cum alio quodam Petri Martyris ad Clementem VII. pontificem maximum consimilis argumenti libello : his accesserunt epistolae duae, de felicissimo apud Indos euangelij incremento, quas superioribus hisce diebus quidam fratres mino. ab India in Hispaniam transmiserunt : item epitome de inuentis nuper Indiae populis idololatris ad fidem Christi, atq[ue] adeo ad Ecclesiam Catholicam conuertendis, autore r.p.f. Nicolao Herborn, regularis obseruantiae, Ordinis minorum generali commissario Cismontano",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/04009545/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/04002870",
+        "http://www.loc.gov/item/04002870/",
+        "https://search.catalog.loc.gov/instances/1fd3a868-9b9a-5454-ac6a-037059a0e1d3",
+        "http://www.loc.gov/resource/rbc.2025kislak04002870/",
+        "https://hdl.loc.gov/loc.rbc/Kislak.04002870"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "fern\u00e1ndez de oviedo y vald\u00e9s, gonzalo",
+        "birck, sixt",
+        "barlow, samuel l. m. (samuel latham mitchill)",
+        "ulhart, philipp",
+        "jay i. kislak collection (library of congress)",
+        "anghiera, pietro martire d",
+        "diether, andreas",
+        "cort\u00e9s, hern\u00e1n",
+        "savorgnano, pietro"
+      ],
+      "date": "1550",
+      "dates": [
+        "1550"
+      ],
+      "description": [
+        "Signatures: pi\u2076 A-Z\u2074 a\u2074 b\u2076; R4 is a blank. Sabin, J. Dictionary of books relating to America from its discovery to the present time, 16957 Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (VD 16), ZV 3908 Kislak accession no.: 1991.327.00.0001 Revisit for NEW INPUT cataloging. LAC ael 2019-06-14 no edits (4 cards) LAC ddw 2023-05-02 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:33:54.286Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/04002870/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak04002870:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak04002870:0008/full/pct:6.25/0/default.jpg#h=303&w=190",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak04002870:0008/full/pct:12.5/0/default.jpg#h=607&w=380",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak04002870:0008/full/pct:25.0/0/default.jpg#h=1214&w=761",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak04002870:0008/full/pct:50.0/0/default.jpg#h=2429&w=1523",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak04002870:0008/full/pct:100.0/0/default.jpg#h=4859&w=3046"
+      ],
+      "index": 2,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "augsburg",
+        "germany",
+        "west indies",
+        "america",
+        "latin america",
+        "mexico"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2025kislak04002870",
+        "04002870",
+        "2026-08-24t16:44:12.100000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Von dem Newen Hispanien, so im Meer gegem Nidergang, zwo gantz lustige unnd fruchtreiche Historien, an den grossm\u00e4chtigisten un\u00fcberwindtlichisten Herren, Carolum V. r\u00f6mischen Kaiser &c. K\u00fcnig in Hispanien &c"
+      ],
+      "partof": [
+        "jay i. kislak collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 49.423687,
+      "shelf_id": "F1230 .C883 1550g F1230 .C883 1550g Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "augsburg",
+        "germany",
+        "early accounts to 1600",
+        "west indies",
+        "history",
+        "america",
+        "latin america",
+        "description and travel",
+        "conquest",
+        "mexico"
+      ],
+      "timestamp": "2026-08-29T12:04:57.760Z",
+      "title": "Ferdinandi Cortesii Von dem Newen Hispanien, so im Meer gegem Nidergang, zwo gantz lustige unnd fruchtreiche Historien, an den grossm\u00e4chtigisten un\u00fcberwindtlichisten Heren, Carolum V. r\u00f6mischen Kaiser &c. K\u00fcnig in Hispanien &c. : die erst im M.D.XX Jar z\u016fgeschriben, in wellicher grundtlich und glauberwirdig Erzelt wirdt, der Abendtl\u00e4ndern, unnd sonderlich der hochber\u00fcmpten Statt Temixtitan, eroberung : die andere im 1524 Jar, wie Temixtitan, so abgefallen, wider erobert, nachmals andere herliche Syg, sampt der Erfindung des Meers SVR, so man f\u00fcr das indianisch Meer achtet : darzu auch von vilen andern Landtschafften Indiae, so erfunden von dem 1536, biss auf das 42. Jar : wellicher vilf\u00e4ltige Frucht, nutz und lustparfait, in ainer Sum\u0303, auff das k\u00fcrtzest, ainer yetwedern Historien volgendes Tittel begriffen und angezaigt wirdt",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/04002870/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059070",
+        "http://www.loc.gov/item/65059070/",
+        "https://search.catalog.loc.gov/instances/1c46cd0f-c6ff-5d9f-b898-97170c59b8b1",
+        "http://www.loc.gov/resource/rbc.2021rosen1291/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1291"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "mill\u00e1n, agustin",
+        "l\u00f3pez de g\u00f3mara, francisco"
+      ],
+      "date": "1553",
+      "dates": [
+        "1553"
+      ],
+      "description": [
+        "Part 2 has special t. p.: La conquista de Mexico. 1552. Library of Congress. Lessing J. Rosenwald Collection, 1291 LAC nsk 2019-04-08 update (1 card) LAC rwp 2019-04-16 review"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:16:32.735Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059070/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1291:0004/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1291:0004/full/pct:6.25/0/default.jpg#h=315&w=227",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1291:0004/full/pct:12.5/0/default.jpg#h=631&w=455",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1291:0004/full/pct:25.0/0/default.jpg#h=1262&w=911",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1291:0004/full/pct:50.0/0/default.jpg#h=2525&w=1822",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1291:0004/full/pct:100.0/0/default.jpg#h=5050&w=3644"
+      ],
+      "index": 3,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "zaragoza",
+        "spain",
+        "peru",
+        "america",
+        "latin america",
+        "mexico"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "65059070",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1291",
+        "2026-08-24t13:45:52.400000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 33.11969,
+      "shelf_id": "E141 .G629",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "discovery and exploration",
+        "zaragoza",
+        "spain",
+        "peru",
+        "early accounts to 1600",
+        "history",
+        "america",
+        "latin america",
+        "conquest",
+        "cort\u00e9s, hern\u00e1n",
+        "mexico"
+      ],
+      "timestamp": "2026-08-26T16:16:50.756Z",
+      "title": "Primera y segunda parte dela historia general de las Indias con todo el descubrimiento y cosas notables que han acaecido dende que se ganaron ata [sic] el a\u00f1o de 1551. Con la c\u00f5quista de Mexico y de la Nueua Espa\u00f1a",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059070/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021667098",
+        "http://www.loc.gov/resource/gdcwdl.wdl_19994/",
+        "https://hdl.loc.gov/loc.wdl/wdl.19994",
+        "http://www.loc.gov/item/2021667098/",
+        "http://www.loc.gov/resource/wdl.19994/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "peypus, friedrich",
+        "savorgnano, pietro, active",
+        "anghiera, pietro martire d",
+        "cort\u00e9s, hern\u00e1n",
+        "charles v, holy roman emperor"
+      ],
+      "date": "1524-01-01",
+      "dates": [
+        "1524"
+      ],
+      "description": [
+        "Between July 1519 and September 1526, Herna\u0301n Corte\u0301s (1485-1547), the soldier and adventurer who in 1519-21 conquered for Spain what is now central and southern Mexico, sent five extended letters to Emperor Charles V in which he described his exploits and placed himself and his actions in a favorable light. This book contains the first Latin edition of Corte\u0301s's second letter. In it, Corte\u0301s gives an account of his first meeting with the Aztec emperor, Montezuma II (whom he calls Moctezuma), and describes the vast extent and richness of his empire. Dated October 30, 1520, the letter was translated from Spanish into Latin by Petrus Savorgnanus and printed in Nuremberg, Germany, in 1524. This printing also contains the first published plan of the Aztec city of Tenochtitla\u0301n (present-day Mexico City, labeled Temixtitan on the map), which Corte\u0301s and his army attacked and destroyed in May 1521. Corte\u0301s had made an earlier attempt to capture the city but retreated in July 1520, defeated by the Aztecs, and the plan depicts the city in that year. Tenochtitla\u0301n was founded in the 14th century on an island in the salt lake of Texcoco. Upon occupying the city, the Spanish pulled down its central parts and replaced the Aztec temples with buildings constructed in the Spanish style, but they left the street layout virtually intact. The plan is oriented with west at the top. The square at the center is a ritual area and shows a stepped pyramid temple with the sun showing between the two towers, marked as Templum ubi Sacrificant (Temple of Sacrifice). Also shown are Moctezuma's palace (south of center, identified as Domus Don Muteczuma [House of Don Moctezuma]) and two racks of severed heads. Wide causeways connect the island city to the shores of the lake. Alongside the street plan of the city in the fold-out woodcut is a map of the Caribbean basin. This copy, from the Edward E. Ayer Manuscript Collection in the Newberry Library, Chicago, contains a hand-colored version of the city plan and map. The Corte\u0301s letters lauded Charles V as a latter-day Caesar, whose territories were vastly expanded by his empire in the New World. In the letters Corte\u0301s clearly hoped to consolidate his own authority by underlining his services to the emperor."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T00:28:18.327Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-09",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021667098/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:19:99:4:wdl_19994:ayer_655_51_c8_1524d_014/full/pct:3.125/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:19:99:4:wdl_19994:ayer_655_51_c8_1524d_014/full/pct:3.125/0/default.jpg#h=187&w=295",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:19:99:4:wdl_19994:ayer_655_51_c8_1524d_014/full/pct:6.25/0/default.jpg#h=374&w=590",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:19:99:4:wdl_19994:ayer_655_51_c8_1524d_014/full/pct:12.5/0/default.jpg#h=748&w=1181",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:19:99:4:wdl_19994:ayer_655_51_c8_1524d_014/full/pct:25/0/default.jpg#h=1497&w=2363",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:19:99:4:wdl_19994:ayer_655_51_c8_1524d_014/full/pct:50/0/default.jpg#h=2994&w=4726",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:19:99:4:wdl_19994:ayer_655_51_c8_1524d_014/full/pct:100/0/default.jpg#h=5989&w=9452"
+      ],
+      "index": 4,
+      "language": [
+        "spanish",
+        "latin"
+      ],
+      "location": [
+        "spain",
+        "mexico",
+        "mexico city",
+        "distrito federal"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021667098",
+        "2021-05-27t08:40:45"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library",
+        "world digital library - partner items",
+        "catalog",
+        "the newberry library"
+      ],
+      "score": 32.435192,
+      "shelf_id": "http://lccn.loc.gov/2021667098",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "montezuma ii, emperor of mexico",
+        "aztecs",
+        "1520-10-30",
+        "mexico city",
+        "spain",
+        "new spain",
+        "indigenous peoples",
+        "mesoamerica",
+        "letters",
+        "indians of mexico",
+        "conquest",
+        "cort\u00e9s, hern\u00e1n",
+        "mexico",
+        "exploration and encounters",
+        "distrito federal"
+      ],
+      "timestamp": "2022-09-11T21:24:08.665Z",
+      "title": "Second Letter of Herna\u0301n Corte\u0301s.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021667098/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50047196",
+        "http://www.loc.gov/item/50047196/",
+        "https://search.catalog.loc.gov/instances/55c54274-3a00-58f9-aae8-c30ed3852a97",
+        "http://www.loc.gov/resource/rbc.rbcdrake_d031_06/",
+        "https://hdl.loc.gov/loc.rbc/rbdk.d031_06"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "benzoni, girolamo",
+        "chauveton, urbain",
+        "jay i. kislak collection (library of congress)",
+        "john boyd thacher collection (library of congress)",
+        "bry, theodor de",
+        "lessing j. rosenwald collection (library of congress)",
+        "hans and hanni kraus sir francis drake collection (library of congress)",
+        "jefferson exhibit collection (library of congress)"
+      ],
+      "date": "1596",
+      "dates": [
+        "1596"
+      ],
+      "description": [
+        "Engraved t.p.; map and plan on double leaves of plates; the t.p., with a new engraved title on a slip mounted over the original text, is repeated preceding the plates which are numbered 1-28. Part VI contains the third part of Girolamo Benzoni's Historia del Mondo Nuovo; the remaining text was published in parts IV and V. De Bry utilized Urbain Chauveton's Latin edition which was first published at Geneva in 1578. Signatures: A-M\u2074 N\u2076, A-F\u2074 G\u2076(-G6). Church, E.D. Catalogue of books relating to the discovery and early history of North and South America, 158 Kraus, H.P. Sir Francis Drake, no. 31 Library of Congress. Lessing J. Rosenwald collection, 1309, Part VI note Sabin, J. Dictionary of books relating to America from its discovery to the present time, III, p. 39 Sowerby, E. M. Catalogue of the Library of Thomas Jefferson, 3978 Also available in digital form on the Library of Congress Web site. G159.B7 pt. 6 Copy 1 NOS: vj16 2007-03-02. Kislak accession no.: 2002.084.00.0001. LAC ddw 2022-09-06 update (1 card) G159.B7 pt. 5-6 Copy 1 transferred to the Jefferson Exhibit Collection. he18 2024-09-16"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-28T11:15:46.310Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50047196/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:rbcdrake_d031_06:00060000/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:rbcdrake_d031_06:00060000/full/pct:12.5/0/default.jpg#h=385&w=278",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:rbcdrake_d031_06:00060000/full/pct:25.0/0/default.jpg#h=770&w=556",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:rbcdrake_d031_06:00060000/full/pct:50.0/0/default.jpg#h=1540&w=1112",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:rbcdrake_d031_06:00060000/full/pct:100.0/0/default.jpg#h=3081&w=2224"
+      ],
+      "index": 5,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "florida",
+        "germany",
+        "peru",
+        "canary islands",
+        "america",
+        "frankfurt am main"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbcdrake.d031_06",
+        "2026-08-26t15:05:00.100000",
+        "50047196"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Americae pars sexta",
+        "Historiae ab Hieronymo Benzono Mediolanense scriptae, sectio tertia, res non minus nobilis & admiratione plenas continens, qu\u00e0m praecedentes duae"
+      ],
+      "partof": [
+        "sir francis drake (kraus collection)",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 32.198624,
+      "shelf_id": "G159 .B7 pt. 6 F1442 G159 .B7 Copy 1 G159 .B7 pt. 4 Copy 3 G159 .B7 pt. 5 Copy 3 G159 .B7 pt. 5 G159 .B7 pt. 6 Copy 3 Thacher A649",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "florida",
+        "germany",
+        "peru",
+        "early accounts to 1600",
+        "early works to 1800",
+        "huguenot colony",
+        "canary islands",
+        "history",
+        "america",
+        "frankfurt am main",
+        "conquest",
+        "description and travel"
+      ],
+      "timestamp": "2026-08-28T11:17:28.752Z",
+      "title": "Americae pars sexta, sive, Historiae ab Hieronymo Be[n]zono Mediolane[n]se scriptae, sectio tertia, res no[n] minus nobiles & admiratione plenas continens, qu\u00e0m praecedentes duae : in hac enim reperies, qua ratione Hispani opule[n]tissimas illas Peru\u00e4ni regni provincias occuparint, capto Rege Atabaliba, dei[n]de orta inter ipsos Hispanos in eo regno civilia bella : additus est brevis de Fortunatis insulis co[m]mentariolus in duo capita distinctus : item additiones ad singula capita historiam illustrantes : accessit Peru\u00e4ni regni chorographica tabula",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/50047196/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059195",
+        "http://www.loc.gov/item/65059195/",
+        "https://search.catalog.loc.gov/instances/2801696e-149b-53b9-8e1f-8aff61744448",
+        "http://www.loc.gov/resource/rbc.2025kislak65059195cp2/",
+        "http://www.loc.gov/resource/rbc.2012rosen0934/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0934",
+        "https://hdl.loc.gov/loc.rbc/Kislak.65059195cp2"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "waldseem\u00fcller, martin",
+        "lud, gauthier",
+        "jay i. kislak collection (library of congress)",
+        "riviere & son",
+        "john boyd thacher collection (library of congress)",
+        "lessing j. rosenwald collection (library of congress)",
+        "rodr\u00edguez, jos\u00e9 mar\u00eda"
+      ],
+      "date": "1507",
+      "dates": [
+        "1507"
+      ],
+      "description": [
+        "Designed to accompany Waldseem\u00fcller's globe and wall map of the world, on which the New World is called America. \"America\" is suggested as name for the New World on sig. C1 recto and C3 verso. Originally published earlier in the same year. Signatures: A-B\u2076 C-D\u2074 \u00b2A\u2078 b-c\u2074 d\u2078 e-f\u2074. Sabin 101019 Thacher, II, p. 53 (Americana) Library of Congress. Lessing J. Rosenwald collection (1977), 934 Also available in digital form on the Library of Congress Web site. Kislak accession no.: 1985.003.00.0003."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:43:13.898Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059195/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0934:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0934:0001/full/pct:12.5/0/default.jpg#h=404&w=322",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0934:0001/full/pct:25.0/0/default.jpg#h=809&w=645",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0934:0001/full/pct:50.0/0/default.jpg#h=1618&w=1291",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2012rosen0934:0001/full/pct:100.0/0/default.jpg#h=3236&w=2583"
+      ],
+      "index": 6,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "france",
+        "saint-di\u00e9",
+        "america"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-07t17:40:58.300000",
+        "65059195",
+        "http://www.loc.gov/resource/rbc0001.2012rosen0934",
+        "http://www.loc.gov/resource/rbc0001.2025kislak65059195cp2"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "jay i. kislak collection",
+        "rare book selections",
+        "catalog",
+        "rare book and special collections division"
+      ],
+      "score": 31.857279,
+      "shelf_id": "E125.V6 W15 1507a Thacher A893b E125.V6 W15 1507a Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "discovery and exploration",
+        "name",
+        "saint-di\u00e9",
+        "early accounts to 1600",
+        "early works to 1800",
+        "early maps",
+        "vespucci, amerigo",
+        "france",
+        "america",
+        "geography"
+      ],
+      "timestamp": "2026-08-19T11:08:37.774Z",
+      "title": "Cosmographiae introductio : cum quibusdam geometriae ac astronomiae principiis ad eam rem necessariis : insuper quattuor Americi Vespucij nauigationes : vniuersalis cosmographiae descriptio tam in solido q[uam] plano, eis etiam insertis quae Ptholom[a]eo ignota a nuperis reperta sunt",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059195/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-08",
+      "catalog",
+      "main-catalog-split-08",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "wdlpartner",
+      "catalog-split-09",
+      "world-digital-library-partners",
+      "main-catalog-split-09",
+      "main-catalog",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "sgppanama/dlc",
+      "world-newspapers",
+      "gmd.mar",
+      "catalog-split-13",
+      "general-maps",
+      "main-catalog-split-13",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "rbc/kislakdgt",
+      "rbc/digital/drake",
+      "catalog-split-06",
+      "rbc/scd",
+      "jay-i-kislak-collection-rare-books",
+      "kraus-collection-of-sir-francis-drake",
+      "main-catalog-split-06",
+      "rare-book-scan-on-demand-new"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2004rosen0654",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.5865042209625244,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2004rosen0654/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797004492.7824483,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4240",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0001.jp2",
+      "segment_title": "",
+      "size": 3683391,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2004rosen0654/0001.jp2",
+      "width": "5795"
+    },
+    {
+      "height": 4240,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:100.0/0/default.jpg",
+      "width": 5795
+    },
+    {
+      "height": 2120,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:50.0/0/default.jpg",
+      "width": 2897
+    },
+    {
+      "height": 1060,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:25.0/0/default.jpg",
+      "width": 1448
+    },
+    {
+      "height": 530,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:12.5/0/default.jpg",
+      "width": 724
+    },
+    {
+      "height": 265,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:6.25/0/default.jpg",
+      "width": 362
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2020657371",
+        "http://www.loc.gov/item/2020657371/",
+        "https://search.catalog.loc.gov/instances/33ab177b-5278-58d5-8a20-faadbe7dd463",
+        "https://hdl.loc.gov/loc.gmd/collgmd.gm000020",
+        "https://www.loc.gov/exhibits/exploring-the-early-americas",
+        "https://www.loc.gov/exhibits/kislak"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "molina, alonso de",
+        "waldseem\u00fcller, martin",
+        "sch\u00f6ner, johann",
+        "boazio, baptista",
+        "jay i. kislak collection (library of congress)",
+        "kislak, jay i.",
+        "lorenzana, francisco antonio",
+        "le\u00f3n y gama, antonio de",
+        "cort\u00e9s, hern\u00e1n"
+      ],
+      "description": [
+        "The Jay I. Kislak Collection is composed chiefly of archaeological artifacts, rare books, manuscripts, maps, and graphic works of art documenting the earliest history of the lands that would become known as the Americas including the pre-Columbian cultures of the Caribbean and Mesoamerica. Also includes manuscripts and rare books relating to the arrival of Europeans in the Americas and to the history of the United States during the eighteenth and nineteenth century. The Archaeological Objects series consists of unique three-dimensional artifacts created by the indigenous peoples of the Caribbean, Central and South America, and Mexico during the pre-Columbian era. Provides an overview of the arts of more than twenty indigenous cultures including the Aztec, Inca, Maya, Nahua, Nuudzahui (Mixtec Indians), Olmec, Taino, and the Wari (Huari Indians). Artifacts document the customs, language, religion, and rituals of the peoples of the Americas. Includes objects, especially in ceramic or jade, such as amulets, pendants, and other jewelry; bowls, urns, vases, and other vessels; figurines; flasks; flints; funerary objects; masks; plaques; and relief carvings. Notable artifacts include a wooden offering container known as the Tortuguero Box, a dynastic codex-style vase with sixty hieroglyphs, and a ballplayer relief plaque from the ruined Maya city of La Corona. The Manuscripts series consists of correspondence, memoranda, diaries, treaties, land grants, sea journals, logbooks, sailing orders, field notes, wills, court documents, and other papers. Includes manuscripts of Philip II, King of Spain, the conquistadors Hern\u00e1n Cort\u00e9s and Francisco Pizarro, Bartolom\u00e9 de las Casas, and other individuals prominent in the earliest history of Europeans in the Americas as well as figures of special significance in the founding and early years of the United States. Includes the 1762 diary of George Washington; correspondence of John Quincy Adams, Andrew Jackson, and Thomas Jefferson; and documents pertaining to the history of Florida in the 19th century. The Anglo-American Treaty of 1806 archive consists of drafts of the treaty; correspondence of James Monroe, William Pinkney, William Eden, Baron Auckland, and Henry Richard Vassall, Baron Holland; and related papers. Also includes field notes of an unknown priest who traveled through the Guatemalan highlands in the mid-sixteenth century and translated prayers, Bible passages, and lists of numbers and important days in the calendar into the indigenous languages of Ixil, K'iche (Quich\u00e9), and Q'eqchi' (Kekchi). Graphic materials contained in the collections include three important watercolor paintings of scenes from the Popul Vuh, the creation myth of the ancient Quich\u00e9 Maya, by the Mexican artist Diego Rivera; a series of eight large paintings of the conquest and the defeat of Montezuma II, the Aztec emperor of Mexico, by an unknown indigenous artist; and early photography of archaeological sites by D\u00e9sir\u00e9 Charnay. Includes Baptista Boazio's Map and Views Illustrating Sir Francis Drake's West Indian Voyage, 1585-6; and the Sch\u00f6ner Sammelband, a compilation of materials that originally contained Martin Waldseem\u00fcller's map of 1507, his 1516 Carta Marina, and globe gores by Johann Sch\u00f6ner. Rare books and other printed matter in the Books series include the earliest dictionary of the indigenous language of Nahuatl, the Vocabulario en Lengua Castellana y Mexicana (1571) by Alonso de Molina; the Historia de Nueva-Espa\u00f1a (printed in Mexico City in 1770) written by Hern\u00e1n Cort\u00e9s with documents and notes of Francisco Antonio Lorenzana; early printed archaeological tracts like the Descripci\u00f3n Hist\u00f3rica y Cronol\u00f3gica de las Dos Piedras (1792) by Antonio de Le\u00f3n y Gama; and later works on Florida and the southeastern United States."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-30T07:09:09.172Z",
+      "group": [
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2020657371",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "german",
+        "dutch",
+        "mayan languages",
+        "nahuatl languages",
+        "english",
+        "spanish"
+      ],
+      "location": [
+        "united states",
+        "western hemisphere",
+        "florida",
+        "southern states",
+        "great britain",
+        "guatemala",
+        "west indies",
+        "america",
+        "south america",
+        "central america",
+        "mexico",
+        "caribbean area"
+      ],
+      "number": [
+        "2026-05-29t23:46:13.700000",
+        "2020657371"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "other_title": [
+        "Jay I. Kislak collection of the archaeology and history of the early Americas"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "geography and map division",
+        "catalog"
+      ],
+      "score": 39.755238,
+      "shelf_id": "http://lccn.loc.gov/2020657371",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "florida",
+        "offering containers",
+        "olmecs",
+        "baron",
+        "early maps",
+        "west indies",
+        "catholic church",
+        "casas, bartolom\u00e9 de las",
+        "archaeological objects",
+        "olmec art",
+        "field notes",
+        "emperor of mexico",
+        "indigenous peoples",
+        "jade art objects",
+        "manuscripts (documents)",
+        "religion",
+        "vases",
+        "paintings (visual works)",
+        "mayas",
+        "clergy",
+        "jackson, andrew",
+        "aztec art",
+        "archaeology",
+        "adams, john quincy",
+        "carvings (visual works)",
+        "ixil language",
+        "montezuma",
+        "anglo-american treaty",
+        "manuscript maps",
+        "washington, george",
+        "indians of mexico",
+        "monroe, james",
+        "revolution",
+        "records (documents)",
+        "jewelry",
+        "photographs",
+        "southern states",
+        "memorandums",
+        "wills",
+        "gores (maps)",
+        "social life and customs",
+        "amulets",
+        "funerary objects",
+        "mixtec art",
+        "graphic arts",
+        "indian art",
+        "prayers",
+        "codex-style",
+        "auckland, william eden",
+        "cultural artifacts",
+        "masks",
+        "correspondence",
+        "guatemala",
+        "vessels (containers)",
+        "mythology",
+        "king of spain",
+        "caribbean area",
+        "indians of central america",
+        "translations",
+        "religious life and customs",
+        "ceramic (object genre)",
+        "philip",
+        "watercolors",
+        "first contact (anthropology)",
+        "popol vuh",
+        "mexico",
+        "indians",
+        "discovery and exploration",
+        "pinkney, william",
+        "diaries",
+        "16th century",
+        "incas",
+        "taino indians",
+        "glyphs (marks)",
+        "maya art",
+        "bowls (vessels)",
+        "urns",
+        "nahuatl language",
+        "flasks (bottles)",
+        "aztecs",
+        "wooden boxes",
+        "nahua art",
+        "languages",
+        "creation",
+        "personal correspondence",
+        "nahuas",
+        "art, central american",
+        "charnay, d\u00e9sir\u00e9",
+        "ceramic (material)",
+        "united states",
+        "european",
+        "first contact with other peoples",
+        "history",
+        "indians of north america",
+        "ethnographic objects",
+        "jefferson, thomas",
+        "antiquities",
+        "pendants (jewelry)",
+        "holland, henry richard vassall",
+        "reliefs (sculptures)",
+        "to 1821",
+        "dictionaries",
+        "foreign relations",
+        "art, caribbean",
+        "indigenous art",
+        "south america",
+        "central america",
+        "west indies expedition",
+        "cort\u00e9s, hern\u00e1n",
+        "indians of south america",
+        "mixtec indians",
+        "huari art",
+        "world maps",
+        "jade jewelry",
+        "drake, francis",
+        "figurines",
+        "hieroglyphics",
+        "rare books",
+        "19th century",
+        "huari indians",
+        "western hemisphere",
+        "colonial period",
+        "art, mexican",
+        "maps",
+        "plaques (flat objects)",
+        "kekchi language",
+        "pizarro, francisco",
+        "rivera, diego",
+        "rites and ceremonies",
+        "material culture",
+        "ii",
+        "to 1806",
+        "quich\u00e9 language",
+        "land grants",
+        "great britain",
+        "travel",
+        "creation in art",
+        "spanish",
+        "photographer",
+        "1806 december 31)",
+        "taino art",
+        "maritime journals",
+        "inca art",
+        "art, south american",
+        "to 1810",
+        "jade (rock)",
+        "logbooks",
+        "america",
+        "flints",
+        "conquest",
+        "treaties"
+      ],
+      "timestamp": "2026-05-30T07:22:54.644Z",
+      "title": "Jay I. Kislak Collection, 2000 BCE-2007 CE",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2020657371"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2019238211/1882-09-21/ed-1/",
+        "http://www.loc.gov/resource/2019238211/1882-09-21/ed-1/"
+      ],
+      "batch": [
+        "dlc_panamafilm4_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1882-09-21",
+      "dates": [
+        "1882-09-21"
+      ],
+      "description": [
+        "M\u00e9xico"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-02T13:13:06.488Z",
+      "group": [
+        "sgppanama/dlc",
+        "world-newspapers"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2019238211/1882-09-21/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_panamafilm4_ver02:data:2019238211:00517179644:1882092101:0019/full/pct:3.125/0/default.jpg#h=277&w=185",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_panamafilm4_ver02:data:2019238211:00517179644:1882092101:0019/full/pct:6.25/0/default.jpg#h=555&w=371",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_panamafilm4_ver02:data:2019238211:00517179644:1882092101:0019/full/pct:12.5/0/default.jpg#h=1110&w=743"
+      ],
+      "index": 2,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "mexico",
+        "mexico city"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "2019238211",
+        "00517179644",
+        "1"
+      ],
+      "numeric_shelf_id": 188209211,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "el nacional : peri\u00f3dico de pol\u00edtica, literatura, ciencias, artes, industria, agricultura, miner\u00eda y comercio (m\u00e9xico) 1880-???? [online resource]",
+        "world newspapers",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "daily"
+      ],
+      "score": 37.66482,
+      "shelf_id": "2019238211, 1882-09-21, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "mexico city",
+        "politics and government",
+        "newspapers",
+        "mexico",
+        "mexico city (mexico)"
+      ],
+      "timestamp": "2026-02-02T15:47:13.511Z",
+      "title": "El nacional : perio\u0301dico de poli\u0301tica, literatura, ciencias, artes, industria, agricultura, mineri\u0301a y comercio (M\u00e9xico), September 21, 1882",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/2019238211/1882-09-21/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007574660",
+        "http://www.loc.gov/item/2007574660/",
+        "https://search.catalog.loc.gov/instances/15760702-b1b2-50c7-8c33-014703185383",
+        "http://www.loc.gov/resource/rbc.kislak2007574660/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "d\u00edez, juan",
+        "jay i. kislak collection (library of congress)"
+      ],
+      "date": "1518",
+      "dates": [
+        "1518"
+      ],
+      "description": [
+        "Early scribal copy of the voyage of Juan de Grijalva to Yucatan. On the order of Vela\u0301squez, governor of Cuba, Grijalva sailed along the coasts of Yucata\u0301n and mainland Mexico as far as the Panuco river. The account describes the Maya, their customs and way of life, their towns and architecture, food and livestock, as well as religion, including human sacrifice. Di\u0301az also records the reception accorded the Europeans which was usually friendly (but on at least one occasion hostile when lives were lost on both sides)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-15T08:29:16.452Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2007574660/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574660:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574660:0006/full/pct:6.25/0/default.jpg#h=298&w=234",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574660:0006/full/pct:12.5/0/default.jpg#h=597&w=468",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574660:0006/full/pct:25.0/0/default.jpg#h=1195&w=936",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574660:0006/full/pct:50.0/0/default.jpg#h=2391&w=1873",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574660:0006/full/pct:100.0/0/default.jpg#h=4783&w=3746"
+      ],
+      "index": 3,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "america",
+        "mexico"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2013-06-03t09:06:55",
+        "2007574660"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "jay i. kislak collection",
+        "rare book selections",
+        "rare book and special collections division, jay i. kislak collection",
+        "catalog",
+        "rare book and special collections division"
+      ],
+      "score": 28.369148,
+      "shelf_id": "Kislak MS 1018",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "discovery and exploration",
+        "mayas",
+        "early works to 1800",
+        "to 1519",
+        "grijalva, juan de",
+        "history",
+        "america",
+        "spanish",
+        "mexico"
+      ],
+      "timestamp": "2026-08-15T08:32:22.642Z",
+      "title": "Itinerario del armata del Rey Cato\u0301lico in India verso la Isola de Iucatan del anno M.D.XVIII. al la quale fu presidente il capitano generale Johan de Grisalva: Il quale e facto per lo cappellano maggiore de dicta armata, et mandato a sua alteza,",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2007574660/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018593089",
+        "http://www.loc.gov/item/2018593089/",
+        "https://search.catalog.loc.gov/instances/e9ad2b5d-6454-53ae-b1bc-42628c1229b1",
+        "https://hdl.loc.gov/loc.gmd/g4414m.ct008428",
+        "http://www.loc.gov/resource/g4414m.ct008428/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "iniesta bejarano, ildefonso de",
+        "villavicencio, manuel de"
+      ],
+      "date": "1778",
+      "dates": [
+        "1778"
+      ],
+      "description": [
+        "Relief shown pictorially. Watercolor washes to distinguish different city areas and 3 loops of string to close along edges. Includes a manuscript index to city areas and a descriptive index to buildings. Annotated in lower margin in lead-pencil \"142566.\" Pencil, pen and Ink inscriptions on verso. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:47.046Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-13",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018593089/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd4/g4414/g4414m/ct008428.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd4/g4414/g4414m/ct008428.gif#h=102&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4414:g4414m:ct008428/full/pct:12.5/0/default.jpg#h=868&w=1275",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4414:g4414m:ct008428/full/pct:25/0/default.jpg#h=1737&w=2551"
+      ],
+      "index": 4,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "mexico",
+        "mexico city"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "sheet",
+        "2021-10-06t14:04:20",
+        "2025-06-07t08:51:26.300000",
+        "2018593089"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Alternate title in cartouche: Mexico tenux titlan ciudad de la America la mas hermosa, y Rica Asiento de los Exmos. Sres. Virreyes de esta nueva Espa\u00f1a",
+        "Mexico tenux titlan ciudad de la America la mas hermosa, y Rica Asiento de los Exmos. Sres. Virreyes de esta nueva Espa\u00f1a"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 24.883053,
+      "shelf_id": "G4414.M6 1778 .I6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mexico city",
+        "early works to 1800",
+        "maps",
+        "early maps",
+        "manuscript maps",
+        "mexico",
+        "mexico city (mexico)"
+      ],
+      "timestamp": "2026-04-29T16:10:47.702Z",
+      "title": "Plano de la nobil\u00edsima ciudad de M\u00e9xico",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2018593089/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007574662",
+        "http://www.loc.gov/item/2007574662/",
+        "https://search.catalog.loc.gov/instances/ba6a386d-aa78-5e82-9504-d075255bc0df",
+        "http://www.loc.gov/resource/rbc.kislak2007574662/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "convento de nuestra se\u00f1ora de la concepci\u00f3n (mexico city, mexico)"
+      ],
+      "date": "1567",
+      "dates": [
+        "1567"
+      ],
+      "description": [
+        "Record book of the first chantries (endowments of money or property, in exchange for masses to be held)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-15T08:29:16.452Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2007574662/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574662:0004/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574662:0004/full/pct:6.25/0/default.jpg#h=319&w=228",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574662:0004/full/pct:12.5/0/default.jpg#h=638&w=457",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574662:0004/full/pct:25.0/0/default.jpg#h=1277&w=915",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574662:0004/full/pct:50.0/0/default.jpg#h=2555&w=1831",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:kislak2007574662:0004/full/pct:100.0/0/default.jpg#h=5110&w=3662"
+      ],
+      "index": 5,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "mexico",
+        "mexico city"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2007574662",
+        "2008-06-23t09:42:51"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "jay i. kislak collection",
+        "rare book selections",
+        "rare book and special collections division, jay i. kislak collection",
+        "catalog",
+        "rare book and special collections division"
+      ],
+      "score": 23.20402,
+      "shelf_id": "Kislak MS 1017",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "religion",
+        "mexico city",
+        "16th century",
+        "convents",
+        "catholic church",
+        "17th century",
+        "mexico",
+        "mexico city (mexico)"
+      ],
+      "timestamp": "2026-08-15T08:32:22.642Z",
+      "title": "Libro de las memorias y cappellanias perpetuas,",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2007574662/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007626708",
+        "http://www.loc.gov/item/2007626708/",
+        "https://search.catalog.loc.gov/instances/1631b50a-899b-577d-8785-e42c62e84665",
+        "https://hdl.loc.gov/loc.gmd/g3291sm.grb00002",
+        "http://www.loc.gov/resource/g3291sm.grb00002/",
+        "https://hdl.loc.gov/loc.gmd/g3934s.ct000068",
+        "http://www.loc.gov/resource/g3934s.ct000068/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "boazio, baptista",
+        "jay i. kislak collection (library of congress)",
+        "croftes",
+        "bigges, walter",
+        "hans and hanni kraus sir francis drake collection (library of congress)"
+      ],
+      "description": [
+        "The first engraving is a map of Drake's voyage [showing Europe, western Africa, northern South America, and eastern North America]; the four other engravings consist of bird's-eye battle plan views of the cities of Santiago, Santo Domingo, Cartagena, and St. Augustine, Florida. 4 bird's-eye views and 1 map. Relief shown pictorially on bird's-eye views. Title supplied by cataloger. Map and views created to illustrate Bigges' and Croftes' Summarie and true discourse of Sir Frances Drake's West Indian voyage, 1589. Orientation varies. Includes hand col. ill. Select features alphabetically indexed on bird's-eye views, views not accompanied by index key. \"The verso of each sheet is numbered in ink in an identical early hand \"1 [through] 5\" in the following sequence: 1. 'Voyadge', 2. S. Domingo, 3. Cartagena, 4. S. Augustine, 5. Santiago.\"--Auction catalog. All sheets vertically fold-lined at center. Kraus, H.P. Sir Francis Drake, p. 121-7 Available also through the Library of Congress Web site as a raster image. Voyage map in English; city maps in Latin. Provenance: Gift of Jay I. Kislak Foundation. Kraus Collection copy Conserved; 09-82-067.6 1982 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda Kislak accession no. 1991.322.01.0003 Kislak accession no. 1991.322.02.0003 Kislak accession no. 1991.322.03.0003 Kislak accession no. 1991.322.04.0003 Kislak accession no. 1991.322.05.0003 Former call number: G3934.S2 1589 .B6 G3934.S2 1589 .B6 Copy 1 previously shelved under: G3934.S2 1589 .W4 Copy 1. he01 2009-05-04."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:52.137Z",
+      "group": [
+        "gmd.mar",
+        "rbc/kislakdgt",
+        "rbc/digital/drake",
+        "catalog-split-06",
+        "catalog",
+        "rbc/scd",
+        "general-maps",
+        "jay-i-kislak-collection-rare-books",
+        "kraus-collection-of-sir-francis-drake",
+        "main-catalog-split-06",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2007626708/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3291m/g3291sm/grb00002/ca000001r.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3291m/g3291sm/grb00002/ca000001r.gif#h=150&w=196",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3291m:g3291sm:grb00002:ca000001r/full/pct:12.5/0/default.jpg#h=634&w=829",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3291m:g3291sm:grb00002:ca000001r/full/pct:25/0/default.jpg#h=1268&w=1659"
+      ],
+      "index": 6,
+      "language": [
+        "latin",
+        "english"
+      ],
+      "location": [
+        "santo dominigo",
+        "s\u00e3o tiago island",
+        "western hemisphere",
+        "cartagena",
+        "united states",
+        "florida",
+        "great britain",
+        "west indies",
+        "santo domingo",
+        "cabo verde",
+        "colombia",
+        "saint augustine",
+        "dominican republic"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "sheet",
+        "2023-01-17t18:24:00",
+        "2007626708",
+        "2022-07-19t16:35:29",
+        "2025-06-30t02:57:50.200000",
+        "2025-06-13t10:47:56"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "cities and towns",
+        "jay i. kislak collection",
+        "world digital library",
+        "rare book selections",
+        "sir francis drake (kraus collection)",
+        "catalog",
+        "general maps",
+        "geography and map division"
+      ],
+      "score": 22.43597,
+      "shelf_id": "G3291.S12 s000 .B6 G3291.S12 s000 .B6 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "santo dominigo",
+        "discovery and exploration",
+        "santo domingo (dominican republic)",
+        "florida",
+        "early maps",
+        "west indies",
+        "pictorial maps",
+        "s\u00e3o tiago island (cabo verde)",
+        "drake, francis",
+        "western hemisphere",
+        "maps",
+        "cabo verde",
+        "aerial views",
+        "dominican republic",
+        "tudors",
+        "history, naval",
+        "united states",
+        "great britain",
+        "manuscript maps",
+        "travel",
+        "saint augustine",
+        "s\u00e3o tiago island",
+        "cartagena",
+        "saint augustine (fla.)",
+        "early works to 1800",
+        "cartagena (colombia)",
+        "colombia",
+        "west indies expedition"
+      ],
+      "timestamp": "2026-04-29T15:52:34.936Z",
+      "title": "[Map and views illustrating Sir Francis Drake's West Indian voyage, 1585-6]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2007626708/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy; Page view of map",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2004rosen0654"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2004rosen0654/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2004rosen0654",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2004rosen0654/2004rosen0654.pdf",
+    "representative_index": 0,
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/rbc.2004rosen0654/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy; Page view of map",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2004rosen0654"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2004rosen0654/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0654:0001/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2004rosen0654",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2004rosen0654/2004rosen0654.pdf",
+      "representative_index": 0,
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/rbc.2004rosen0654/"
+    }
+  ],
+  "timestamp": 1797004495369,
+  "type": "zoom",
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2004rosen0654/?fo=json&st=text"
+  }
+}

@@ -1,0 +1,1969 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Swan, A., Meadows, W., Piers, H., Webley, H., Buckland, J., Sisley, J. [...] C. Hitch And L. Hawes, B. (1758) <cite>A collection of designs in architecture, containing new plans and elevations of houses, for general use. With a great variety of sections of rooms ... To which are added, curious designs of stone and timber bridges ... Likewise some screens and pavilions. In two volumes, each containing sixty plates ... engraved on copper</cite>. [London: Printed for and sold by the author, near the George in Portland Street, Cavendish Square; by Mr. Meadows, over against the Royal-Exchange; Messrs. Hitch and Hawes, in Pater-Noster Row; H. Piers and Partner at the Bible and Crown, in High Holborn, M.D.CCLVII. to 1758] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/73212704/.",
+    "chicago": "Swan, Abraham, William Meadows, H Piers, Henry Webley, James Buckland, James Sisley,  Lessing J. Rosenwald Collection, and Bookseller C. Hitch And L. Hawes. <cite>A collection of designs in architecture, containing new plans and elevations of houses, for general use. With a great variety of sections of rooms ... To which are added, curious designs of stone and timber bridges ... Likewise some screens and pavilions. In two volumes, each containing sixty plates ... engraved on copper</cite>. [London: Printed for and sold by the author, near the George in Portland Street, Cavendish Square; by Mr. Meadows, over against the Royal-Exchange; Messrs. Hitch and Hawes, in Pater-Noster Row; H. Piers and Partner at the Bible and Crown, in High Holborn, M.D.CCLVII. to 1758, 1758] Pdf. https://www.loc.gov/item/73212704/.",
+    "mla": "Swan, Abraham, et al. <cite>A collection of designs in architecture, containing new plans and elevations of houses, for general use. With a great variety of sections of rooms ... To which are added, curious designs of stone and timber bridges ... Likewise some screens and pavilions. In two volumes, each containing sixty plates ... engraved on copper</cite>. [London: Printed for and sold by the author, near the George in Portland Street, Cavendish Square; by Mr. Meadows, over against the Royal-Exchange; Messrs. Hitch and Hawes, in Pater-Noster Row; H. Piers and Partner at the Bible and Crown, in High Holborn, M.D.CCLVII. to 1758, 1758] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/73212704/&gt;."
+  },
+  "item": {
+    "_version_": 1874599951445524480,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/73212704",
+      "http://www.loc.gov/item/73212704/",
+      "https://search.catalog.loc.gov/instances/be7a7ee3-26b0-52e1-b63c-fc6569373da6",
+      "http://www.loc.gov/resource/rbc.2008rosen1756/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.1756.1"
+    ],
+    "call_number": [
+      "NA2515 .S9"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Swan, Abraham",
+      "Meadows, William, -1760, bookseller",
+      "Piers, H., active 1742-1759, bookseller",
+      "Webley, Henry, bookseller",
+      "Buckland, James, 1710 or 1711-1790, bookseller",
+      "Sisley, James, approximately 1803-1875, former owner",
+      "Lessing J. Rosenwald Collection (Library of Congress)",
+      "C. Hitch and L. Hawes (Firm), bookseller"
+    ],
+    "contributors": [
+      {
+        "buckland, james": "https://www.loc.gov/search/?fa=contributor:buckland,+james&fo=json"
+      },
+      {
+        "c. hitch and l. hawes (firm)": "https://www.loc.gov/search/?fa=contributor:c.+hitch+and+l.+hawes+%28firm%29&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "meadows, william": "https://www.loc.gov/search/?fa=contributor:meadows,+william&fo=json"
+      },
+      {
+        "piers, h.": "https://www.loc.gov/search/?fa=contributor:piers,+h.&fo=json"
+      },
+      {
+        "sisley, james": "https://www.loc.gov/search/?fa=contributor:sisley,+james&fo=json"
+      },
+      {
+        "swan, abraham": "https://www.loc.gov/search/?fa=contributor:swan,+abraham&fo=json"
+      },
+      {
+        "webley, henry": "https://www.loc.gov/search/?fa=contributor:webley,+henry&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "London : Printed for and sold by the author, near the George in Portland Street, Cavendish Square; by Mr. Meadows, over against the Royal-Exchange; Messrs. Hitch and Hawes, in Pater-Noster Row; H. Piers and Partner at the Bible and Crown, in High Holborn, M.D.CCLVII. [1757-1758]"
+    ],
+    "date": "1758",
+    "dates": [
+      {
+        "1758": "https://www.loc.gov/search/?dates=1758/1758&fo=json"
+      }
+    ],
+    "description": [
+      "First published in 1757. Plates 61-65 at end of volume 2 are dated 1758. Volume 2 has imprint: London : Printed for the author : And Sold by Henry Webley, in Holborn; and James Buckland, in Pater-Noster-Row. LC copy has volumes 1-2 bound together in 1 volume. Library of Congress. Lessing J. Rosenwald collection, 1756 English short title catalogue, T101999 Also available in digital form on the Library of Congress Web site. LC copy: Gift of Lessing J. Rosenwald, 1943-1975; inscription on flyleaf: James Sisley, Margate, Janu[ar]y 9th, 1854. LAC ecr 2019-10-11 update (1 card) LAC ddw 2022-04-04 update (1 card)"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:08:46.508Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2008rosen1756/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/73212704#catalog-split-10"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Architectural drawings"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-10",
+      "catalog",
+      "main-catalog-split-10"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/73212704/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:6.25/0/default.jpg#h=304&w=197",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:12.5/0/default.jpg#h=608&w=395",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:25.0/0/default.jpg#h=1216&w=791",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:50.0/0/default.jpg#h=2433&w=1582",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:100.0/0/default.jpg#h=4866&w=3165"
+    ],
+    "index": 136,
+    "item": {
+      "call_number": [
+        "NA2515 .S9"
+      ],
+      "contributors": [
+        "Swan, Abraham",
+        "Meadows, William, -1760, bookseller",
+        "Piers, H., active 1742-1759, bookseller",
+        "Webley, Henry, bookseller",
+        "Buckland, James, 1710 or 1711-1790, bookseller",
+        "Sisley, James, approximately 1803-1875, former owner",
+        "Lessing J. Rosenwald Collection (Library of Congress)",
+        "C. Hitch and L. Hawes (Firm), bookseller"
+      ],
+      "created_published": [
+        "London : Printed for and sold by the author, near the George in Portland Street, Cavendish Square; by Mr. Meadows, over against the Royal-Exchange; Messrs. Hitch and Hawes, in Pater-Noster Row; H. Piers and Partner at the Bible and Crown, in High Holborn, M.D.CCLVII. [1757-1758]"
+      ],
+      "date": "1758",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Architectural drawings"
+      ],
+      "language": [
+        "eng"
+      ],
+      "location": [
+        "England"
+      ],
+      "medium": [
+        "2 v. 125 plates. 40 cm."
+      ],
+      "notes": [
+        "First published in 1757. Plates 61-65 at end of volume 2 are dated 1758. Volume 2 has imprint: London : Printed for the author : And Sold by Henry Webley, in Holborn; and James Buckland, in Pater-Noster-Row.",
+        "LC copy has volumes 1-2 bound together in 1 volume.",
+        "Library of Congress. Lessing J. Rosenwald collection, 1756",
+        "English short title catalogue, T101999",
+        "Also available in digital form on the Library of Congress Web site.",
+        "LC copy: Gift of Lessing J. Rosenwald, 1943-1975; inscription on flyleaf: James Sisley, Margate, Janu[ar]y 9th, 1854.",
+        "LAC ecr 2019-10-11 update (1 card)",
+        "LAC ddw 2022-04-04 update (1 card)"
+      ],
+      "subjects": [
+        "Architecture, Georgian--England--Designs and plans--Early works to 1800",
+        "Architecture, Domestic--England--Designs and plans--Early works to 1800",
+        "England--London"
+      ],
+      "title": "A collection of designs in architecture, containing new plans and elevations of houses, for general use. With a great variety of sections of rooms ... To which are added, curious designs of stone and timber bridges ... Likewise some screens and pavilions. In two volumes, each containing sixty plates ... engraved on copper"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "73212704",
+    "location": [
+      "england",
+      "london"
+    ],
+    "location_city": [
+      "london"
+    ],
+    "location_country": [
+      "england"
+    ],
+    "locations": [
+      {
+        "england": "https://www.loc.gov/search/?fa=location:england&fo=json"
+      },
+      {
+        "london": "https://www.loc.gov/search/?fa=location:london&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "london": "https://www.loc.gov/search/?fa=location_city:london&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "england": "https://www.loc.gov/search/?fa=location_country:england&fo=json"
+      }
+    ],
+    "medium": [
+      "2 v. 125 plates. 40 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "First published in 1757. Plates 61-65 at end of volume 2 are dated 1758. Volume 2 has imprint: London : Printed for the author : And Sold by Henry Webley, in Holborn; and James Buckland, in Pater-Noster-Row.",
+      "LC copy has volumes 1-2 bound together in 1 volume.",
+      "Library of Congress. Lessing J. Rosenwald collection, 1756",
+      "English short title catalogue, T101999",
+      "LC copy: Gift of Lessing J. Rosenwald, 1943-1975; inscription on flyleaf: James Sisley, Margate, Janu[ar]y 9th, 1854.",
+      "LAC ecr 2019-10-11 update (1 card)",
+      "LAC ddw 2022-04-04 update (1 card)"
+    ],
+    "number": [
+      "73212704",
+      "http://www.loc.gov/resource/rbc0001.2008rosen1756",
+      "2026-08-24t17:27:01.400000"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2008rosen1756"
+    ],
+    "number_lccn": [
+      "73212704"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:01.400000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/73212704/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/73212704/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/73212704/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 289,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2008rosen1756/2008rosen1756.pdf",
+        "representative_index": 5,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "NA2515 .S9",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "london",
+      "designs and plans",
+      "early works to 1800",
+      "architecture, georgian",
+      "architectural drawings",
+      "england",
+      "architecture, domestic"
+    ],
+    "subject_headings": [
+      "Architecture, Georgian--England--Designs and plans--Early works to 1800",
+      "Architecture, Domestic--England--Designs and plans--Early works to 1800",
+      "England--London"
+    ],
+    "subjects": [
+      {
+        "architectural drawings": "https://www.loc.gov/search/?fa=subject:architectural+drawings&fo=json"
+      },
+      {
+        "architecture, domestic": "https://www.loc.gov/search/?fa=subject:architecture,+domestic&fo=json"
+      },
+      {
+        "architecture, georgian": "https://www.loc.gov/search/?fa=subject:architecture,+georgian&fo=json"
+      },
+      {
+        "designs and plans": "https://www.loc.gov/search/?fa=subject:designs+and+plans&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "england": "https://www.loc.gov/search/?fa=subject:england&fo=json"
+      },
+      {
+        "london": "https://www.loc.gov/search/?fa=subject:london&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-26T15:23:47.015Z",
+    "title": "A collection of designs in architecture, containing new plans and elevations of houses, for general use. With a great variety of sections of rooms ... To which are added, curious designs of stone and timber bridges ... Likewise some screens and pavilions. In two volumes, each containing sixty plates ... engraved on copper",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/73212704/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/78026670",
+        "http://www.loc.gov/item/78026670/",
+        "https://search.catalog.loc.gov/instances/3c5b7564-c7d9-5b75-824f-e4f2e9029a77",
+        "http://www.loc.gov/resource/rbc.2021rosen1755/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1755"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "swan, abraham",
+        "c. hitch and l. hawes (firm)",
+        "meadows, william",
+        "lessing j. rosenwald collection (library of congress)",
+        "piers, h."
+      ],
+      "date": "1758",
+      "dates": [
+        "1758"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 1755 English short title catalogue, T102000 Also available in digital form on the Library of Congress Web site. LAC ecr 2019-10-25 update (2 cards) LAC ddw 2022-04-04 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-17T12:22:48.725Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/78026670/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1755:0010/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1755:0010/full/pct:6.25/0/default.jpg#h=412&w=271",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1755:0010/full/pct:12.5/0/default.jpg#h=825&w=542",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1755:0010/full/pct:25.0/0/default.jpg#h=1650&w=1085",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1755:0010/full/pct:50.0/0/default.jpg#h=3300&w=2171",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1755:0010/full/pct:100.0/0/default.jpg#h=6600&w=4343"
+      ],
+      "index": 136,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "78026670",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1755",
+        "2026-09-14t15:53:54"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "British architect",
+        "Builder's treasury of staircases"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 46.388176,
+      "shelf_id": "NA2517 .S9 1758",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "staircases",
+        "london",
+        "early works to 1800",
+        "england",
+        "architecture"
+      ],
+      "timestamp": "2026-09-17T12:29:58.041Z",
+      "title": "The British architect; or, The builder's treasury of staircases : Containing, I. An easier, more intelligible, and expeditious method of drawing the five orders, than has hitherto been published ... II. Likewise stair-cases ... III. Designs of arches, doors, and windows. IV. A great variety of new and curious chimney-pieces ... V. Corbels, shields, and other beautiful decorations. VI. Several useful and necessary rules of carpentry ... The whole being illustrated with upwards of one hundred designs and examples, curiously engraved by the best hands on sixty folio copper plates",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/78026670/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/10004972",
+        "http://www.loc.gov/item/10004972/",
+        "https://search.catalog.loc.gov/instances/25dc9210-7666-51e1-94d2-e3f3037cace8",
+        "http://www.loc.gov/resource/rbc.2023rosen1790/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1790"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "swan, abraham",
+        "bell, robert",
+        "american imprint collection (library of congress)",
+        "norman, john",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1775",
+      "dates": [
+        "1775"
+      ],
+      "description": [
+        "Plates signed: J. Norman. Signatures: pi\u00b2 [A]\u00b2 B-F\u00b2 [G]\u00b2. Subscribers' list: p. [5-6, i-ii]. Bristol, R.P. Supplement to Charles Evans' American bibliography B4124 Library of Congress. Lessing J. Rosenwald collection, 1790 LAC ecr 2019-10-16 no edits (2 cards) LAC ddw 2022-04-07 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:44:55.361Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-07",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/10004972/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1790:0013/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1790:0013/full/pct:6.25/0/default.jpg#h=439&w=286",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1790:0013/full/pct:12.5/0/default.jpg#h=878&w=573",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1790:0013/full/pct:25.0/0/default.jpg#h=1756&w=1146",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1790:0013/full/pct:50.0/0/default.jpg#h=3512&w=2293",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1790:0013/full/pct:100.0/0/default.jpg#h=7025&w=4586"
+      ],
+      "index": 137,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "pennsylvania",
+        "united states",
+        "philadelphia"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2026-09-18t11:22:44.500000",
+        "http://www.loc.gov/resource/rbc0001.2023rosen1790",
+        "10004972"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "British architect",
+        "Builders treasury of stair-cases"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 30.309933,
+      "shelf_id": "NA2517 .S9 1775 NA2517 .S9 1775 NA2517 .S9 1775",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "staircases",
+        "united states",
+        "pennsylvania",
+        "designs and plans",
+        "early works to 1800",
+        "architectural drawings",
+        "architectural drawing",
+        "architecture",
+        "philadelphia",
+        "details"
+      ],
+      "timestamp": "2026-10-07T14:05:15.801Z",
+      "title": "The British architect, or, The builders treasury of stair-cases",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/10004972/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/94839969",
+        "http://www.loc.gov/item/94839969/",
+        "https://hdl.loc.gov/loc.rbc/rbcmisc.lst0096",
+        "http://www.loc.gov/resource/rbcmisc.lst0096/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "great britain. court of king's bench",
+        "sommersett, james",
+        "miscellaneous pamphlet collection (library of congress)",
+        "hargrave, francis"
+      ],
+      "date": "1772",
+      "dates": [
+        "1772"
+      ],
+      "description": [
+        "Signatures: [A]1 B-L\u2074. Errata on p. 82. ESTC T22378 Sabin 30374 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-08-06T21:06:13.526Z",
+      "group": [
+        "slaves-courts",
+        "rbc/scd",
+        "slaves-and-the-courts",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/94839969/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmisc/lst/lst0096/0000/00010000.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmisc/lst/lst0096/0000/00010000.gif#h=1281&w=750"
+      ],
+      "index": 138,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "text/plain",
+        "image/gif",
+        "text/xml",
+        "image/tiff",
+        "application/pdf"
+      ],
+      "number": [
+        "94839969",
+        "2023-06-23t17:20:52"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "slavery and the judiciary, 1740 to 1860",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 28.71628,
+      "shelf_id": "KD372.S66 H37 1772 AC901 .M5 vol. 198, no. 7 AC901 .M5 vol. 385, no. 3 AC901 .M5 vol. 744, no. 1",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "law and legislation",
+        "trials, litigation, etc",
+        "habeas corpus",
+        "london",
+        "enslaved persons",
+        "legal status, laws, etc",
+        "early works to 1800",
+        "england",
+        "sommersett, james",
+        "slavery"
+      ],
+      "timestamp": "2024-08-06T21:08:35.119Z",
+      "title": "An argument in the case of James Sommersett, a Negro, lately determined by the Court of King's Bench : wherein it is attempted to demonstrate the present unlawfulness of domestic slavery in England : to which is prefixed a state of the case",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/94839969/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2003576548",
+        "http://www.loc.gov/item/2003576548/",
+        "https://search.catalog.loc.gov/instances/9aa1f987-be02-5212-9c0c-6265f2b0bb65",
+        "http://www.loc.gov/resource/law.00302205930/",
+        "https://hdl.loc.gov/loc.law/llscd.201000302205930"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "butler, mary",
+        "kidd, william"
+      ],
+      "date": "1701",
+      "dates": [
+        "1701"
+      ],
+      "description": [
+        "Excised from a larger, unidentifiable work. Also available in digital form on the Library of Congress Web site. Digital images not viewed; td12 2009-08-31"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-12T19:52:16.023Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2003576548/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:00302205930:00032/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:00302205930:00032/full/pct:12.5/0/default.jpg#h=389&w=252",
+        "https://tile.loc.gov/image-services/iiif/public:law:00302205930:00032/full/pct:25.0/0/default.jpg#h=778&w=505",
+        "https://tile.loc.gov/image-services/iiif/public:law:00302205930:00032/full/pct:50.0/0/default.jpg#h=1557&w=1011",
+        "https://tile.loc.gov/image-services/iiif/public:law:00302205930:00032/full/pct:100.0/0/default.jpg#h=3114&w=2022"
+      ],
+      "index": 139,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2026-08-11t17:43:43.700000",
+        "http://www.loc.gov/resource/llscd.201000302205930",
+        "2003576548"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Trial of Mary Butler, alias Strickland, for forgery",
+        "Trial of Captain William Kidd, for murder and piracy"
+      ],
+      "partof": [
+        "piracy trials",
+        "catalog",
+        "law library of congress"
+      ],
+      "score": 26.433342,
+      "shelf_id": "KD372.B88 B88 1701",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "butler, mary",
+        "active 1700",
+        "trials, litigation, etc",
+        "london",
+        "trials (forgery)",
+        "trials (piracy)",
+        "early works to 1800",
+        "england",
+        "trials (murder)",
+        "kidd, william"
+      ],
+      "timestamp": "2026-08-12T19:55:30.768Z",
+      "title": "The tryal of Mary Butler, alias Strickland, for forgery, at the Old-Bailey, London, the 12th October, II W. III. 1699 ; The tryal of Captain William Kidd, for murder and piracy, upon six several indictments, as also the tryals of Nicholas Churchill, James How, Robert Lamley, William Jenkins, Gabriel Loff, Hugh Parrot, Richard Barlicorn, Abel Owens, and Darby Mullins, for pyracy at the Admiralty sessions held at the Old-Bailey, the 8th and 9th of May 13 W. III. 1701",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2003576548/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/14015988",
+        "http://www.loc.gov/item/14015988/",
+        "https://search.catalog.loc.gov/instances/bbb84730-c27c-50f7-a3c9-13afcaaabf32",
+        "http://www.loc.gov/resource/rbc.2022rosen1829/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1829"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "page, robert",
+        "woollett, william",
+        "pre- imprint collection (library of congress)",
+        "feary, j. (john)",
+        "pouncy, benjamin thomas",
+        "stothard, thomas",
+        "heath, james",
+        "buckland, james",
+        "bartolozzi, francesco",
+        "kauffmann, angelica",
+        "blake, william",
+        "hall, john",
+        "townsend, john",
+        "watts, william",
+        "scott, john",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1782",
+      "dates": [
+        "1782"
+      ],
+      "description": [
+        "Engraved title page, with vignette (portrait) signed: Townsend pinx.t. 1777 and J. Hall sculp.t. 1782. Engraved frontispiece signed: Ang. Kauffman Inv. and F. Bartolozzi, Sculp. Other plates signed: Strothard, del. and Heath sculp.; J.C. Inv.t and [?] Taylor, sc.; J. Feary del. and W. Watts sculp; Feary del.t and Page sculp; Drawn by B.T. Pouncy and Eng.d by W. Woollett. Image on page 21 with caption Ecologue IV, engraved plate facing page [23], engraved plate facing page [247] signed Strothard del. and Blake sc. Engraved image on page 335 with caption Sacred to simplicity signed Blake sc. Library of Congress. Lessing J. Rosenwald collection, 1829 Keynes, G.L. Bibliography of W. Blake (New York, 1921), 94 English short title catalogue, T84530 Also available in digital form on the Library of Congress Web site. LAC tnb 2019-12-16 update (1 card) LAC ddw 2022-04-12 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-17T12:22:09.751Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/14015988/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1829:0010/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1829:0010/full/pct:12.5/0/default.jpg#h=453&w=292",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1829:0010/full/pct:25.0/0/default.jpg#h=906&w=584",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1829:0010/full/pct:50.0/0/default.jpg#h=1812&w=1169",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1829:0010/full/pct:100.0/0/default.jpg#h=3624&w=2339"
+      ],
+      "index": 140,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2026-09-14t15:53:56.400000",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1829",
+        "14015988"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 25.49633,
+      "shelf_id": "PR3671 .S3 1782 PR3671 .S3 1782 Copy 2.",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "england",
+        "london"
+      ],
+      "timestamp": "2026-09-17T12:33:36.440Z",
+      "title": "The poetical works of John Scott, Esq",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/14015988/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/67047799",
+        "http://www.loc.gov/item/67047799/",
+        "https://search.catalog.loc.gov/instances/3f595fd7-bd6c-57a9-a72f-4961a3e4d4ea",
+        "http://www.loc.gov/resource/rbc.2021rosen1752/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1752"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "kent, william",
+        "c. hitch and l. hawes (firm)",
+        "wootton, john",
+        "gravelot, hubert fran\u00e7ois",
+        "gay, john",
+        "van der gucht, gerard",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1757",
+      "dates": [
+        "1757"
+      ],
+      "description": [
+        "Engravings by G. van der Gucht after designs by W. Kent, J. Wooton and Gravelot. Library of Congress. Lessing J. Rosenwald collection, 1752 English short title catalogue, T13838 Also available in digital form on the Library of Congress Web site. LC copy has bookplate of Robert Hopper LAC scc 2019-12-06 update (1 card) LAC ddw 2022-04-04 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-17T12:23:27.255Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/67047799/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1752:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1752:0012/full/pct:12.5/0/default.jpg#h=450&w=294",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1752:0012/full/pct:25.0/0/default.jpg#h=901&w=588",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1752:0012/full/pct:50.0/0/default.jpg#h=1802&w=1177",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1752:0012/full/pct:100.0/0/default.jpg#h=3604&w=2355"
+      ],
+      "index": 141,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2026-09-14t15:53:53.300000",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1752",
+        "67047799"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 25.387003,
+      "shelf_id": "PR3473 .F3 1757",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "england",
+        "london"
+      ],
+      "timestamp": "2026-09-17T12:29:43.291Z",
+      "title": "Fables",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/67047799/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-10",
+      "catalog",
+      "main-catalog-split-10",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-07",
+      "rbc/scd",
+      "main-catalog-split-07",
+      "rare-book-scan-on-demand-new",
+      "slaves-courts",
+      "slaves-and-the-courts",
+      "paprika-law",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "gmd.mar",
+      "catalog-split-05",
+      "general-maps",
+      "main-catalog-split-05",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "paprika-asian",
+      "catalog-split-13",
+      "main-catalog-split-13"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2008rosen1756",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.376915216445923,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2008rosen1756/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=136",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "136"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=136",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 136,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797004914.6348753,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4878",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0136.jp2",
+      "segment_title": "",
+      "size": 2509904,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2008rosen1756/0136.jp2",
+      "width": "3432"
+    },
+    {
+      "height": 4878,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:100.0/0/default.jpg",
+      "width": 3432
+    },
+    {
+      "height": 2439,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:50.0/0/default.jpg",
+      "width": 1716
+    },
+    {
+      "height": 1219,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:25.0/0/default.jpg",
+      "width": 858
+    },
+    {
+      "height": 609,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:12.5/0/default.jpg",
+      "width": 429
+    },
+    {
+      "height": 304,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:6.25/0/default.jpg",
+      "width": 214
+    }
+  ],
+  "pagination": {
+    "current": 136,
+    "first": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=1",
+    "from": 136,
+    "last": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=138",
+    "next": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=137",
+    "of": 289,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=133"
+      },
+      {
+        "number": 134,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=134"
+      },
+      {
+        "number": 135,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=135"
+      },
+      {
+        "number": 136,
+        "url": null
+      },
+      {
+        "number": 137,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=137"
+      },
+      {
+        "number": 138,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=138"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=135",
+    "results": "136 - 136",
+    "to": 136,
+    "total": 289
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/82690543",
+        "http://www.loc.gov/item/82690543/",
+        "https://search.catalog.loc.gov/instances/e2ee7f47-a91c-577b-a7b1-228338f7d164",
+        "https://hdl.loc.gov/loc.gmd/g3820.ct004137",
+        "http://www.loc.gov/resource/g3820.ct004137/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "holme, thomas",
+        "penn, william",
+        "harris, john",
+        "rosenwald, lessing j. (lessing julius)",
+        "lea, philip",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1687",
+      "dates": [
+        "1687"
+      ],
+      "description": [
+        "Shows rural landholders' names and lots in Philadelphia, Chester, and Bucks Counties. First issue. Dedication: To William Penn, Esq., proprietor & governor of Pennsylvania this mapp is humbly dedicated and presented by In\u00b0 Harris. Includes indexes of landholders, inset of \"The City of Philadelphia, two miles in length and one in breadth,\" and coat of arms. Library of Congress. Lessing J. Rosenwald collection, 1308 Available also through the Library of Congress Web site as a raster image. Vault LAC ddw 2022-02-02 update (1 card) LC Rosenwald copy listed in Rosenwald bibliography gives call number as: G3820 1687.H6"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:35.392Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-05",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/82690543/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3820/g3820/ct004137.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3820/g3820/ct004137.gif#h=125&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3820:g3820:ct004137/full/pct:12.5/0/default.jpg#h=704&w=847",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3820:g3820:ct004137/full/pct:25/0/default.jpg#h=1408&w=1695"
+      ],
+      "index": 136,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "philadelphia region",
+        "united states",
+        "london",
+        "pennsylvania",
+        "england",
+        "philadelphia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "82690543",
+        "2025-06-07t18:34:29.200000",
+        "sheet",
+        "2022-02-02t15:06:56"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "general maps",
+        "geography and map division",
+        "catalog"
+      ],
+      "score": 25.67601,
+      "shelf_id": "G3820 1687 .H62",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "philadelphia region",
+        "philadelphia region (pa.)",
+        "united states",
+        "london",
+        "pennsylvania",
+        "early works to 1800",
+        "maps",
+        "landowners",
+        "england",
+        "philadelphia (pa.)",
+        "administrative and political divisions",
+        "philadelphia",
+        "real property"
+      ],
+      "timestamp": "2026-04-29T16:20:53.277Z",
+      "title": "A mapp of ye improved part of Pensilvania in America, divided into countyes, townships, and lotts",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/82690543/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/76696823",
+        "http://www.loc.gov/item/76696823/",
+        "https://search.catalog.loc.gov/instances/130cd33a-10f3-5573-9744-fd02ce635f8c",
+        "https://hdl.loc.gov/loc.gmd/g5754l.ct004187",
+        "http://www.loc.gov/resource/g5754l.ct004187/",
+        "https://hdl.loc.gov/loc.gmd/g5754l.ct004187b",
+        "http://www.loc.gov/resource/g5754l.ct004187b/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "tinney, john",
+        "rocque, john",
+        "pine, john"
+      ],
+      "date": "1746",
+      "dates": [
+        "1746"
+      ],
+      "description": [
+        "Relief shown by hachures and land form drawings. Includes drawings of ships on the Thames, lists of abbreviations and London aldermen's names, and a statement of dedication to the mayor and aldermen of London. Accompanied by index map and \"An alphabetical index of the ... plan of the cities of London and Westminster ... engraved by John Pine ..., 1747.\" xi, 46 p. Scale ca. 1:2,400. Available also through the Library of Congress Web site as a raster image. Vault AACR2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:42.206Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-15",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/76696823/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5754/g5754l/ct004187.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5754/g5754l/ct004187.gif#h=300&w=573",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct004187/full/pct:12.5/0/default.jpg#h=3164&w=6048",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct004187/full/pct:25/0/default.jpg#h=6329&w=12096"
+      ],
+      "index": 137,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "westminster",
+        "london",
+        "southwark"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "76696823",
+        "2017-03-07t11:30:22",
+        "2025-06-07t18:31:48.600000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 20.655453,
+      "shelf_id": "G5754.L7 1746 .R6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "westminster (london, england)",
+        "london",
+        "london (england)",
+        "early works to 1800",
+        "maps",
+        "england",
+        "westminster",
+        "southwark (london, england)",
+        "soutwark"
+      ],
+      "timestamp": "2026-04-29T16:18:09.713Z",
+      "title": "A plan of the cities of London and Westminster, and borough of Southwark, with the contiguous buildings;",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/76696823/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/76697117",
+        "http://www.loc.gov/item/76697117/",
+        "https://search.catalog.loc.gov/instances/0485ab86-215f-5f3d-b9b5-7ad413c4e6fa",
+        "https://hdl.loc.gov/loc.gmd/g5754l.ct002386",
+        "http://www.loc.gov/resource/g5754l.ct002386/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "morden, robert",
+        "london topographical society",
+        "lea, philip",
+        "ogilby, john",
+        "morgan, william"
+      ],
+      "date": "1904",
+      "dates": [
+        "1904"
+      ],
+      "description": [
+        "Alternate title: A prospect of London and Westminster. Facsimile. Pictorial map. Cadastral map. \"This survey was begun by Mr. Ogilby, and finished & humbly dedicated by Wm. Morgan.\" Includes \"A prospect of London and Westminster taken at several stations to the southward thereof, by Robt. Morden & Phil. Lea,\" indexes, diagrs. of government and university administrators' names, dedication statements, text, tables, and illus. Scale 1:3,600; 300 ft. in 1 in. Available also through the Library of Congress Web site as a raster image. AACR2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:00.297Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-12",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-12"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/76697117/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5754/g5754l/ct002386.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5754/g5754l/ct002386.gif#h=150&w=235",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct002386/full/pct:12.5/0/default.jpg#h=2326&w=3642",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct002386/full/pct:25/0/default.jpg#h=4653&w=7285"
+      ],
+      "index": 138,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "westminster",
+        "london",
+        "westminster (london)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t18:31:49.900000",
+        "76697117",
+        "2014-05-21t11:50:17"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 20.655453,
+      "shelf_id": "G5754.L7 1682 .M6 1904",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "westminster (london, england)",
+        "london",
+        "london (england)",
+        "early works to 1800",
+        "maps",
+        "england",
+        "facsimiles",
+        "aerial views",
+        "westminster (london)"
+      ],
+      "timestamp": "2026-04-29T16:18:09.713Z",
+      "title": "London &c. actually surveyed,",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/76697117/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2002531277",
+        "http://www.loc.gov/item/2002531277/",
+        "https://search.catalog.loc.gov/instances/874e3549-77d5-52bc-b0b0-ea1324a69c95",
+        "http://www.loc.gov/resource/asian.00504065820/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "naqvi collection (library of congress)",
+        "bah\u0101dur, navv\u0101b muk\u0332h\u0332t\u0101r al-mulk",
+        "south asian rare book collection (library of congress)"
+      ],
+      "date": "18??",
+      "dates": [
+        "1800"
+      ],
+      "description": [
+        "Description of Navab's travel to London written by the Navab's servant."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-30T12:19:59.416Z",
+      "group": [
+        "paprika-asian",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2002531277/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:asian:00504065820:0001/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:asian:00504065820:0001/full/pct:6.25/0/default.jpg#h=268&w=188",
+        "https://tile.loc.gov/image-services/iiif/public:asian:00504065820:0001/full/pct:12.5/0/default.jpg#h=536&w=376",
+        "https://tile.loc.gov/image-services/iiif/public:asian:00504065820:0001/full/pct:25.0/0/default.jpg#h=1073&w=753",
+        "https://tile.loc.gov/image-services/iiif/public:asian:00504065820:0001/full/pct:50.0/0/default.jpg#h=2146&w=1506",
+        "https://tile.loc.gov/image-services/iiif/public:asian:00504065820:0001/full/pct:100.0/0/default.jpg#h=4293&w=3013"
+      ],
+      "index": 139,
+      "language": [
+        "urdu"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2002531277",
+        "2026-04-27t19:07:44.700000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "\u0633\u0641\u0631\u0646\u0627\u0645\u0647 \u0644\u0646\u062f\u0646 /"
+      ],
+      "partof": [
+        "south asian digital collection",
+        "asian division",
+        "catalog"
+      ],
+      "score": 20.655453,
+      "shelf_id": "DA682 .B26 1800z",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "london",
+        "london (england)",
+        "early works to 1800",
+        "england",
+        "travel",
+        "manuscripts, urdu",
+        "manuscripts",
+        "description and travel",
+        "bah\u0101dur, navv\u0101b muk\u0332h\u0332t\u0101r al-mulk"
+      ],
+      "timestamp": "2026-10-30T12:20:38.125Z",
+      "title": "Safarn\u0101mah-i Landan",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2002531277/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48031687",
+        "http://www.loc.gov/item/48031687/",
+        "https://search.catalog.loc.gov/instances/7a16f021-9b73-5b4d-9d04-2cf1f8b94d1a",
+        "http://www.loc.gov/resource/rbc.2022rosen1539v01/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1539v01"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gribelin, simon",
+        "jones, edward",
+        "playford, henry",
+        "levis, howard coppuck",
+        "purcell, henry",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1688",
+      "dates": [
+        "1688"
+      ],
+      "description": [
+        "For 1-3 voices with bass (part figured). Preface signed: Henry Playford. Edited in part by Henry Purcell. Title pages printed in red and black. Frontispiece illustrations signed \"S. Gribelin. inven: et. sculps:\"--Cf. ESTC. English Short Title Catalog (ESTC), R231597 (Book 1) English Short Title Catalog (ESTC), R231598 (Book 2) Library of Congress. Lessing J. Rosenwald collection, 1539 LAC knj 2019-08-27 update (1 card) LAC ddw 2022-03-03 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-17T12:25:28.904Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48031687/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1539v01:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1539v01:0008/full/pct:6.25/0/default.jpg#h=338&w=219",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1539v01:0008/full/pct:12.5/0/default.jpg#h=677&w=439",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1539v01:0008/full/pct:25.0/0/default.jpg#h=1354&w=879",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1539v01:0008/full/pct:50.0/0/default.jpg#h=2709&w=1758",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1539v01:0008/full/pct:100.0/0/default.jpg#h=5418&w=3517"
+      ],
+      "index": 140,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2022rosen1539v01",
+        "48031687",
+        "2026-09-14t15:53:58.200000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "other_title": [
+        "Divine hymns and dialogues"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 19.417574,
+      "shelf_id": "M2060.P7 H3 1688 M2060.P7 H3 1688 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "england",
+        "choruses, sacred, with organ",
+        "london"
+      ],
+      "timestamp": "2026-09-17T12:32:10.378Z",
+      "title": "Harmonia sacra; or, Divine hymns and dialogues: with a thorow-bass for the theorbo-lute, bass-viol, harpsichord, or organ",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/48031687/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/66089549",
+        "http://www.loc.gov/item/66089549/",
+        "https://search.catalog.loc.gov/instances/1add47b7-ae3c-51ff-86af-9ae10847ab07",
+        "http://www.loc.gov/resource/rbc.2023rosen1516/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1516"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "darby, john",
+        "seller, john"
+      ],
+      "date": "1671",
+      "dates": [
+        "1671"
+      ],
+      "description": [
+        "According to the preface, Seller had planned the work in 4 books. The Brit. Mus. Cat. v. 218, 698 lists a copy with the third book of which 24 pages were published. Each volume also has special title page. Vol. 1 has 25 maps of which the 3d is in duplicate; the 12th (as recorded in P. L. Phillips, A list of geographical atlases. 1914, p. 617-618) is wanting; v. 2 has 21 maps. English Short Title Catalogue (ESTC) R37362 Library of Congress. Lessing J. Rosenwald collection, 1516 LAC knj 2019-07-02 update (2 cards) LAC ddw 2022-03-01 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:43:30.531Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-15",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/66089549/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1516:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1516:0008/full/pct:6.25/0/default.jpg#h=461&w=325",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1516:0008/full/pct:12.5/0/default.jpg#h=923&w=651",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1516:0008/full/pct:25.0/0/default.jpg#h=1847&w=1303",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1516:0008/full/pct:50.0/0/default.jpg#h=3695&w=2607",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1516:0008/full/pct:100.0/0/default.jpg#h=7390&w=5215"
+      ],
+      "index": 141,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "africa",
+        "europe",
+        "london"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "66089549",
+        "2026-09-18t11:22:39.200000",
+        "http://www.loc.gov/resource/rbc0001.2023rosen1516"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 19.417574,
+      "shelf_id": "G1793 .S4 1671 G1793 .S4 1671 Copy 2.",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "london",
+        "nautical charts",
+        "africa",
+        "england",
+        "europe",
+        "pilot guides",
+        "to 1800"
+      ],
+      "timestamp": "2026-10-07T13:54:00.191Z",
+      "title": "The English pilot, describing the sea-coasts, capes ... in the northern and southern navigation, shewing the courses and distances ... and many other necessary things belonging to the practical part of navigation, being furnished with new and exact draughts, charts, and descriptions",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/66089549/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2008rosen1756"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2008rosen1756/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2008rosen1756",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2008rosen1756/2008rosen1756.pdf",
+    "representative_index": 5,
+    "segment_count": 289,
+    "url": "https://www.loc.gov/resource/rbc.2008rosen1756/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2008rosen1756"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2008rosen1756/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0006/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2008rosen1756",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2008rosen1756/2008rosen1756.pdf",
+      "representative_index": 5,
+      "segment_count": 289,
+      "url": "https://www.loc.gov/resource/rbc.2008rosen1756/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2008rosen1756/?sp=136"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "swan, abraham",
+        "webley, henry",
+        "c. hitch and l. hawes (firm)",
+        "meadows, william",
+        "buckland, james",
+        "lessing j. rosenwald collection (library of congress)",
+        "sisley, james",
+        "piers, h."
+      ],
+      "date": "1758",
+      "dates": [
+        "1758"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:08:46.508Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2008rosen1756/?sp=136",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:6.25/0/default.jpg#h=304&w=214",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:12.5/0/default.jpg#h=609&w=429",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:25.0/0/default.jpg#h=1219&w=858",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:50.0/0/default.jpg#h=2439&w=1716",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008rosen1756:0136/full/pct:100.0/0/default.jpg#h=4878&w=3432"
+      ],
+      "index": 136,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "location_city": [
+        "london"
+      ],
+      "location_country": [
+        "england"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "73212704",
+        "0000000136",
+        "2026-08-24t17:27:01.400000"
+      ],
+      "number_lccn": [
+        "73212704"
+      ],
+      "number_page": [
+        "0000000136"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:01.400000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?sp=136"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2008rosen1756/"
+      ],
+      "shelf_id": "136",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "london",
+        "designs and plans",
+        "early works to 1800",
+        "architecture, georgian",
+        "architectural drawings",
+        "england",
+        "architecture, domestic"
+      ],
+      "timestamp": "2026-08-26T15:22:59.391Z",
+      "title": "Image 136 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?sp=136"
+    }
+  ],
+  "timestamp": 1797004918012,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 136,
+    "first": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=1",
+    "from": 136,
+    "last": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=138",
+    "next": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=137",
+    "of": 289,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=133"
+      },
+      {
+        "number": 134,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=134"
+      },
+      {
+        "number": 135,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=135"
+      },
+      {
+        "number": 136,
+        "url": null
+      },
+      {
+        "number": 137,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=137"
+      },
+      {
+        "number": 138,
+        "url": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=138"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=135",
+    "results": "136 - 136",
+    "to": 136,
+    "total": 289
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=4&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=2&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=6&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=136",
+    "slideshow": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=2&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2008rosen1756/?fo=json&sp=136&st=text"
+  }
+}

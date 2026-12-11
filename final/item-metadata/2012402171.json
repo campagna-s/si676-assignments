@@ -1,0 +1,1307 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.3760924,
+      "title": "Centuries of Chinese Rare Books Go Digital",
+      "url": "https://blogs.loc.gov/international-collections/2019/05/centuries-of-chinese-rare-books-go-digital/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Hummel, A. W. &amp; Chinese Rare Book Collection. (1747) <cite>Taiwan Fan She Feng Su</cite>. [China: s.n., ?] [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/2012402171/.",
+    "chicago": "Hummel, Arthur W. , Sr., Writer Of Preface, and  Chinese Rare Book Collection. <cite>Taiwan Fan She Feng Su</cite>. [China: s.n., ?, 1747] Manuscript/Mixed Material. https://www.loc.gov/item/2012402171/.",
+    "mla": "Hummel, Arthur W. , Sr., Writer Of Preface, and  Chinese Rare Book Collection. <cite>Taiwan Fan She Feng Su</cite>. [China: s.n., ?, 1747] Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2012402171/&gt;."
+  },
+  "item": {
+    "_version_": 1884112223989661696,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2012402171",
+      "http://www.loc.gov/item/2012402171/",
+      "https://search.catalog.loc.gov/instances/3c05893d-2fdd-59b9-87de-8e0d90490fcc",
+      "http://www.loc.gov/resource/asian.2012402171_1A001/",
+      "http://www.loc.gov/resource/asian.2012402171_1A000/",
+      "https://hdl.loc.gov/loc.wdl/wdl.4458",
+      "https://hdl.loc.gov/loc.asian/lcnclscd.2012402171"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Hummel, Arthur W. (Arthur William), Sr., 1884-1975, writer of preface",
+      "Chinese Rare Book Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "chinese rare book collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:chinese+rare+book+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "hummel, arthur w. (arthur william)": "https://www.loc.gov/search/?fa=contributor:hummel,+arthur+w.+%28arthur+william%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[China : s.n., between 1747 and 1800?]"
+    ],
+    "date": "1747",
+    "dates": [
+      {
+        "1747": "https://www.loc.gov/search/?dates=1747/1747&fo=json"
+      }
+    ],
+    "description": [
+      "This album of twelve paintings is a record of the land and people of the island of Taiwan more than a hundred years ago. The surfaces of the paintings are somewhat rough and unfinished, but they show people farming, hunting, and going about their everyday lives and are thus an important resource for the study of the history of Taiwan. The album contains a preface in English by Arthur William Hummel (1884-1975), an American missionary to China and Sinologist who from 1928 to 1954 was the first head of the Oriental Division (predecessor to the Asian Division) at the Library of Congress. World Digital Library."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-12-09T14:50:28.911Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/asian/2012402171_1A001/.resource.json#paprika-asian",
+      "http://lccn.loc.gov/2012402171#catalog-split-04"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-asian",
+      "catalog-split-04",
+      "catalog",
+      "main-catalog-split-04"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/2012402171/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A000:00001a/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A000:00001a/full/pct:12.5/0/default.jpg#h=371&w=276",
+      "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A000:00001a/full/pct:25.0/0/default.jpg#h=742&w=552",
+      "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A000:00001a/full/pct:50.0/0/default.jpg#h=1484&w=1104",
+      "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A000:00001a/full/pct:100.0/0/default.jpg#h=2968&w=2208"
+    ],
+    "index": 7,
+    "item": {
+      "contributors": [
+        "Hummel, Arthur W. (Arthur William), Sr., 1884-1975, writer of preface",
+        "Chinese Rare Book Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[China : s.n., between 1747 and 1800?]"
+      ],
+      "date": "1747",
+      "format": [
+        "manuscript"
+      ],
+      "language": [
+        "chi"
+      ],
+      "medium": [
+        "1 v. : all col ill."
+      ],
+      "notes": [
+        "Cover title.",
+        "In case.",
+        "Preface by Arthur W. Hummel reads: An album on the aborigines in Taiwan (Formosa).  With interest in the island of Formosa growing, the arrival of a water-color album on the aboriginal people seems timely. Although of little artistic merit, the album - executed probably by an obscure artisan - depict vividly the conditions of Formosa of about a century ago.  There are twelve paintings in this folded album, showing life and customs on the island. The pictures show: 1. boys learning how to pound the grain and boys in school engaging in recitation; 2. putting the roof on a house; 3. sentinel on duty; 4. picking cocoanuts; 5. deer hunting; 6. hunting bisons; 7. crossing the stream; 8. cutting grain; 9. storing grain; 10. catching fish; 11. bathing the child; and 12. planting the taro and riding a cart. Students of sociology and history would find the album a good pictoral study of the island before it was transformed into a modern community.",
+        "Also available in digital form.",
+        "\u5f69\u8272\u7e6a\u5716\u672c, \u8936\u88dd.",
+        "\u6e05\u4e7e\u9686\u5de1\u8996\u81fa\u7063\u76e3\u5bdf\u5fa1\u53f2\u516d\u5341\u4e03\u4f7f\u81fa\u671f\u9593 (1744-1747) \u547d\u5de5\u7e6a\u88fd\u3002\u518a\u9801\u5167\u6709\u6046\u6155\u7fa9\u6240\u64b0\u82f1\u6587\u5e8f\u6587\uff0c\u5176\u5927\u610f\u70ba\uff1a\u662f\u672c\u8a18\u9304\u81fa\u7063\u4e4b\u767c\u5c55\uff0c\u96d6\u5247\u6216\u56e0\u7e6a\u5de5\u6709\u9650\u800c\u7565\u986f\u7c97\u7cd9\uff0c\u7136\u4ecd\u96e3\u63a9\u5176\u50f9\u503c\u3002\u756b\u518a\u5be6\u9304\u767e\u9918\u5e74\u524d\u4e4b\u53f0\u5cf6\u98a8\u7269\uff0c\u8a08\u6536\u756b\u4f5c\u5341\u4e8c\u5e45\uff0c\u63cf\u6479\u4eba\u6c11\u7a3c\u7a61\u3001\u72e9\u7375\u3001\u751f\u6d3b\u7b49\u72c0\uff0c\u4e43\u793e\u6703\u5b78\u8207\u6b77\u53f2\u5b78\u8af8\u751f\u7814\u7a76\u958b\u57e0\u524d\u81fa\u7063\u4e4b\u6975\u4f73\u8cc7\u6599.",
+        "Created by royal painters at the behest of Emperor Qianlong after the Royal Inspector visited Taiwan in 1744-1747; the album includes 12 scenes of the daily life and customs of the aboriginal people of Formosa, such as agriculture and hunting; the preface in English by Arthur W. Hummel."
+      ],
+      "other_title": [
+        "\u81fa\u7063\u756a\u793e\u98a8\u4fd7"
+      ],
+      "summary": [
+        "This album of twelve paintings is a record of the land and people of the island of Taiwan more than a hundred years ago. The surfaces of the paintings are somewhat rough and unfinished, but they show people farming, hunting, and going about their everyday lives and are thus an important resource for the study of the history of Taiwan. The album contains a preface in English by Arthur William Hummel (1884-1975), an American missionary to China and Sinologist who from 1928 to 1954 was the first head of the Oriental Division (predecessor to the Asian Division) at the Library of Congress. World Digital Library."
+      ],
+      "title": "Taiwan fan she feng su"
+    },
+    "language": [
+      "chinese"
+    ],
+    "languages": [
+      {
+        "chinese": "https://www.loc.gov/search/?fa=language:chinese&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2012402171",
+    "medium": [
+      "1 v. : all col ill."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Cover title.",
+      "In case.",
+      "Preface by Arthur W. Hummel reads: An album on the aborigines in Taiwan (Formosa).  With interest in the island of Formosa growing, the arrival of a water-color album on the aboriginal people seems timely. Although of little artistic merit, the album - executed probably by an obscure artisan - depict vividly the conditions of Formosa of about a century ago.  There are twelve paintings in this folded album, showing life and customs on the island. The pictures show: 1. boys learning how to pound the grain and boys in school engaging in recitation; 2. putting the roof on a house; 3. sentinel on duty; 4. picking cocoanuts; 5. deer hunting; 6. hunting bisons; 7. crossing the stream; 8. cutting grain; 9. storing grain; 10. catching fish; 11. bathing the child; and 12. planting the taro and riding a cart. Students of sociology and history would find the album a good pictoral study of the island before it was transformed into a modern community.",
+      "Also available in digital form.",
+      "\u5f69\u8272\u7e6a\u5716\u672c, \u8936\u88dd.",
+      "\u6e05\u4e7e\u9686\u5de1\u8996\u81fa\u7063\u76e3\u5bdf\u5fa1\u53f2\u516d\u5341\u4e03\u4f7f\u81fa\u671f\u9593 (1744-1747) \u547d\u5de5\u7e6a\u88fd\u3002\u518a\u9801\u5167\u6709\u6046\u6155\u7fa9\u6240\u64b0\u82f1\u6587\u5e8f\u6587\uff0c\u5176\u5927\u610f\u70ba\uff1a\u662f\u672c\u8a18\u9304\u81fa\u7063\u4e4b\u767c\u5c55\uff0c\u96d6\u5247\u6216\u56e0\u7e6a\u5de5\u6709\u9650\u800c\u7565\u986f\u7c97\u7cd9\uff0c\u7136\u4ecd\u96e3\u63a9\u5176\u50f9\u503c\u3002\u756b\u518a\u5be6\u9304\u767e\u9918\u5e74\u524d\u4e4b\u53f0\u5cf6\u98a8\u7269\uff0c\u8a08\u6536\u756b\u4f5c\u5341\u4e8c\u5e45\uff0c\u63cf\u6479\u4eba\u6c11\u7a3c\u7a61\u3001\u72e9\u7375\u3001\u751f\u6d3b\u7b49\u72c0\uff0c\u4e43\u793e\u6703\u5b78\u8207\u6b77\u53f2\u5b78\u8af8\u751f\u7814\u7a76\u958b\u57e0\u524d\u81fa\u7063\u4e4b\u6975\u4f73\u8cc7\u6599.",
+      "Created by royal painters at the behest of Emperor Qianlong after the Royal Inspector visited Taiwan in 1744-1747; the album includes 12 scenes of the daily life and customs of the aboriginal people of Formosa, such as agriculture and hunting; the preface in English by Arthur W. Hummel."
+    ],
+    "number": [
+      "2026-12-07t19:33:53.500000",
+      "2012402171",
+      "http://www.loc.gov/resource/lcnclscd.2012402171.1a000",
+      "http://www.loc.gov/resource/lcnclscd.2012402171.1a001"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/lcnclscd.2012402171.1a001",
+      "http://www.loc.gov/resource/lcnclscd.2012402171.1a000"
+    ],
+    "number_lccn": [
+      "2012402171"
+    ],
+    "number_source_modified": [
+      "2026-12-07t19:33:53.500000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2012402171/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2012402171/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2012402171/dc"
+      }
+    ],
+    "other_title": [
+      "\u81fa\u7063\u756a\u793e\u98a8\u4fd7"
+    ],
+    "partof": [
+      {
+        "count": 2030,
+        "title": "chinese rare book digital collection",
+        "url": "https://www.loc.gov/collections/chinese-rare-books/?fo=json"
+      },
+      {
+        "count": 17903,
+        "title": "asian division",
+        "url": "https://www.loc.gov/search/?fa=partof:asian+division&fo=json"
+      },
+      {
+        "count": 20945,
+        "title": "world digital library",
+        "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Preface/Table of Contents",
+        "files": 1,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A000:00001a/full/pct:12.5/0/default.jpg",
+        "order": 1,
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/asian/2012402171_1A000/2012402171_1A000.pdf",
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A000/"
+      },
+      {
+        "caption": "Juan 1",
+        "files": 15,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00001a/full/pct:6.25/0/default.jpg",
+        "order": 2,
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/asian/2012402171_1A001/2012402171_1A001.pdf",
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>"
+    ],
+    "score": 8.578186,
+    "shard": "01",
+    "shelf_id": "http://lccn.loc.gov/2012402171#catalog-split-04",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "summary": [
+      "This album of twelve paintings is a record of the land and people of the island of Taiwan more than a hundred years ago. The surfaces of the paintings are somewhat rough and unfinished, but they show people farming, hunting, and going about their everyday lives and are thus an important resource for the study of the history of Taiwan. The album contains a preface in English by Arthur William Hummel (1884-1975), an American missionary to China and Sinologist who from 1928 to 1954 was the first head of the Oriental Division (predecessor to the Asian Division) at the Library of Congress. World Digital Library."
+    ],
+    "timestamp": "2026-12-09T15:17:17.246Z",
+    "title": "Taiwan fan she feng su",
+    "type": [
+      "manuscript"
+    ],
+    "url": "https://www.loc.gov/item/2012402171/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/ne68004076",
+        "http://www.loc.gov/item/ne68004076/",
+        "https://search.catalog.loc.gov/instances/f1543fbc-8486-5a89-bfc2-626fbe9a23ac",
+        "http://www.loc.gov/resource/law.ne68004076/",
+        "https://hdl.loc.gov/loc.law/llscd.ne68004076"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "\u1e25alab\u012b, ibr\u0101h\u012bm ibn mu\u1e25ammad"
+      ],
+      "date": "1517",
+      "dates": [
+        "1517"
+      ],
+      "description": [
+        "Multaq\u00e1 al-ab\u1e25ur (The confluence of the seas) is a celebrated work of Hanafi jurisprudence, written by Ibrahim ibn Muhammad Halabi (died 1549 or 1550), also known as al-Halabi. Completed in 1517, al-Halabi's text is a handbook based on the works of four earlier jurists. Until the reforms of the 19th century, it was the authoritative source of many of the laws of the Ottoman Empire. The work contains rules covering practically every area of human activity, including religious practice, domestic relations, inheritance, commercial transactions, and crime. Al-Halabi was born circa 1460 in Halab, Mamluk Sultanate (present-day Aleppo, Syria), and studied there and in Cairo. He lived more than 40 years in Constantinople (present-day Istanbul), where he wrote religious and legal works and became a preacher in the Mosque of Mehmed II. The manuscript presented here has an illuminated title page. The text is rubricated and is an original work written down \"by the hand of its author,\" as stated in frame 447. The many marginal additions and comments are from other later hands, and are interleaved throughout. A three-page commentary at the very end, for example, dates from 1659. World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-27T14:35:22.148Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/ne68004076/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:ne68004076:00005/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:ne68004076:00005/full/pct:6.25/0/default.jpg#h=281&w=177",
+        "https://tile.loc.gov/image-services/iiif/public:law:ne68004076:00005/full/pct:12.5/0/default.jpg#h=562&w=355",
+        "https://tile.loc.gov/image-services/iiif/public:law:ne68004076:00005/full/pct:25.0/0/default.jpg#h=1125&w=710",
+        "https://tile.loc.gov/image-services/iiif/public:law:ne68004076:00005/full/pct:50.0/0/default.jpg#h=2251&w=1420",
+        "https://tile.loc.gov/image-services/iiif/public:law:ne68004076:00005/full/pct:100.0/0/default.jpg#h=4503&w=2840"
+      ],
+      "index": 7,
+      "language": [
+        "arabic"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-14t17:56:44.100000",
+        "ne68004076",
+        "http://www.loc.gov/resource/llscd.ne68004076"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "law library of congress",
+        "world digital library",
+        "catalog"
+      ],
+      "score": 2.7467446,
+      "shelf_id": "KBP300.H35 A36 1517",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "islamic law",
+        "hanafites",
+        "early works to 1800",
+        "manuscripts, arabic",
+        "washington (d.c.)"
+      ],
+      "timestamp": "2026-08-27T18:39:11.171Z",
+      "title": "Multaq\u00e1 al-ab\u1e25ur",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/ne68004076/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-asian",
+      "catalog-split-04",
+      "catalog",
+      "main-catalog-split-04",
+      "paprika-law",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-07",
+      "ggbain",
+      "main-catalog-split-07",
+      "bain",
+      "gmd.mar",
+      "catalog-split-05",
+      "general-maps",
+      "main-catalog-split-05",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "main-catalog"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "asian.2012402171_1A001",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 8.592424392700195,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/asian.2012402171_1A001/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=7",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "7"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=7",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 7,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005064.6160073,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "3135",
+      "info": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "00007a.jp2",
+      "segment_title": "",
+      "size": 2113072,
+      "url": "https://tile.loc.gov/storage-services/public/asian/2012402171_1A001/00007a.jp2",
+      "width": "4499"
+    },
+    {
+      "height": 3135,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:100.0/0/default.jpg",
+      "width": 4499
+    },
+    {
+      "height": 1567,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:50.0/0/default.jpg",
+      "width": 2249
+    },
+    {
+      "height": 783,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:25.0/0/default.jpg",
+      "width": 1124
+    },
+    {
+      "height": 391,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:12.5/0/default.jpg",
+      "width": 562
+    },
+    {
+      "height": 195,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:6.25/0/default.jpg",
+      "width": 281
+    }
+  ],
+  "pagination": {
+    "current": 7,
+    "first": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1",
+    "from": 7,
+    "last": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=9",
+    "next": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=8",
+    "of": 15,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=5"
+      },
+      {
+        "number": 6,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": null
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=9"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=6",
+    "results": "7 - 7",
+    "to": 7,
+    "total": 15
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014682547",
+        "http://www.loc.gov/item/2014682547/",
+        "https://search.catalog.loc.gov/instances/9a009ad7-269d-5e72-9712-bebb28deb611",
+        "https://hdl.loc.gov/loc.pnp/ggbain.02552",
+        "http://www.loc.gov/resource/ggbain.02552/",
+        "http://www.loc.gov/pictures/collection/ggbain/item/2014682547/",
+        "http://www.loc.gov/pictures/item/2014682547/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bain news service"
+      ],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "Title from unverified data provided by the Bain News Service on the negatives or caption cards. General information about the George Grantham Bain Collection is available at http://hdl.loc.gov/loc.pnp/pp.ggbain Forms part of: George Grantham Bain Collection (Library of Congress)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-04T09:36:54.023Z",
+      "group": [
+        "catalog-split-07",
+        "catalog",
+        "ggbain",
+        "main-catalog-split-07",
+        "bain"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014682547/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552r.jpg#h=514&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552v.jpg#h=822&w=1024"
+      ],
+      "index": 7,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/20287234",
+        "http://www.loc.gov/item/2014682547",
+        "sheet",
+        "http://www.loc.gov/item/ggb2004002552",
+        "2026-12-02t13:49:29",
+        "online resource",
+        "2014682547"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "asian division",
+        "bain collection",
+        "southeast asian digital collection",
+        "world digital library",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 9.309665,
+      "shelf_id": "LC-B22- 509-15",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "glass negatives",
+        "burma"
+      ],
+      "timestamp": "2026-12-04T10:17:47.052Z",
+      "title": "Burmah: elephant working",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2014682547/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/gm71005022",
+        "http://www.loc.gov/item/gm71005022/",
+        "https://search.catalog.loc.gov/instances/1ba22a81-c706-5206-b186-182b2767fb1f",
+        "https://hdl.loc.gov/loc.gmd/g7822c.ct006401a",
+        "http://www.loc.gov/resource/g7822c.ct006401a/",
+        "https://hdl.loc.gov/loc.gmd/g7822c.ct006401b",
+        "http://www.loc.gov/resource/g7822c.ct006401b/",
+        "https://hdl.loc.gov/loc.gmd/g7822c.ct006401c",
+        "http://www.loc.gov/resource/g7822c.ct006401c/",
+        "https://hdl.loc.gov/loc.gmd/g7822c.ct006401d",
+        "http://www.loc.gov/resource/g7822c.ct006401d/",
+        "https://hdl.loc.gov/loc.gmd/g7822c.ct006401e",
+        "http://www.loc.gov/resource/g7822c.ct006401e/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hummel, arthur w. (arthur william)"
+      ],
+      "date": "1881",
+      "dates": [
+        "1881"
+      ],
+      "description": [
+        "\"This coastal map of China is one of several such maps in the Library of Congress. The map is similar, in content and format, to the six maps in Chen Luntong's Hai quo wen jian lu (Eyewitness accounts of the coastal regions), made in 1730. The wording of several place-names and other details suggest that this map dates from 1787-1820. An introductory text states that it was compiled in the interest of coastal defense. The scroll map contains hundreds of place-names and is intended to be read from right to left. Interspersed at irregular intervals are notes on sea routes and sailing directions. Distances are given in li, a measure that has changed length over time. The quality of the calligraphy and the cartography suggest that the map was made for the emperor. Shown here is the mouth of the Zhu Jiang (Pearl River) and the Macau area. The text reads: \"The coastal region of Xing Hui and Hu Men in Canton Province consists of an important strategic point, which should be given sufficient defense attention. This region is heavily infested with inner river bandits and sea pirates who can sail in and out freely. It also shares a border with Macau, where foreign boats and ships visit frequently. Those foreign vessels are always to be guarded against.\" The oldest permanent European settlement in Asia, Macau was established in 1557 by the Portuguese, who at that time dominated European trade with Asia.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:49.491Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-05",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/gm71005022/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7822:g7822c:ct006401a/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7822:g7822c:ct006401a/full/pct:12.5/0/default.jpg#h=490&w=2961",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7822:g7822c:ct006401a/full/pct:25/0/default.jpg#h=981&w=5922"
+      ],
+      "index": 8,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "china",
+        "taiwan",
+        "macau (special administrative region)",
+        "eastern hemisphere",
+        "hainan sheng",
+        "taiwain",
+        "penghu county"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2023-01-11t11:05:23",
+        "2025-06-07t18:29:03.200000",
+        "gm71005022"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "\u4e03\u7701\u6cbf\u6d77\u56fe"
+      ],
+      "partof": [
+        "cultural landscapes",
+        "geography and map division",
+        "cities and towns",
+        "world digital library",
+        "catalog"
+      ],
+      "score": 9.054012,
+      "shelf_id": "G7822.C6A5 1820 .Q5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "china",
+        "maps, pictorial",
+        "penghu county (taiwan)",
+        "coasts",
+        "maps, manuscript",
+        "taiwan",
+        "eastern hemisphere",
+        "maps",
+        "macau (special administrative region)",
+        "hainan sheng (china)",
+        "hainan sheng",
+        "taiwain",
+        "penghu county"
+      ],
+      "timestamp": "2026-04-29T16:37:00.501Z",
+      "title": "Qi sheng yan hai tu",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/gm71005022/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/gm71005066",
+        "http://www.loc.gov/item/gm71005066/",
+        "https://search.catalog.loc.gov/instances/220c1dea-48b3-5696-94ac-2d90b12f48a9",
+        "https://hdl.loc.gov/loc.gmd/g7910.ct001390",
+        "http://www.loc.gov/resource/g7910.ct001390/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hummel, arthur w. (arthur william)",
+        "li, liankun"
+      ],
+      "date": "1875",
+      "dates": [
+        "1875"
+      ],
+      "description": [
+        "\"This map is a panoramic view of the island of Taiwan and the Pescadores Islands, with relief shown pictorially as if viewed from east to west so that the mountain peaks shown converge from opposite directions along the north-south axial line. The map is oriented with north to the right. The coastline of Taiwan is remarkably accurate. The map shows two prefect cities, Taiwan and Taipei, and 12 county seats with text describing distances between important settlements, the general geography of the islands, and proposed measures for effective defense. The map was designed and drawn by Li Liankun, a prefect of Fujian Province, as a memorandum for administrative referral to the governor of the province. Taipei, as a prefecture city, and four counties that were established in the first year of the rule of Emperor Guangxu (1875) appear, but Pulishe subprefecture does not appear, suggesting that the map probably was drawn after the eighth year of Guangxu's rule (1882). The map was purchased by Arthur William Hummel (1884-1975), an American missionary to China and sinologist, who from 1928 to 1954 was the first head of the Oriental Division (predecessor to the Asian Division) at the Library of Congress.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:19.817Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-13",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/gm71005066/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd7/g7910/g7910/ct001390.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd7/g7910/g7910/ct001390.gif#h=186&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7910:g7910:ct001390/full/pct:12.5/0/default.jpg#h=2047&w=1650",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7910:g7910:ct001390/full/pct:25/0/default.jpg#h=4095&w=3301"
+      ],
+      "index": 9,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "taiwan"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2022-07-14t11:12:24",
+        "2025-06-07t18:29:03.600000",
+        "gm71005066"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "[\u53f0\u7063\u524d\u5f8c\u5c71\u5168\u5716] /",
+        "Alternate title in English: Map of Taiwan Island",
+        "Map of Taiwan Island"
+      ],
+      "partof": [
+        "world digital library",
+        "geography and map division",
+        "general maps",
+        "catalog"
+      ],
+      "score": 9.054012,
+      "shelf_id": "G7910 1880 .L5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps, manuscript",
+        "taiwan"
+      ],
+      "timestamp": "2026-04-29T16:37:00.501Z",
+      "title": "[Taiwan qian hou shan quan tu]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/gm71005066/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2002626725",
+        "http://www.loc.gov/item/2002626725/",
+        "https://search.catalog.loc.gov/instances/b4e05a60-986d-5480-b8fe-b48cf41b5938",
+        "https://hdl.loc.gov/loc.gmd/g7820m.gct00225",
+        "http://www.loc.gov/resource/g7820m.gct00225/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hummel, arthur w. (arthur william)",
+        "zuo, junheng"
+      ],
+      "date": "1601",
+      "dates": [
+        "1601"
+      ],
+      "description": [
+        "Covers Beijing, Henan, Zhejiang, Jiangxi, Fujian, Guangdong, Guangxi, Nanjing, Shandong, Sichuan, Shaanxi, Shanxi, Huguang, Yunan, Guizhou, Dongbei N\u00fczhe, Dong nan zhu yi, and Xi bei zhu yi. Shows celestial sphere, China as a whole, and 15 provinces fo the Ming Dynasty, Chinese Turkestan, and the \"South Seas\", including Japan, Philippines, Java, Sumatra, Calicut, Bagdad, etc. Wood block print with place names labeled by hand. Available also through the Library of Congress Web site as a raster image. Gift; Arthur William Hummel; 1930, no. 2. Previous call number: G2305 .Z8 1639 Previous call number: G2305 .T82 \"\u4fef\u4ef0\u65e0\u9057, \u4e25\u6cd3\u58a8\"--T.p. \"\u56db\u52ff\u5c45\u85cf\"."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-04T09:39:14.811Z",
+      "group": [
+        "catalog-split-00",
+        "catalog",
+        "gmd.mar",
+        "main-catalog-split-00",
+        "general-maps"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2002626725/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd7m/g7820m/g7820m/gct00225/ca000001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd7m/g7820m/g7820m/gct00225/ca000001.gif#h=203&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7m:g7820m:g7820m:gct00225:ca000001/full/pct:12.5/0/default.jpg#h=521&w=385",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7m:g7820m:g7820m:gct00225:ca000001/full/pct:25/0/default.jpg#h=1042&w=770"
+      ],
+      "index": 10,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "china"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-06t19:35:43.400000",
+        "2002626725",
+        "2026-12-02t13:49:22.400000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "245-02/$1 \u5929\u5730\u56fe\u3002",
+        "Panel title: Guang yu tu",
+        "Alternate title in English: Atlas of heaven and earth"
+      ],
+      "partof": [
+        "asian division",
+        "general maps",
+        "geography and map division",
+        "southeast asian digital collection",
+        "catalog"
+      ],
+      "score": 8.895524,
+      "shelf_id": "G2305 .Z8 1601",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early maps",
+        "china",
+        "manuscript maps",
+        "maps",
+        "early works to 1800",
+        "atlases"
+      ],
+      "timestamp": "2026-12-04T10:15:40.660Z",
+      "title": "[Tian di tu]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2002626725/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/gm71005018",
+        "http://www.loc.gov/item/gm71005018/",
+        "https://search.catalog.loc.gov/instances/68d9262f-1f8c-5be6-a54c-52ce77158aea",
+        "https://hdl.loc.gov/loc.gmd/g3200.ct003403",
+        "http://www.loc.gov/resource/g3200.ct003403/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hummel, arthur w. (arthur william)",
+        "huang, qianren"
+      ],
+      "date": "1811",
+      "dates": [
+        "1811"
+      ],
+      "description": [
+        "Based on the original map drawn by Huang Qianren in 1767. Covers from Korea to India, from Russia to Brunei. Hummel purchase 1930, no. 18. Includes text. Relief shown pictorially. Shows the world known to the Chinese, with China at the center of the map. Wood block print. Scale ca. 1:2,500,000. Available also through the Library of Congress Web site as a raster image. Prev. call#: G3200 1811 .T3 AACR2: 650; 700/2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-04T09:36:28.075Z",
+      "group": [
+        "catalog-split-10",
+        "catalog",
+        "gmd.mar",
+        "main-catalog-split-10",
+        "general-maps"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/gm71005018/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct003403.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct003403.gif#h=150&w=264",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct003403/full/pct:12.5/0/default.jpg#h=2034&w=3586",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct003403/full/pct:25/0/default.jpg#h=4068&w=7173"
+      ],
+      "index": 11,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "earth"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t18:29:02.800000",
+        "gm71005018",
+        "2026-12-02t13:49:20.300000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "\u5927\u6e05\u4e07\u5e74\u4e00\u7edf\u5929\u4e0b\u5168\u56fe",
+        "Alternate title in English: The great Qing Dynasty's complete map of all under heaven"
+      ],
+      "partof": [
+        "asian division",
+        "general maps",
+        "geography and map division",
+        "southeast asian digital collection",
+        "catalog"
+      ],
+      "score": 8.895524,
+      "shelf_id": "G3200 1811 .D3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early maps",
+        "earth",
+        "early works to 1800",
+        "world maps"
+      ],
+      "timestamp": "2026-12-04T11:17:58.416Z",
+      "title": "Da Qing wan nian yi tong tian xia quan tu",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/gm71005018/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.300",
+        "http://www.loc.gov/resource/wdl.300/",
+        "http://lccn.loc.gov/2012402899",
+        "http://www.loc.gov/item/2012402899/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "qianlong",
+        "chinese rare book collection (library of congress)",
+        "fang, guancheng"
+      ],
+      "date": "1766",
+      "dates": [
+        "1766"
+      ],
+      "description": [
+        "Fang Guancheng created the paintings and poems in this book. The essays inside the book were created to correspond with the illustrations. The book praises the fine cotton that grew near the capital which was used to weave good cloth and was sold to the regions of Yellow River Valley and Korea, and reports to the Emperor verify that this was true. Each illustration is accompanied by two poems and an essay about the techniques of planting and weaving cotton. One poem was composed the by Emperor Ganlong (Qianlong), the other by Fang. Each illustration has its own title."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T19:00:32.906Z",
+      "group": [
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012402899",
+      "image_url": [],
+      "index": 12,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "china"
+      ],
+      "number": [
+        "2012402899",
+        "2018-02-12t17:15:08"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "\u68c9\u82b1\u5716",
+        "Yu ti Mian hua tu"
+      ],
+      "partof": [
+        "world digital library",
+        "catalog"
+      ],
+      "score": 8.679252,
+      "shelf_id": "http://lccn.loc.gov/2012402899",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "china",
+        "cotton growing",
+        "pictorial works"
+      ],
+      "timestamp": "2023-07-07T19:27:21.152Z",
+      "title": "Mian hua tu.",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2012402899"
+    }
+  ],
+  "resource": {
+    "caption": "Juan 1",
+    "former_urls": [
+      "https://www.loc.gov/resource/lcnclscd.2012402171.1A001"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/asian.2012402171_1A001/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00001a/full/pct:6.25/0/default.jpg",
+    "order": 2,
+    "paprika": {
+      "path": "/sets/asian/2012402171_1A001",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 1
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/asian/2012402171_1A001/2012402171_1A001.pdf",
+    "representative_index": 0,
+    "segment_count": 15,
+    "url": "https://www.loc.gov/resource/asian.2012402171_1A001/"
+  },
+  "resources": [
+    {
+      "caption": "Juan 1",
+      "former_urls": [
+        "https://www.loc.gov/resource/lcnclscd.2012402171.1A001"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/asian.2012402171_1A001/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00001a/full/pct:6.25/0/default.jpg",
+      "order": 2,
+      "paprika": {
+        "path": "/sets/asian/2012402171_1A001",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 1
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/asian/2012402171_1A001/2012402171_1A001.pdf",
+      "representative_index": 0,
+      "segment_count": 15,
+      "url": "https://www.loc.gov/resource/asian.2012402171_1A001/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/asian.2012402171_1A001/?sp=7"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hummel, arthur w. (arthur william)",
+        "chinese rare book collection (library of congress)"
+      ],
+      "date": "1747",
+      "dates": [
+        "1747"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-09T14:50:28.911Z",
+      "group": [
+        "paprika-asian",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/asian.2012402171_1A001/?sp=7",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:6.25/0/default.jpg#h=195&w=281",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:12.5/0/default.jpg#h=391&w=562",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:25.0/0/default.jpg#h=783&w=1124",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:50.0/0/default.jpg#h=1567&w=2249",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402171_1A001:00007a/full/pct:100.0/0/default.jpg#h=3135&w=4499"
+      ],
+      "index": 7,
+      "language": [
+        "chinese"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "0000000007",
+        "2026-12-07t19:33:53.500000",
+        "2012402171"
+      ],
+      "number_lccn": [
+        "2012402171"
+      ],
+      "number_page": [
+        "0000000007"
+      ],
+      "number_source_modified": [
+        "2026-12-07t19:33:53.500000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "\u81fa\u7063\u756a\u793e\u98a8\u4fd7"
+      ],
+      "partof": [
+        "asian division",
+        "world digital library",
+        "chinese rare book digital collection",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?sp=7"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/asian.2012402171_1A001/"
+      ],
+      "shelf_id": "07",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2026-12-09T15:16:39.544Z",
+      "title": "Image 7 of Juan 1 ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?sp=7"
+    }
+  ],
+  "timestamp": 1797005073208,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 7,
+    "first": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1",
+    "from": 7,
+    "last": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=9",
+    "next": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=8",
+    "of": 15,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=5"
+      },
+      {
+        "number": 6,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": null
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=9"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=6",
+    "results": "7 - 7",
+    "to": 7,
+    "total": 15
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=7",
+    "slideshow": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/asian.2012402171_1A001/?fo=json&sp=7&st=text"
+  }
+}

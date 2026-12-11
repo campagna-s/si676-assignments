@@ -1,0 +1,1797 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.3760924,
+      "title": "Rare Book of the Month: Redout\u00e9\u2019s Royal Roses",
+      "url": "https://blogs.loc.gov/loc/2015/07/rare-book-of-the-month-redoutes-royal-roses/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Redout\u00e9, P. J., Thory, C. &amp; Lessing J. Rosenwald Collection. (1817) <cite>Les Roses</cite>. Paris, Imprimerie de Firmin Didot, -24. [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/50049695/.",
+    "chicago": "Redout\u00e9, Pierre Joseph, Claude-Antoine Thory, and  Lessing J. Rosenwald Collection. <cite>Les Roses</cite>. Paris, Imprimerie de Firmin Didot, -24, 1817. Pdf. https://www.loc.gov/item/50049695/.",
+    "mla": "Redout\u00e9, Pierre Joseph, Claude-Antoine Thory, and  Lessing J. Rosenwald Collection. <cite>Les Roses</cite>. Paris, Imprimerie de Firmin Didot, -24, 1817. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/50049695/&gt;."
+  },
+  "item": {
+    "_version_": 1873494793831579648,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/50049695",
+      "http://www.loc.gov/item/50049695/",
+      "https://search.catalog.loc.gov/instances/40e78726-4afb-56ae-884c-da1364222c03",
+      "http://www.loc.gov/resource/rbc.2018rosen1892v1/",
+      "http://www.loc.gov/resource/rbc.2018rosen1892v2/",
+      "http://www.loc.gov/resource/rbc.2018rosen1892v3/",
+      "http://www.loc.gov/resource/rbc0001.2008rosen1892/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.1892.1",
+      "http://www.loc.gov/resource/rosenwald.1892.1/",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.1892v1.1",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.1892v2.1",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.1892v3.1"
+    ],
+    "call_number": [
+      "QK495.R78 R248"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Redout\u00e9, Pierre Joseph, 1759-1840.",
+      "Thory, Claude-Antoine, 1759-1827.",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "redout\u00e9, pierre joseph": "https://www.loc.gov/search/?fa=contributor:redout%C3%A9,+pierre+joseph&fo=json"
+      },
+      {
+        "thory, claude-antoine": "https://www.loc.gov/search/?fa=contributor:thory,+claude-antoine&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Paris, Imprimerie de Firmin Didot, 1817-24."
+    ],
+    "date": "1817",
+    "dates": [
+      {
+        "1817": "https://www.loc.gov/search/?dates=1817/1817&fo=json"
+      }
+    ],
+    "description": [
+      "All plates in colored and uncolored state; first plate in 3 states. In ms., on half title of v. 1: No. I. Je nay fait tirer que cinq exemplaire de mes Roses sur ce paper et de ce forma avec les figure en noire et en couleure, dont celui-cy et le nomero premier. Signed: Redoute\u0301. \"Bibliotheca botanica rosarum\": v. 1, p. [143]-156. Library of Congress. Lessing J. Rosenwald collection, 1892 Gift of Lessing J. Rosenwald, 1943-1975. Also available in digital form on the Library of Congress Web site."
+    ],
+    "digital_id": [
+      "http://hdl.loc.gov/loc.rbc/rosenwald.1892.1"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-14T07:51:09.792Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2018rosen1892v1/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/50049695#rbc/rosendgt",
+      "http://lccn.loc.gov/50049695#catalog-split-06"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-rbc",
+      "rbc/rosendgt",
+      "catalog-split-06",
+      "catalog",
+      "rosenwald-collection",
+      "main-catalog-split-06"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/50049695/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v1:0015/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v1:0015/full/pct:6.25/0/default.jpg#h=455&w=302",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v1:0015/full/pct:12.5/0/default.jpg#h=910&w=605",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v1:0015/full/pct:25.0/0/default.jpg#h=1820&w=1211",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v1:0015/full/pct:50.0/0/default.jpg#h=3640&w=2423",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v1:0015/full/pct:100.0/0/default.jpg#h=7280&w=4846"
+    ],
+    "index": 29,
+    "item": {
+      "call_number": [
+        "QK495.R78 R248"
+      ],
+      "contributors": [
+        "Redout\u00e9, Pierre Joseph, 1759-1840.",
+        "Thory, Claude-Antoine, 1759-1827.",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "Paris, Imprimerie de Firmin Didot, 1817-24."
+      ],
+      "date": "1817",
+      "digital_id": [
+        "http://hdl.loc.gov/loc.rbc/rosenwald.1892.1"
+      ],
+      "format": [
+        "text"
+      ],
+      "language": [
+        "fre"
+      ],
+      "medium": [
+        "3 v. 170 plates, port. 46 cm."
+      ],
+      "notes": [
+        "All plates in colored and uncolored state; first plate in 3 states.",
+        "In ms., on half title of v. 1: No. I. Je nay fait tirer que cinq exemplaire de mes Roses sur ce paper et de ce forma avec les figure en noire et en couleure, dont celui-cy et le nomero premier. Signed: Redoute\u0301.",
+        "\"Bibliotheca botanica rosarum\": v. 1, p. [143]-156.",
+        "Library of Congress. Lessing J. Rosenwald collection, 1892",
+        "Gift of Lessing J. Rosenwald, 1943-1975.",
+        "Also available in digital form on the Library of Congress Web site."
+      ],
+      "subjects": [
+        "Roses"
+      ],
+      "title": "Les roses,"
+    },
+    "language": [
+      "french"
+    ],
+    "languages": [
+      {
+        "french": "https://www.loc.gov/search/?fa=language:french&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "50049695",
+    "medium": [
+      "3 v. 170 plates, port. 46 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "All plates in colored and uncolored state; first plate in 3 states.",
+      "In ms., on half title of v. 1: No. I. Je nay fait tirer que cinq exemplaire de mes Roses sur ce paper et de ce forma avec les figure en noire et en couleure, dont celui-cy et le nomero premier. Signed: Redoute\u0301.",
+      "\"Bibliotheca botanica rosarum\": v. 1, p. [143]-156.",
+      "Library of Congress. Lessing J. Rosenwald collection, 1892",
+      "Gift of Lessing J. Rosenwald, 1943-1975."
+    ],
+    "number": [
+      "50049695",
+      "2026-08-07t17:59:18.400000",
+      "http://www.loc.gov/resource/rbctos.2018rosen1892v1",
+      "http://www.loc.gov/resource/rbctos.2018rosen1892v2",
+      "http://www.loc.gov/resource/rbctos.2018rosen1892v3"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbctos.2018rosen1892v1",
+      "http://www.loc.gov/resource/rbctos.2018rosen1892v2",
+      "http://www.loc.gov/resource/rbctos.2018rosen1892v3"
+    ],
+    "number_lccn": [
+      "50049695"
+    ],
+    "number_source_modified": [
+      "2026-08-07t17:59:18.400000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/50049695/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/50049695/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/50049695/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 288,
+        "title": "tradition of science",
+        "url": "https://www.loc.gov/search/?fa=partof:tradition+of+science&fo=json"
+      },
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy; Volume 1",
+        "files": 402,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v1:0015/full/pct:6.25/0/default.jpg",
+        "order": 1,
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2018rosen1892v1/2018rosen1892v1.pdf",
+        "representative_index": 14,
+        "url": "https://www.loc.gov/resource/rbc.2018rosen1892v1/"
+      },
+      {
+        "caption": "Rosenwald Collection copy; Volume 2",
+        "files": 372,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v2:0021/full/pct:6.25/0/default.jpg",
+        "order": 2,
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2018rosen1892v2/2018rosen1892v2.pdf",
+        "representative_index": 20,
+        "url": "https://www.loc.gov/resource/rbc.2018rosen1892v2/"
+      },
+      {
+        "caption": "Rosenwald Collection copy; Volume 3",
+        "files": 354,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1892v3:0015/full/pct:6.25/0/default.jpg",
+        "order": 3,
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2018rosen1892v3/2018rosen1892v3.pdf",
+        "representative_index": 14,
+        "url": "https://www.loc.gov/resource/rbc.2018rosen1892v3/"
+      },
+      {
+        "caption": "Page view",
+        "files": 1137,
+        "image": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0001q.jpg",
+        "pdf": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/2008rosen1892.pdf",
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "QK495.R78 R248",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "roses"
+    ],
+    "subject_headings": [
+      "Roses"
+    ],
+    "subjects": [
+      {
+        "roses": "https://www.loc.gov/search/?fa=subject:roses&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-14T10:37:46.389Z",
+    "title": "Les roses,",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/50049695/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/05035821",
+        "http://www.loc.gov/item/05035821/",
+        "https://search.catalog.loc.gov/instances/49b483d4-e145-599a-95ba-f3bff4ae920a",
+        "http://www.loc.gov/resource/rbc.2018rosen1881/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1881.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "rousseau, jean-jacques",
+        "lessing j. rosenwald collection (library of congress)",
+        "watson, james heron",
+        "haselden, adolphus frederick",
+        "redout\u00e9, pierre joseph"
+      ],
+      "date": "1805",
+      "dates": [
+        "1805"
+      ],
+      "description": [
+        "The plates are of the first state without engraved titles. Cf G. Dunthorpe, Flower and fruit prints of the 18th and early 19th centuries, 1938 no. 252. Library of Congress. Lessing J. Rosenwald collection, 1881 Also available in digital form on the Library of Congress Web site. LC copy: Provenance: Adolphus Frederick Haselden, James Heron Watson (ex libris) LAC scc 2018-11-21 update (1 card) LAC ddw 2022-04-19 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:54:02.409Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/05035821/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1881:0009/full/pct:3.125/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1881:0009/full/pct:3.125/0/default.jpg#h=266&w=178",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1881:0009/full/pct:6.25/0/default.jpg#h=533&w=357",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1881:0009/full/pct:12.5/0/default.jpg#h=1066&w=714",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1881:0009/full/pct:25.0/0/default.jpg#h=2133&w=1428",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1881:0009/full/pct:50.0/0/default.jpg#h=4266&w=2857",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen1881:0009/full/pct:100.0/0/default.jpg#h=8532&w=5714"
+      ],
+      "index": 29,
+      "language": [
+        "french"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "05035821",
+        "23425320",
+        "2026-08-07t17:59:18.600000",
+        "http://www.loc.gov/resource/rbctos.2018rosen1881"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "tradition of science"
+      ],
+      "score": 17.282808,
+      "shelf_id": "QK98 .R6 QK98 .R62",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "botany",
+        "illustrated works",
+        "pictorial works"
+      ],
+      "timestamp": "2026-08-14T10:37:46.389Z",
+      "title": "La botanique de J. J. Rousseau, orn\u00e9e de soixante-cinq planches, d'apr\u00e8s les peintures de P.J. Redout\u00e9",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/05035821/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058834",
+        "http://www.loc.gov/item/65058834/",
+        "https://search.catalog.loc.gov/instances/72d25cdc-66e1-5d15-9912-db72d257f6ee",
+        "http://www.loc.gov/resource/rbc.2022rosen1880v01/",
+        "http://www.loc.gov/resource/rbc.2022rosen1880v02/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1880v01",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1880v02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "redout\u00e9, pierre joseph",
+        "ventenat, \u00e9. p. (\u00e9tienne pierre)"
+      ],
+      "date": "1803",
+      "dates": [
+        "1803"
+      ],
+      "description": [
+        "Imprint of v. 2: Paris, Impr. de L. E. Herhan. Plates engraved after original drawings of by P. J. Redout\u00e9. Library of Congress. Lessing J. Rosenwald collection, 1880 Also available in digital form on the Library of Congress Web site. LAC nsk 2019-03-21 update (1 card) LAC ddw 2022-04-19 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:06:53.673Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058834/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1880v01:0018/full/pct:3.125/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1880v01:0018/full/pct:3.125/0/default.jpg#h=280&w=189",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1880v01:0018/full/pct:6.25/0/default.jpg#h=560&w=379",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1880v01:0018/full/pct:12.5/0/default.jpg#h=1120&w=759",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1880v01:0018/full/pct:25.0/0/default.jpg#h=2240&w=1519",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1880v01:0018/full/pct:50.0/0/default.jpg#h=4480&w=3039",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1880v01:0018/full/pct:100.0/0/default.jpg#h=8961&w=6079"
+      ],
+      "index": 30,
+      "language": [
+        "french"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "14911896",
+        "65058834",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1880v02",
+        "2026-08-07t17:40:58.800000",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1880v01"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 13.831087,
+      "shelf_id": "DC801.M25 V4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "malmaison (rueil-malmaison, france)"
+      ],
+      "timestamp": "2026-08-19T10:14:42.094Z",
+      "title": "Jardin de la Malmaison",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058834/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/67059017",
+        "http://www.loc.gov/item/67059017/",
+        "https://search.catalog.loc.gov/instances/1557c5cf-9357-5c11-9f62-221caf0f39b5",
+        "http://www.loc.gov/resource/rbc.2022rosen1910v01/",
+        "http://www.loc.gov/resource/rbc.2022rosen1910v02/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1910v01",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1910v02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "redout\u00e9, pierre joseph",
+        "guillemin, j. a. (jean baptiste antoine)"
+      ],
+      "date": "1827",
+      "dates": [
+        "1827"
+      ],
+      "description": [
+        "Plates issued in 36 parts, 1827-32. \"Table alphab\u00e9tique et explicative des plantes ... by Antoine Guillemin (17 p. bound at front of v. 2) was added in 1833. Cf. Brunet. Library of Congress. Lessing J. Rosenwald collection, 1910 Also available in digital form on the Library of Congress Web site. LAC scc 2018-11-21 update (1 card) LAC ddw 2022-04-19 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:53:26.661Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/67059017/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1910v01:0030/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1910v01:0030/full/pct:6.25/0/default.jpg#h=336&w=252",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1910v01:0030/full/pct:12.5/0/default.jpg#h=673&w=504",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1910v01:0030/full/pct:25.0/0/default.jpg#h=1347&w=1008",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1910v01:0030/full/pct:50.0/0/default.jpg#h=2695&w=2017",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1910v01:0030/full/pct:100.0/0/default.jpg#h=5390&w=4034"
+      ],
+      "index": 31,
+      "language": [
+        "french"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2022rosen1910v01",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1910v02",
+        "2026-08-07t17:40:57.900000",
+        "67059017",
+        "8656456"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 13.831087,
+      "shelf_id": "QK98 .R29",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "botany",
+        "illustrated works",
+        "pictorial works"
+      ],
+      "timestamp": "2026-08-19T10:17:03.081Z",
+      "title": "Choix des plus belles fleurs prises dans diff\u00e9rentes familles du r\u00e8gne v\u00e9g\u00e9tal et de quelques branches des plus beaux fruits",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/67059017/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059151",
+        "http://www.loc.gov/item/65059151/",
+        "https://search.catalog.loc.gov/instances/508d2900-645e-57d1-8f8d-eacc44e24230",
+        "http://www.loc.gov/resource/rbc.2018rosen0708/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0708.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "evans, herbert m. (herbert mclean)",
+        "crummer, le roy",
+        "lessing j. rosenwald collection (library of congress)",
+        "co\u00efter, volcher",
+        "gerlach, dietrich"
+      ],
+      "date": "1573",
+      "dates": [
+        "1573"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 708 Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (VD 16), C 4498 A digital reproduction of the copy at the Bayerische Staatsbibliothek (Bavarian State Library) in Munich is available: urn:nbn:de:bvb:12-bsb00085315-6 LC Copy has Ex libris medicis Leroy Crvmmer; ex libris H. Mclean Evans. LAC brd 2018-11-13 update (1 card) LAC ecr 2018-11-19 review"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:53:07.573Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059151/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0708:0005/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0708:0005/full/pct:6.25/0/default.jpg#h=381&w=262",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0708:0005/full/pct:12.5/0/default.jpg#h=763&w=525",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0708:0005/full/pct:25.0/0/default.jpg#h=1526&w=1050",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0708:0005/full/pct:50.0/0/default.jpg#h=3053&w=2100",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0708:0005/full/pct:100.0/0/default.jpg#h=6107&w=4201"
+      ],
+      "index": 32,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "germany",
+        "nuremberg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbctos.2018rosen0708",
+        "65059151",
+        "2026-08-07t17:59:18.700000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Externarum et internarum principalium humani corporis partium tabulae"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "tradition of science"
+      ],
+      "score": 12.163256,
+      "shelf_id": "QM21 .C73 1573",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "human anatomy",
+        "germany",
+        "nuremberg",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-08-14T10:37:03.607Z",
+      "title": "Externarvm et internarvm principalivm hvmani corporis partivm tabvlae, atqve anatomicae exercitationes observationesqve variae",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059151/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/med47001570",
+        "http://www.loc.gov/item/med47001570/",
+        "https://search.catalog.loc.gov/instances/37bc8ada-1641-5d3d-8cca-7ef871f10258",
+        "http://www.loc.gov/resource/rbc.2018rosen0718/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0718.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "st\u00f6ckel, matthes",
+        "bartisch, george",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1583",
+      "dates": [
+        "1583"
+      ],
+      "description": [
+        "Title within ornamental border. Library of Congress. Lessing J. Rosenwald collection, 718 LAC knj 2019-01-23 update (2 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:50:04.086Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/med47001570/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0718:0005/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0718:0005/full/pct:6.25/0/default.jpg#h=303&w=208",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0718:0005/full/pct:12.5/0/default.jpg#h=607&w=417",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0718:0005/full/pct:25.0/0/default.jpg#h=1215&w=834",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0718:0005/full/pct:50.0/0/default.jpg#h=2430&w=1669",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0718:0005/full/pct:100.0/0/default.jpg#h=4860&w=3339"
+      ],
+      "index": 33,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany",
+        "dresden"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "med47001570",
+        "2026-08-07t17:59:19.500000",
+        "http://www.loc.gov/resource/rbctos.2018rosen0718"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Title transliterated: Ophthalmodouleia",
+        "Augendienst"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "tradition of science"
+      ],
+      "score": 12.163256,
+      "shelf_id": "RE41 .B3 RE41 .B3 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "germany",
+        "dresden",
+        "ophthalmology"
+      ],
+      "timestamp": "2026-08-14T10:37:03.607Z",
+      "title": "Ophthalmodoulei ; das ist, Augendienst. Newer vnd wolgegr\u00fcndter Bericht von Vrsachen vnd Erkentn\u00fcs aller Gebrechen, Sch\u00e4den vnd M\u00e4ngel der Augen vnd des Gesichtes, wie man solchen anfenglich mit geb\u00fcrlichen Mitteln begegenen, vorkommen vnd wehren, auch wie man alle solche Gebresten k\u00fcnstlich durch Artzney, I nstrument vnd Handgrieffe curiren, wircken vnd vertreiben sol",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/med47001570/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48039260",
+        "http://www.loc.gov/item/48039260/",
+        "https://search.catalog.loc.gov/instances/5954df0a-63b2-5c3a-ac6e-006d3008f6dc",
+        "http://www.loc.gov/resource/rbc.2018rosen0906/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0906.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "oporinus, joannes",
+        "vesalius, andreas",
+        "lessing j. rosenwald collection (library of congress)",
+        "calcar, jan stephan van"
+      ],
+      "date": "1543",
+      "dates": [
+        "1543"
+      ],
+      "description": [
+        "Imprint from colophon. Signatures; A-F\u00b9 G\u00b2 H-M\u00b9 chi\u00b2. Illustrated by Jan Stephan van Calcar. LC copy imperfect: wanting final [4] pages. Library of Congress. Lessing J. Rosenwald collection, 906 Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (VD 16), V 912 Conserved; 001184.4 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda LAC brd 2018-11-14 update (1 card) LAC kcc 2018-11-15 review"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:51:09.792Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48039260/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0906:0009/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0906:0009/full/pct:6.25/0/default.jpg#h=489&w=361",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0906:0009/full/pct:12.5/0/default.jpg#h=979&w=723",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0906:0009/full/pct:25.0/0/default.jpg#h=1959&w=1446",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0906:0009/full/pct:50.0/0/default.jpg#h=3918&w=2892",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0906:0009/full/pct:100.0/0/default.jpg#h=7837&w=5785"
+      ],
+      "index": 34,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "switzerland",
+        "basel"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbctos.2018rosen0906",
+        "5973355",
+        "2026-08-07t17:59:19.700000",
+        "48039260"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Andrea Vesalii Brvxellensis, scholae medicorum Patauinae professoris, suorum De humani corporis fabrica librorum epitome"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "tradition of science"
+      ],
+      "score": 12.163256,
+      "shelf_id": "QM21 .V425",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "human anatomy",
+        "switzerland",
+        "basel",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-08-14T10:37:23.119Z",
+      "title": "Andrea Vesalii Bruxellensis, scholae medicorum Patauinae professoris, suorum De humani corporis fabrica librorum epitome",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48039260/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "rbc/rosendgt",
+      "catalog-split-06",
+      "catalog",
+      "rosenwald-collection",
+      "main-catalog-split-06",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "cph",
+      "miscellaneous-items-high-demand",
+      "main-catalog",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-04",
+      "main-catalog-split-04"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc0001.2008rosen1892",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.4884021282196045,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc0001.2008rosen1892/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=29",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "29"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=29",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 29,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005075.675016,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 450,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 33288,
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0028q.jpg",
+      "width": 600
+    },
+    {
+      "height": 3000,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 2209183,
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0028r.jpg",
+      "width": 4000
+    },
+    {
+      "height": 6000,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 9297504,
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0028v.jpg",
+      "width": 8000
+    }
+  ],
+  "pagination": {
+    "current": 29,
+    "first": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=1",
+    "from": 29,
+    "last": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=31",
+    "next": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=30",
+    "of": 1137,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=26"
+      },
+      {
+        "number": 27,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=27"
+      },
+      {
+        "number": 28,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=28"
+      },
+      {
+        "number": 29,
+        "url": null
+      },
+      {
+        "number": 30,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=30"
+      },
+      {
+        "number": 31,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=31"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=28",
+    "results": "29 - 29",
+    "to": 29,
+    "total": 1137
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/92516797/",
+        "http://www.loc.gov/item/92516797/",
+        "http://www.loc.gov/pictures/item/92516797/",
+        "https://www.loc.gov/pictures/collection/cph/item/92516797/",
+        "http://www.loc.gov/pictures/collection/cph/item/92516797/",
+        "http://www.loc.gov/resource/cph.3b41363/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b41363",
+        "http://lccn.loc.gov/92516797"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "redout\u00e9, pierre joseph"
+      ],
+      "date": "1817-01-01",
+      "dates": [
+        "1817"
+      ],
+      "description": [
+        "1 print : engraving. | Rose and six buds."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-24T21:36:19.419Z",
+      "group": [
+        "cph",
+        "catalog-split-14",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92516797/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41300/3b41363_150px.jpg#h=150&w=89",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41300/3b41363t.gif#h=150&w=89",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41300/3b41363r.jpg#h=640&w=380"
+      ],
+      "index": 29,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2013-07-01t13:46:59",
+        "http://www.loc.gov/item/92516797",
+        "http://www.loc.gov/item/11607185",
+        "92516797"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "miscellaneous items in high demand",
+        "catalog",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 11.429916,
+      "shelf_id": "Illus. in QK495.R78248 Rosenwald Coll. 1892 [Rare Book RR]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "book illustrations",
+        "botany",
+        "engravings",
+        "roses",
+        "france",
+        "paris"
+      ],
+      "timestamp": "2022-05-02T11:56:51.231Z",
+      "title": "Rosa centifolia bullata = rosier a feuilles de laitue",
+      "url": "https://www.loc.gov/item/92516797/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058828",
+        "http://www.loc.gov/item/65058828/",
+        "https://search.catalog.loc.gov/instances/6c22166d-f1bd-538d-8031-36f14baf56d5",
+        "http://www.loc.gov/resource/rbc.2022rosen1923v02/",
+        "http://www.loc.gov/resource/rbc.2022rosen1923v01/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1923v01",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1923v02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "alkan, alphonse"
+      ],
+      "date": "1838",
+      "dates": [
+        "[1838 TO 1840]"
+      ],
+      "description": [
+        "Monthly. 1.-3. ann\u00e9e (no. 1-30; sept. 1838-d\u00e9c. 1840. Separately numbered supplements accompany issues for Dec. 1838, Jan. 1839, Dec. 1839, Jan. 1840. Library of Congress. Lessing J. Rosenwald collection, 1923 PREMARC/SERLOC merged record LAC ddw 2022-04-20 no edits (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:44:35.346Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058828/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1923v01:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1923v01:0008/full/pct:6.25/0/default.jpg#h=301&w=241",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1923v01:0008/full/pct:12.5/0/default.jpg#h=603&w=482",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1923v01:0008/full/pct:25.0/0/default.jpg#h=1206&w=965",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1923v01:0008/full/pct:50.0/0/default.jpg#h=2412&w=1930",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen1923v01:0008/full/pct:100.0/0/default.jpg#h=4824&w=3860"
+      ],
+      "index": 30,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "france",
+        "franc"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "65058828",
+        "2026-08-07t17:41:00.400000",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1923v01",
+        "http://www.loc.gov/resource/rbc0001.2022rosen1923v02"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "annales de la typographie fran\u00e7ais et \u00e9trang\u00e8re : journal sp\u00e9cial de l'imprimerie, de la fonderie, de la gravure, del la librairie et de la papeteria (paris) 1838-1840",
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection"
+      ],
+      "publication_frequency": [
+        "monthly"
+      ],
+      "score": 8.711534,
+      "shelf_id": "Z119 .A626",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "papermaking",
+        "franc",
+        "france",
+        "booksellers and bookselling",
+        "periodicals",
+        "engraving",
+        "printing"
+      ],
+      "timestamp": "2026-08-19T10:18:45.768Z",
+      "title": "Annales de la typographie fran\u00e7ais et \u00e9trang\u00e8re : Journal sp\u00e9cial de l'imprimerie, de la fonderie, de la gravure, del la librairie et de la papeteria",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/65058828/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/84649373",
+        "http://www.loc.gov/item/84649373/",
+        "https://search.catalog.loc.gov/instances/c0f0ddc6-fb04-5731-86de-58cd646e5618",
+        "http://www.loc.gov/resource/rbc.2023rosen649373index/",
+        "http://www.loc.gov/resource/rbc.2023rosen649373plates/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.649373",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.649373index",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.649373plates"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "incorporated printsellers' association (london, england)",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "19??",
+      "dates": [
+        "[1900 TO 9999]"
+      ],
+      "description": [
+        "Includes: Memorandum and Articles of association and rules. Painters-engravers, 1847-1911 in 1 v. Description based on: 1892 to 1911. Rosenwald has: 1892-1911 in 1 v.; Index, 1847-1911 in 1 v. Continues: Printsellers' Association (London, England). Alphabetical list of engravings delcared at the offive of the Printsellers' Association ... Book-plate of Howard C. Levis. SERBIB/SERLOC merged record LAC knj 2019-09-23 update (2 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:47:18.052Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/84649373/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen649373index:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen649373index:0006/full/pct:6.25/0/default.jpg#h=303&w=260",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen649373index:0006/full/pct:12.5/0/default.jpg#h=607&w=520",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen649373index:0006/full/pct:25.0/0/default.jpg#h=1215&w=1040",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen649373index:0006/full/pct:50.0/0/default.jpg#h=2430&w=2081",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen649373index:0006/full/pct:100.0/0/default.jpg#h=4861&w=4162"
+      ],
+      "index": 31,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "11438128",
+        "2026-08-07t17:40:58.100000",
+        "http://www.loc.gov/resource/rbc0001.2023rosen649373plates",
+        "84649373",
+        "http://www.loc.gov/resource/rbc0001.2023rosen649373index"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "an alphabetical list of engravings declared at the office of the printsellers' association, london and the incorporated printsellers' association, london (london) 19??-????",
+        "lessing j. rosenwald collection"
+      ],
+      "score": 8.711534,
+      "shelf_id": "NE628 .I47a",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "prints, british",
+        "catalogs"
+      ],
+      "timestamp": "2026-08-19T10:44:04.096Z",
+      "title": "An alphabetical list of engravings declared at the office of the Printsellers' Association, London and the Incorporated Printsellers' Association, London",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/84649373/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49058401",
+        "http://www.loc.gov/item/49058401/",
+        "https://search.catalog.loc.gov/instances/09cf0692-4e48-5c12-9780-abca2ba465d7",
+        "http://www.loc.gov/resource/rbc.2007rosen0001/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0001.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "kloster millstatt"
+      ],
+      "date": "1150",
+      "dates": [
+        "1150"
+      ],
+      "description": [
+        "Early bindings in their original appearance are quite scarce. This spectacular survivor is made of white deerskin over boards of thick leather, now buckled. The stamps are place in vertical rows, within a border of small cross circles on the upper cover and of narrow rectangular vine stamps on the lower. Not all the stamps are clearly enough impressed for identification, but several of them are of familiar type dragons, stags, etc."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:13:33.302Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49058401/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:12.5/0/default.jpg#h=382&w=299",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:25.0/0/default.jpg#h=764&w=599",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:50.0/0/default.jpg#h=1529&w=1198",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:100.0/0/default.jpg#h=3059&w=2397"
+      ],
+      "index": 32,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c.",
+        "[germany]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:05.300000",
+        "49058401",
+        "http://www.loc.gov/resource/rbc0001.2007rosen0001"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Tractatus de spirituali aedificio"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 8.711534,
+      "shelf_id": "Rosenwald 1",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "mysticism",
+        "[germany]",
+        "washington (d.c.)",
+        "middle ages, 600",
+        "manuscripts, latin (medieval and modern)",
+        "history"
+      ],
+      "timestamp": "2026-08-26T15:22:01.685Z",
+      "title": "Exposicio mistica super exod[um]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/49058401/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49040110",
+        "http://www.loc.gov/item/49040110/",
+        "https://search.catalog.loc.gov/instances/5435ff8e-4968-5cb2-b02d-0e5862fd696d",
+        "http://www.loc.gov/resource/rbc.2010rosen0008/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0008"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "godefridus"
+      ],
+      "date": "1478",
+      "dates": [
+        "1478"
+      ],
+      "description": [
+        "Manuscript, on paper, 2 columns, rubricated. Leaves 1-12 misbound between leaves 25 and 26. Begins (leaf [1a]): Speculu[m] r[e]gu[m] co[m]pos[i]tu[m] p[er] Gotfridu[m] Viterbien[sem]; ends (leaf [16b]): Hic a Papa Hono[r]io in Basilica S[an]cti Petri coronat[us]. Et sic e[st] finis hui[us] op[er]is n[unc] laus Deo et o[mn]ib[us] s[an]ctis. Followed by the anonymous Tractatus de occultatione vitiorum sub specie virtutum, beginning (leaf [17a]): Incipit tractat[us] de occultac[i]on[e] vicio[rum] sub sp[eci]e virtutu[m]. Est via que videt[ur] hom[in]i r[e]cta nouissima; ending (leaf [26a]): De[us] prestare dignet[ur]. Explicit tractat[us] bon[us] et vtilis de occultac[i]on[e] vic[i]o[rum] sub sp[eci]e virtutu[m] anno D[omi]ni millesimo quadri[n]gentesimo septuagesimo octauo die Lune an[te] Do[min]ica[m] Palma[rum]. The commentarary to Godefridus' Speculum contains some variants and additions to the one published with the complete text in Monumenta Germaniae historica scriptorum, XXII, Hanover, 1872 (reprinted Leipzig, 1928), p. 21-93. Bound with Thomas Aquinas, Saint. Postilla in Job. [Esslingen] 1474. Copy 3. Library of Congress. Lessing J. Rosenwald collection, 8 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 162 Library of Congress. Rosenwald Collection (1954), 7 Also available in digital form on the Library of Congress Web site. Gift of Lessing J. Rosenwald, 1943-1975. LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:07:26.088Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49040110/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:6.25/0/default.jpg#h=338&w=243",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:12.5/0/default.jpg#h=677&w=487",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:25.0/0/default.jpg#h=1355&w=974",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:50.0/0/default.jpg#h=2711&w=1949",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:100.0/0/default.jpg#h=5422&w=3898"
+      ],
+      "index": 33,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "[germany.]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2010rosen0008",
+        "2026-08-24t17:27:03.700000",
+        "49040110"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 8.711534,
+      "shelf_id": "Rosenwald 8 Incun. 1474 .T45 Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "[germany.]"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "Speculum regum. Partial text and commentary",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/49040110/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038723",
+        "http://www.loc.gov/item/49038723/",
+        "https://search.catalog.loc.gov/instances/3d516447-3bf6-5222-9258-40d1b93f7629",
+        "http://www.loc.gov/resource/rbc.2010rosen0018/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0018.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "15??",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "Manuscript on paper. Leaves [3]-[66] numb. 132-195. Leaves [1]-[2], and [67]-[70] on different paper, in different, apparently later, handwriting. Leaves [1]-[2]: Vorred auf das Schempartbuch (rhymed). Leaves [3]-[66]: 64 full page colored drawings of the participants in the Schembart Carnival in N\u00fcrnberg, 1449-1539, with their names, a description of their costumes, and, for some years, an account of the most important events. Leaves [67]-[70]: Gesellentechen vnd Tantz, 1539; Letzte Sch\u00f6nparts Gesellschaft vnd Metzgers Dantz, 1539; Bericht von der Metger vnd Messerer Tantz, auch Vrsprung der Sch\u00f6nbarts Gesellschaft; Sch\u00f6nbarts Krieg, 1503. LC copy bound with Copy 2 of: Solis, Virgil. Wappenb\u00fcchlein. [1555]. Library of Congress. Lessing J. Rosenwald collection, 18 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 167 Library of Congress. Rosenwald Collection (1954), 13 Also available in digital form on the Library of Congress Web site. LAC knj 2019-09-25 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:12.448Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038723/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:6.25/0/default.jpg#h=316&w=252",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:12.5/0/default.jpg#h=632&w=505",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:25.0/0/default.jpg#h=1264&w=1010",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:50.0/0/default.jpg#h=2528&w=2020",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:100.0/0/default.jpg#h=5056&w=4041"
+      ],
+      "index": 34,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "germany",
+        "nuremberg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2010rosen0018",
+        "2026-08-24t17:27:02.300000",
+        "49038723"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog"
+      ],
+      "score": 8.711534,
+      "shelf_id": "Rosenwald 18 NE654.S65 A47",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "social life and customs",
+        "germany",
+        "costume",
+        "carnival",
+        "nuremberg",
+        "nuremberg (germany)"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "Sch\u00f6nbartbuch",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/49038723/"
+    }
+  ],
+  "resource": {
+    "caption": "Page view",
+    "image": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0001q.jpg",
+    "pdf": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/2008rosen1892.pdf",
+    "segment_count": 1137,
+    "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/"
+  },
+  "resources": [
+    {
+      "caption": "Page view",
+      "image": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0001q.jpg",
+      "pdf": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/2008rosen1892.pdf",
+      "segment_count": 1137,
+      "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc0001.2008rosen1892/?sp=29"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "redout\u00e9, pierre joseph",
+        "thory, claude-antoine"
+      ],
+      "date": "1817",
+      "dates": [
+        "1817"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:51:09.792Z",
+      "group": [
+        "paprika-rbc",
+        "rbc/rosendgt",
+        "catalog-split-06",
+        "catalog",
+        "rosenwald-collection",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc0001.2008rosen1892/?sp=29",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0028q.jpg#h=450&w=600",
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0028r.jpg#h=3000&w=4000",
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2008/2008rosen1892/0028v.jpg#h=6000&w=8000"
+      ],
+      "index": 29,
+      "language": [
+        "french"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "0000000029",
+        "50049695",
+        "2026-08-07t17:59:18.400000"
+      ],
+      "number_lccn": [
+        "50049695"
+      ],
+      "number_page": [
+        "0000000029"
+      ],
+      "number_source_modified": [
+        "2026-08-07t17:59:18.400000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book selections",
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "tradition of science"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?sp=29"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc0001.2008rosen1892/"
+      ],
+      "shelf_id": "0029",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "roses"
+      ],
+      "timestamp": "2026-08-14T10:37:40.772Z",
+      "title": "Image 29 of Page view ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?sp=29"
+    }
+  ],
+  "timestamp": 1797005079164,
+  "type": "legacyzoom",
+  "viewer_pagination": {
+    "current": 29,
+    "first": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=1",
+    "from": 29,
+    "last": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=31",
+    "next": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=30",
+    "of": 1137,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=26"
+      },
+      {
+        "number": 27,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=27"
+      },
+      {
+        "number": 28,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=28"
+      },
+      {
+        "number": 29,
+        "url": null
+      },
+      {
+        "number": 30,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=30"
+      },
+      {
+        "number": 31,
+        "url": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=31"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=28",
+    "results": "29 - 29",
+    "to": 29,
+    "total": 1137
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=2&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=29",
+    "slideshow": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc0001.2008rosen1892/?fo=json&sp=29&st=text"
+  }
+}

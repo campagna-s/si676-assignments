@@ -1,0 +1,1921 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Virgil, Servius, A. 4. C., Donatus, T. C., Landino, C., Mancinelli, A., Calderino, D. [...] Lessing J. Rosenwald Collection. (1502) <cite>Opera cum commentariis Seruii Mauri Honorati grammatici: Aelii i.e. Tiberii Claudii Donati, Christofori Landini, Antonii Mancinelli & Domicii Calderini</cite>. [In ciuitate Argentenum, Impressum opera & impensa I. Grieninger] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/48041306/.",
+    "chicago": "Virgil, Active 4Th Century Servius, Tiberius Claudius Donatus, Cristoforo Landino, Antonio Mancinelli, Domizio Calderino, Sebastian Brant, Johann Gr\u00fcninger, Maffeo Vegio, and  Lessing J. Rosenwald Collection. <cite>Opera cum commentariis Seruii Mauri Honorati grammatici: Aelii i.e. Tiberii Claudii Donati, Christofori Landini, Antonii Mancinelli & Domicii Calderini</cite>. [In ciuitate Argentenum, Impressum opera & impensa I. Grieninger, 1502] Pdf. https://www.loc.gov/item/48041306/.",
+    "mla": "Virgil, et al. <cite>Opera cum commentariis Seruii Mauri Honorati grammatici: Aelii i.e. Tiberii Claudii Donati, Christofori Landini, Antonii Mancinelli & Domicii Calderini</cite>. [In ciuitate Argentenum, Impressum opera & impensa I. Grieninger, 1502] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/48041306/&gt;."
+  },
+  "item": {
+    "_version_": 1874858066098257920,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/48041306",
+      "http://www.loc.gov/item/48041306/",
+      "https://search.catalog.loc.gov/instances/7ee63e87-32e9-52cf-ad17-6d6fc5de6f29",
+      "http://www.loc.gov/resource/rbc.2019rosen0594/",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.0594"
+    ],
+    "call_number": [
+      "PA6801 .A2 1502"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Virgil",
+      "Servius, active 4th century",
+      "Donatus, Tiberius Claudius",
+      "Landino, Cristoforo, 1424-1504",
+      "Mancinelli, Antonio, 1452-approximately 1505",
+      "Calderino, Domizio, 1447-1478",
+      "Brant, Sebastian, 1458-1521",
+      "Gr\u00fcninger, Johann, -1532?, printer",
+      "Vegio, Maffeo, 1406 or 1407-1458",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "brant, sebastian": "https://www.loc.gov/search/?fa=contributor:brant,+sebastian&fo=json"
+      },
+      {
+        "calderino, domizio": "https://www.loc.gov/search/?fa=contributor:calderino,+domizio&fo=json"
+      },
+      {
+        "donatus, tiberius claudius": "https://www.loc.gov/search/?fa=contributor:donatus,+tiberius+claudius&fo=json"
+      },
+      {
+        "gr\u00fcninger, johann": "https://www.loc.gov/search/?fa=contributor:gr%C3%BCninger,+johann&fo=json"
+      },
+      {
+        "landino, cristoforo": "https://www.loc.gov/search/?fa=contributor:landino,+cristoforo&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "mancinelli, antonio": "https://www.loc.gov/search/?fa=contributor:mancinelli,+antonio&fo=json"
+      },
+      {
+        "servius": "https://www.loc.gov/search/?fa=contributor:servius&fo=json"
+      },
+      {
+        "vegio, maffeo": "https://www.loc.gov/search/?fa=contributor:vegio,+maffeo&fo=json"
+      },
+      {
+        "virgil": "https://www.loc.gov/search/?fa=contributor:virgil&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "In ciuitate Argenten[um], Impressum opera & impensa I. Grieninger, 1502]"
+    ],
+    "date": "1502",
+    "dates": [
+      {
+        "1502": "https://www.loc.gov/search/?dates=1502/1502&fo=json"
+      }
+    ],
+    "description": [
+      "Includes \"Maphei Veggij ... liber tredecim[us] additus duodecim Aeneidos libris\" and the minor poems attributed to Virgil. Edited by Sebastian Brant. LC copy has ms. notes. Blind stamped pigskin binding over wooden boards, dated 1598; clasps wanting. Library of Congress. Lessing J. Rosenwald collection, 594 Rosenwald Collection (1954 ed.) 428 LC copy has label: Ex bibliotheca D. Joh. Paul. Egidii Nitschii. LAC ael 2019-10-07 no edits (1 card)"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-29T11:39:05.069Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2019rosen0594/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/48041306#catalog-split-10"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Poetry"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-10",
+      "catalog",
+      "main-catalog-split-10"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/48041306/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:6.25/0/default.jpg#h=326&w=239",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:12.5/0/default.jpg#h=652&w=479",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:25.0/0/default.jpg#h=1305&w=959",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:50.0/0/default.jpg#h=2611&w=1918",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:100.0/0/default.jpg#h=5222&w=3836"
+    ],
+    "index": 113,
+    "item": {
+      "call_number": [
+        "PA6801 .A2 1502"
+      ],
+      "contributors": [
+        "Virgil",
+        "Servius, active 4th century",
+        "Donatus, Tiberius Claudius",
+        "Landino, Cristoforo, 1424-1504",
+        "Mancinelli, Antonio, 1452-approximately 1505",
+        "Calderino, Domizio, 1447-1478",
+        "Brant, Sebastian, 1458-1521",
+        "Gr\u00fcninger, Johann, -1532?, printer",
+        "Vegio, Maffeo, 1406 or 1407-1458",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "In ciuitate Argenten[um], Impressum opera & impensa I. Grieninger, 1502]"
+      ],
+      "date": "1502",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Poetry"
+      ],
+      "language": [
+        "lat"
+      ],
+      "medium": [
+        "ccccvii, xxxiiii p. illus. 31 cm."
+      ],
+      "notes": [
+        "Includes \"Maphei Veggij ... liber tredecim[us] additus duodecim Aeneidos libris\" and the minor poems attributed to Virgil.",
+        "Edited by Sebastian Brant.",
+        "LC copy has ms. notes. Blind stamped pigskin binding over wooden boards, dated 1598; clasps wanting.",
+        "Library of Congress. Lessing J. Rosenwald collection, 594",
+        "Rosenwald Collection (1954 ed.) 428",
+        "LC copy has label: Ex bibliotheca D. Joh. Paul. Egidii Nitschii.",
+        "LAC ael 2019-10-07 no edits (1 card)"
+      ],
+      "subjects": [
+        "Aeneas--(Legendary character)--Poetry",
+        "Pastoral poetry, Latin",
+        "Didactic poetry, Latin",
+        "Country life--Poetry",
+        "Agriculture--Poetry",
+        "Epic poetry, Latin",
+        "France--Strasbourg"
+      ],
+      "title": "Opera [cu[m] co[m]me[n]tariis Seruii Mauri Honorati gra[m]matici: Aelii (i.e. Tiberii Claudii) Donati, Christofori Landini, Antonii Mancinelli & Domicii Calderini"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "48041306",
+    "location": [
+      "france",
+      "strasbourg"
+    ],
+    "location_city": [
+      "strasbourg"
+    ],
+    "location_country": [
+      "france"
+    ],
+    "locations": [
+      {
+        "france": "https://www.loc.gov/search/?fa=location:france&fo=json"
+      },
+      {
+        "strasbourg": "https://www.loc.gov/search/?fa=location:strasbourg&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "strasbourg": "https://www.loc.gov/search/?fa=location_city:strasbourg&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "france": "https://www.loc.gov/search/?fa=location_country:france&fo=json"
+      }
+    ],
+    "medium": [
+      "ccccvii, xxxiiii p. illus. 31 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Includes \"Maphei Veggij ... liber tredecim[us] additus duodecim Aeneidos libris\" and the minor poems attributed to Virgil.",
+      "Edited by Sebastian Brant.",
+      "LC copy has ms. notes. Blind stamped pigskin binding over wooden boards, dated 1598; clasps wanting.",
+      "Library of Congress. Lessing J. Rosenwald collection, 594",
+      "Rosenwald Collection (1954 ed.) 428",
+      "LC copy has label: Ex bibliotheca D. Joh. Paul. Egidii Nitschii.",
+      "LAC ael 2019-10-07 no edits (1 card)"
+    ],
+    "number": [
+      "6192482",
+      "http://www.loc.gov/resource/rbc0001.2019rosen0594",
+      "48041306",
+      "2026-08-26t13:27:26"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2019rosen0594"
+    ],
+    "number_lccn": [
+      "48041306"
+    ],
+    "number_oclc": [
+      "6192482"
+    ],
+    "number_source_modified": [
+      "2026-08-26t13:27:26"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/48041306/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/48041306/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/48041306/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6612,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29926,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1903040,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 903,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2019rosen0594/2019rosen0594.pdf",
+        "representative_index": 3,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "PA6801 .A2 1502",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "didactic poetry, latin",
+      "epic poetry, latin",
+      "aeneas",
+      "pastoral poetry, latin",
+      "france",
+      "country life",
+      "strasbourg",
+      "legendary character)",
+      "poetry",
+      "agriculture"
+    ],
+    "subject_headings": [
+      "Aeneas--(Legendary character)--Poetry",
+      "Pastoral poetry, Latin",
+      "Didactic poetry, Latin",
+      "Country life--Poetry",
+      "Agriculture--Poetry",
+      "Epic poetry, Latin",
+      "France--Strasbourg"
+    ],
+    "subjects": [
+      {
+        "aeneas": "https://www.loc.gov/search/?fa=subject:aeneas&fo=json"
+      },
+      {
+        "agriculture": "https://www.loc.gov/search/?fa=subject:agriculture&fo=json"
+      },
+      {
+        "country life": "https://www.loc.gov/search/?fa=subject:country+life&fo=json"
+      },
+      {
+        "didactic poetry, latin": "https://www.loc.gov/search/?fa=subject:didactic+poetry,+latin&fo=json"
+      },
+      {
+        "epic poetry, latin": "https://www.loc.gov/search/?fa=subject:epic+poetry,+latin&fo=json"
+      },
+      {
+        "france": "https://www.loc.gov/search/?fa=subject:france&fo=json"
+      },
+      {
+        "legendary character)": "https://www.loc.gov/search/?fa=subject:legendary+character%29&fo=json"
+      },
+      {
+        "pastoral poetry, latin": "https://www.loc.gov/search/?fa=subject:pastoral+poetry,+latin&fo=json"
+      },
+      {
+        "poetry": "https://www.loc.gov/search/?fa=subject:poetry&fo=json"
+      },
+      {
+        "strasbourg": "https://www.loc.gov/search/?fa=subject:strasbourg&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-29T11:46:23.424Z",
+    "title": "Opera [cu[m] co[m]me[n]tariis Seruii Mauri Honorati gra[m]matici: Aelii (i.e. Tiberii Claudii) Donati, Christofori Landini, Antonii Mancinelli & Domicii Calderini",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/48041306/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49030812",
+        "http://www.loc.gov/item/49030812/",
+        "https://search.catalog.loc.gov/instances/8f337632-0611-5c77-95fd-7fe2680306ed",
+        "http://www.loc.gov/resource/rbc.2023rosen1599v02/",
+        "http://www.loc.gov/resource/rbc.2023rosen1599v01/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1599v01",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1599v02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "virgil",
+        "bodoni, giambattista",
+        "donatus, tiberius claudius",
+        "lessing j. rosenwald collection (library of congress)",
+        "stamperia reale (parma, italy)"
+      ],
+      "date": "1793",
+      "dates": [
+        "1793"
+      ],
+      "description": [
+        "200 copies printed. \"Tib. Clavdii Donati De P. Vergilii Maronis vita\": v. 2, p. [i]-xii. Library of Congress. Lessing J. Rosenwald collection, 1599 LAC ael 2019-10-07 update (1 card) LAC ddw 2022-03-08 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:45:51.521Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49030812/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1599v01:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1599v01:0008/full/pct:6.25/0/default.jpg#h=437&w=312",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1599v01:0008/full/pct:12.5/0/default.jpg#h=875&w=624",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1599v01:0008/full/pct:25.0/0/default.jpg#h=1751&w=1248",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1599v01:0008/full/pct:50.0/0/default.jpg#h=3502&w=2496",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1599v01:0008/full/pct:100.0/0/default.jpg#h=7004&w=4992"
+      ],
+      "index": 113,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "italy",
+        "parma"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2023rosen1599v02",
+        "2026-08-07t17:40:58.200000",
+        "1866976",
+        "49030812",
+        "http://www.loc.gov/resource/rbc0001.2023rosen1599v01"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 52.7954,
+      "shelf_id": "PA6801 .A2 1793",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "didactic poetry, latin",
+        "italy",
+        "parma",
+        "epic poetry, latin",
+        "early works to 1800",
+        "aeneas",
+        "pastoral poetry, latin",
+        "country life",
+        "legendary character)",
+        "poetry",
+        "agriculture"
+      ],
+      "timestamp": "2026-08-19T10:38:20.277Z",
+      "title": "Opera",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49030812/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50046498",
+        "http://www.loc.gov/item/50046498/",
+        "https://search.catalog.loc.gov/instances/c1e9497b-4202-59ff-9a8c-1426c29327e0",
+        "http://www.loc.gov/resource/rbc.2023rosen1548/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1548"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "virgil",
+        "dryden, john",
+        "tonson, jacob"
+      ],
+      "date": "1697",
+      "dates": [
+        "1697"
+      ],
+      "description": [
+        "Title page printed in red and black. English Short Title Catalog (ESTC), R26296 Library of Congress. Lessing J. Rosenwald collection, 1548 LAC ael 2019-10-08 update (1 card) LAC ddw 2022-03-07 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:43:30.531Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-04",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50046498/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1548:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1548:0008/full/pct:6.25/0/default.jpg#h=444&w=291",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1548:0008/full/pct:12.5/0/default.jpg#h=889&w=583",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1548:0008/full/pct:25.0/0/default.jpg#h=1778&w=1167",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1548:0008/full/pct:50.0/0/default.jpg#h=3557&w=2335",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen1548:0008/full/pct:100.0/0/default.jpg#h=7114&w=4671"
+      ],
+      "index": 114,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england",
+        "london"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2023rosen1548",
+        "2430799",
+        "50046498",
+        "2026-09-18t11:22:39"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 47.589176,
+      "shelf_id": "PA6807.A1 D7 1697",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "didactic poetry, latin",
+        "virgil",
+        "london",
+        "epic poetry, latin",
+        "early works to 1800",
+        "aeneas",
+        "pastoral poetry, latin",
+        "england",
+        "country life",
+        "legendary character)",
+        "translations into english",
+        "poetry",
+        "agriculture"
+      ],
+      "timestamp": "2026-10-07T13:55:32.570Z",
+      "title": "The works of Virgil: containing his Pastorals, Georgics, and \u00c6neis",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/50046498/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/40023915/",
+        "http://lccn.loc.gov/40023915",
+        "http://books.google.com/books?id=WNAWAAAAYAAJ&dq=virgil%20bucolics%201882&pg=PA14-IA1#v=onepage&q&f=false"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "osborn, v. r.",
+        "virgil",
+        "hart, levi"
+      ],
+      "date": "1882",
+      "dates": [
+        "1882"
+      ],
+      "description": [
+        "LAC ael 2019-10-07 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T21:05:42.339Z",
+      "group": [
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/40023915",
+      "image_url": [],
+      "index": 115,
+      "language": [
+        "english"
+      ],
+      "number": [
+        "40023915",
+        "2021-05-05t07:10:57"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 47.413223,
+      "shelf_id": "PA6807.A1 H37 1882 PA6801 .A2 1882",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "didactic poetry, latin",
+        "virgil",
+        "epic poetry, latin",
+        "poetry",
+        "aeneas",
+        "pastoral poetry, latin",
+        "country life",
+        "legendary character)",
+        "translations into english",
+        "agriculture"
+      ],
+      "timestamp": "2023-07-14T09:57:33.124Z",
+      "title": "The works of P. Virgilius Maro : with the original text reduced to the natural order of construction; and an interlinear translation, as nearly literal as the idiomatic difference of the Latin and English languages will allow",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/40023915"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/17010239",
+        "http://www.loc.gov/item/17010239/",
+        "http://www.loc.gov/resource/gdcmassbookdig.virgilinenglishr00virg/",
+        "http://www.loc.gov/resource/scd0001.00030938781/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00030938781"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "singleton, robert corbet",
+        "virgil"
+      ],
+      "date": "1871",
+      "dates": [
+        "1871"
+      ],
+      "description": [
+        "Published also under title: The works of Virgil, closely rendered into English rhythum ... London, 1855. Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-29T07:54:37.518Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/17010239/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:virgilinenglishr00virg:virgilinenglishr00virg_0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:virgilinenglishr00virg:virgilinenglishr00virg_0007/full/pct:12.5/0/default.jpg#h=472&w=314",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:virgilinenglishr00virg:virgilinenglishr00virg_0007/full/pct:25.0/0/default.jpg#h=945&w=628",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:virgilinenglishr00virg:virgilinenglishr00virg_0007/full/pct:50.0/0/default.jpg#h=1890&w=1256",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:virgilinenglishr00virg:virgilinenglishr00virg_0007/full/pct:100.0/0/default.jpg#h=3780&w=2512"
+      ],
+      "index": 116,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2019-01-19t10:13:17",
+        "24813064",
+        "17010239"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "selected digitized books",
+        "catalog",
+        "general collections"
+      ],
+      "score": 38.87764,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/virgilinenglishr00virg/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "didactic poetry, latin",
+        "virgil",
+        "epic poetry, latin",
+        "pastoral poetry, latin",
+        "aeneas",
+        "country life",
+        "legendary character)",
+        "translations into english",
+        "poetry",
+        "agriculture"
+      ],
+      "timestamp": "2025-08-29T11:42:10.943Z",
+      "title": "Virgil in English rhythm. With illustrations from the British poets, from Chaucer to Cowper.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/17010239/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/30015873",
+        "http://www.loc.gov/item/30015873/",
+        "http://www.loc.gov/resource/gdcmassbookdig.worksofpubliusvi00virg/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00030606164",
+        "http://www.loc.gov/resource/scd0001.00030606164/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "thompson, henry",
+        "bryce, archibald hamilton",
+        "virgil",
+        "wagner, philipp"
+      ],
+      "date": "1857",
+      "dates": [
+        "1857"
+      ],
+      "description": [
+        "Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-30T08:30:51.848Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/30015873/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofpubliusvi00virg:worksofpubliusvi00virg_0011/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofpubliusvi00virg:worksofpubliusvi00virg_0011/full/pct:12.5/0/default.jpg#h=428&w=246",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofpubliusvi00virg:worksofpubliusvi00virg_0011/full/pct:25.0/0/default.jpg#h=856&w=492",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofpubliusvi00virg:worksofpubliusvi00virg_0011/full/pct:50.0/0/default.jpg#h=1712&w=985",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofpubliusvi00virg:worksofpubliusvi00virg_0011/full/pct:100.0/0/default.jpg#h=3424&w=1970"
+      ],
+      "index": 117,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "30015873",
+        "2019-02-24t10:10:04"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "selected digitized books",
+        "catalog",
+        "general collections"
+      ],
+      "score": 38.87764,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/worksofpubliusvi00virg/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "didactic poetry, latin",
+        "epic poetry, latin",
+        "pastoral poetry, latin",
+        "aeneas",
+        "country life",
+        "legendary character)",
+        "poetry",
+        "agriculture"
+      ],
+      "timestamp": "2025-08-30T10:43:42.846Z",
+      "title": "The works of Publius Virgilius Maro, from the text of Heyne and Wagner. With English notes, a metrical index, and an epitome of Wagner's Qu\u00e6stiones Virgilian\u00e6.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/30015873/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/43037742",
+        "http://www.loc.gov/item/43037742/",
+        "http://www.loc.gov/resource/gdcmassbookdig.worksofvirg00virg/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00030938884",
+        "http://www.loc.gov/resource/scd0001.00030938884/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "virgil",
+        "dryden, john"
+      ],
+      "date": "1869",
+      "dates": [
+        "1869"
+      ],
+      "description": [
+        "Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-30T08:01:27.923Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/43037742/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofvirg00virg:worksofvirg00virg_0009/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofvirg00virg:worksofvirg00virg_0009/full/pct:12.5/0/default.jpg#h=430&w=244",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofvirg00virg:worksofvirg00virg_0009/full/pct:25.0/0/default.jpg#h=861&w=489",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofvirg00virg:worksofvirg00virg_0009/full/pct:50.0/0/default.jpg#h=1723&w=978",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:worksofvirg00virg:worksofvirg00virg_0009/full/pct:100.0/0/default.jpg#h=3447&w=1956"
+      ],
+      "index": 118,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "43037742",
+        "2018-12-28t11:43:37"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "selected digitized books",
+        "catalog",
+        "general collections"
+      ],
+      "score": 38.87764,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/worksofvirg00virg/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "didactic poetry, latin",
+        "virgil",
+        "epic poetry, latin",
+        "pastoral poetry, latin",
+        "aeneas",
+        "country life",
+        "legendary character)",
+        "translations into english",
+        "poetry",
+        "agriculture"
+      ],
+      "timestamp": "2025-08-30T10:43:42.846Z",
+      "title": "The works of Virgil.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/43037742/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-10",
+      "catalog",
+      "main-catalog-split-10",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-04",
+      "rbc/scd",
+      "main-catalog-split-04",
+      "rare-book-scan-on-demand-new",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "main-catalog",
+      "paprika-iabooks",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "gmd.mar",
+      "catalog-split-15",
+      "general-maps",
+      "main-catalog-split-15",
+      "sgppanama/dlc",
+      "world-newspapers",
+      "cph",
+      "miscellaneous-items-high-demand",
+      "catalog-split-09",
+      "main-catalog-split-09"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2019rosen0594",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.0089445114135742,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2019rosen0594/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=113",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "113"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=113",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 113,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797004817.4272916,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "5221",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0113.jp2",
+      "segment_title": "",
+      "size": 2952803,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2019rosen0594/0113.jp2",
+      "width": "3774"
+    },
+    {
+      "height": 5221,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:100.0/0/default.jpg",
+      "width": 3774
+    },
+    {
+      "height": 2610,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:50.0/0/default.jpg",
+      "width": 1887
+    },
+    {
+      "height": 1305,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:25.0/0/default.jpg",
+      "width": 943
+    },
+    {
+      "height": 652,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:12.5/0/default.jpg",
+      "width": 471
+    },
+    {
+      "height": 326,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:6.25/0/default.jpg",
+      "width": 235
+    }
+  ],
+  "pagination": {
+    "current": 113,
+    "first": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=1",
+    "from": 113,
+    "last": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=115",
+    "next": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=114",
+    "of": 903,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=110"
+      },
+      {
+        "number": 111,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=111"
+      },
+      {
+        "number": 112,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=112"
+      },
+      {
+        "number": 113,
+        "url": null
+      },
+      {
+        "number": 114,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=114"
+      },
+      {
+        "number": 115,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=115"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=112",
+    "results": "113 - 113",
+    "to": 113,
+    "total": 903
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2015591053",
+        "http://www.loc.gov/item/2015591053/",
+        "https://search.catalog.loc.gov/instances/3bfaff81-d16e-5095-886d-5acce0529d6b",
+        "https://hdl.loc.gov/loc.gmd/g5831s.fi000110t",
+        "http://www.loc.gov/resource/g5831s.fi000110t/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "american photo-lithographic company",
+        "fillmore, millard",
+        "schedler, j. (joseph)",
+        "steiger, ernst"
+      ],
+      "date": "1870",
+      "dates": [
+        "1870"
+      ],
+      "description": [
+        "Shows the area of northeastern France where the Franco-Prussian War (1870-71) was in progress. Does not show battle/troop positions or military features. Covers the regions of Paris, Metz, Strasbourg, and the Rhine Valley. Relief shown by shading. Title from bottom of sheet recto. \"Enterred [thus] according to act of Congress in the year 1870 by E. Steiger, in the office of the Librarian of Congress at Washington, D.C.\" Signed in ink script on cover: Millard Fillmore, Sept. 9, 1870, No. 110. T. [and] Millard Fillmore, Sep't 9, 1870, .75. LC copy imperfect: Use-worn, torn at fold lines, cover is taped to sheet verso. Includes index to Strasbourg points-of-interest and city coat-of-arms. City insets: Metz [with city wall] -- Paris [metro-area including ring of fortresses] -- Strasbourg [with city wall]. Texts, title panel, and publisher's advertisements on cover. Available also through the Library of Congress Web site as a raster image. Text on cover in English and German."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:51.697Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-15",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015591053/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5831/g5831s/fi000110t.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5831/g5831s/fi000110t.gif#h=150&w=190",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5831:g5831s:fi000110t/full/pct:12.5/0/default.jpg#h=823&w=1045",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5831:g5831s:fi000110t/full/pct:25/0/default.jpg#h=1647&w=2090"
+      ],
+      "index": 113,
+      "language": [
+        "german",
+        "english"
+      ],
+      "location": [
+        "strasbourg region",
+        "paris metropolitan area",
+        "france",
+        "strasbourg",
+        "paris region",
+        "metz",
+        "metz region"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t07:49:08.200000",
+        "sheet",
+        "2018-09-13t16:19:03",
+        "2015591053"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Schedler's topographical map of the seat of war : with plans of the fortresses of Paris, Metz and Strasbourg : printed in 3 colors",
+        "Schedler's topographical map of the seat of war :"
+      ],
+      "partof": [
+        "general maps",
+        "military battles and campaigns",
+        "geography and map division",
+        "catalog"
+      ],
+      "score": 18.78762,
+      "shelf_id": "G5831.S56 1870 .S3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "strasbourg region",
+        "fortification",
+        "topographic maps",
+        "paris metropolitan area",
+        "military maps",
+        "maps",
+        "france",
+        "strasbourg",
+        "paris region",
+        "franco-prussian war",
+        "metz",
+        "metz region",
+        "city walls"
+      ],
+      "timestamp": "2026-04-29T16:09:11.150Z",
+      "title": "Topographical map of the seat of war in Europe / by the American Photo-Lithographic Co. (Osborne's process) ; reproduced from original drawings compiled from the latest & most authentic sources by J. Schedler",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2015591053/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2022270747/1880-10-03/ed-1/",
+        "http://www.loc.gov/resource/2022270747/1880-10-03/ed-1/"
+      ],
+      "batch": [
+        "dlc_panamafilm4_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1880-10-03",
+      "dates": [
+        "1880-10-03"
+      ],
+      "description": [
+        "Paris"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-02T13:13:06.488Z",
+      "group": [
+        "sgppanama/dlc",
+        "world-newspapers"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2022270747/1880-10-03/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_panamafilm4_ver02:data:2022270747:00517179644:1880100301:0003/full/pct:6.25/0/default.jpg#h=321&w=234",
+        "https://tile.loc.gov/image-services/iiif/service:sgp:sgpbatches:batch_dlc_panamafilm4_ver02:data:2022270747:00517179644:1880100301:0003/full/pct:12.5/0/default.jpg#h=642&w=469"
+      ],
+      "index": 114,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "00517179644",
+        "1",
+        "2022270747"
+      ],
+      "numeric_shelf_id": 188010031,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "le journal de la bourse (paris) 1877-1??? [online resource]",
+        "world newspapers",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 17.243975,
+      "shelf_id": "2022270747, 1880-10-03, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "newspapers",
+        "paris",
+        "france",
+        "paris (france)"
+      ],
+      "timestamp": "2026-02-02T15:47:13.511Z",
+      "title": "Le journal de la bourse (Paris), October 3, 1880",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/2022270747/1880-10-03/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/92517552/",
+        "http://www.loc.gov/item/92517552/",
+        "http://www.loc.gov/pictures/item/92517552/",
+        "https://www.loc.gov/pictures/collection/cph/item/92517552/",
+        "http://www.loc.gov/pictures/collection/cph/item/92517552/",
+        "http://www.loc.gov/resource/cph.3b41430/",
+        "http://lccn.loc.gov/92517552",
+        "https://hdl.loc.gov/loc.pnp/cph.3b41430"
+      ],
+      "campaigns": [],
+      "date": "1728-01-01",
+      "dates": [
+        "1728"
+      ],
+      "description": [
+        "1 print : engraving and text."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T15:18:39.559Z",
+      "group": [
+        "cph",
+        "catalog-split-04",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92517552/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41430_150px.jpg#h=150&w=111",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41430t.gif#h=150&w=111",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41430r.jpg#h=640&w=475"
+      ],
+      "index": 115,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "strasbourg"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/92517552",
+        "92517552",
+        "http://www.loc.gov/item/11607865",
+        "2013-07-01t12:02:36"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 13.320549,
+      "shelf_id": "Illus. in QD25.R6 [Rare Book RR]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "supernatural beings",
+        "engravings",
+        "book illustrations",
+        "france",
+        "strasbourg",
+        "alchemy"
+      ],
+      "timestamp": "2022-05-02T11:56:51.231Z",
+      "title": "[Lion-headed serpent devouring its eagle-headed tail entwined about faces representing an alchemical combination of mercury and sulfer, an emblem of the unity of all matter]",
+      "url": "https://www.loc.gov/item/92517552/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/92517557/",
+        "http://www.loc.gov/item/92517557/",
+        "http://www.loc.gov/pictures/item/92517557/",
+        "https://www.loc.gov/pictures/collection/cph/item/92517557/",
+        "http://www.loc.gov/pictures/collection/cph/item/92517557/",
+        "http://www.loc.gov/resource/cph.3b41434/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b41434",
+        "http://lccn.loc.gov/92517557"
+      ],
+      "campaigns": [],
+      "date": "1500-01-01",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "1 print : woodcut."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T02:05:11.574Z",
+      "group": [
+        "cph",
+        "catalog-split-09",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92517557/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41434_150px.jpg#h=150&w=111",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41434t.gif#h=150&w=111",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41434r.jpg#h=640&w=474"
+      ],
+      "index": 116,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "strasbourg"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/92517557",
+        "2017-09-21t10:06:59",
+        "http://www.loc.gov/item/11607870",
+        "92517557"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 13.320549,
+      "shelf_id": "Illus. in Incun. 1500.B78 Rosenwald Coll. 202 [Rare Book RR]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "frontispieces",
+        "gardens",
+        "scientific equipment",
+        "france",
+        "strasbourg",
+        "medicinal plants",
+        "woodcuts"
+      ],
+      "timestamp": "2022-05-02T11:57:24.903Z",
+      "title": "[Garden with people and apparatus for distilling a plant's medicinal essences]",
+      "url": "https://www.loc.gov/item/92517557/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2017660020/",
+        "http://www.loc.gov/item/2017660020/",
+        "http://www.loc.gov/pictures/item/2017660020/",
+        "https://www.loc.gov/pictures/collection/cph/item/2017660020/",
+        "http://www.loc.gov/pictures/collection/cph/item/2017660020/",
+        "http://www.loc.gov/resource/ppmsca.52512/",
+        "http://lccn.loc.gov/2017660020",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.52512"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "photoglob co."
+      ],
+      "date": "1890-01-01",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : color photochrom ; sheet 17 x  23 cm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T02:20:53.414Z",
+      "group": [
+        "cph",
+        "catalog-split-08",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017660020/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52500/52512_150px.jpg#h=150&w=110",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52500/52512r.jpg#h=640&w=471",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/52500/52512v.jpg#h=1024&w=754"
+      ],
+      "index": 117,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "strasbourg"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017660020",
+        "2017-07-17t10:51:33",
+        "sheet",
+        "http://www.loc.gov/item/19780338"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "photochrom prints",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division",
+        "catalog",
+        "lot 14184",
+        "miscellaneous items in high demand"
+      ],
+      "score": 13.320549,
+      "shelf_id": "LOT 14184, no. 245 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "cath\u00e9drale de strasbourg",
+        "cathedrals",
+        "photochrom prints",
+        "france",
+        "color",
+        "protestant churches",
+        "strasbourg",
+        "eglise saint-thomas (strasbourg, france)"
+      ],
+      "timestamp": "2022-05-02T08:00:24.887Z",
+      "title": "Strasbourg. L'Eglise St. Thomas et la Cath\u00e9drale. Strassburg Thomaskirche & M\u00fcnster.",
+      "url": "https://www.loc.gov/item/2017660020/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/92517397/",
+        "http://www.loc.gov/item/92517397/",
+        "http://www.loc.gov/pictures/item/92517397/",
+        "https://www.loc.gov/pictures/collection/cph/item/92517397/",
+        "http://www.loc.gov/pictures/collection/cph/item/92517397/",
+        "http://www.loc.gov/resource/cph.3b41404/",
+        "http://lccn.loc.gov/92517397",
+        "https://hdl.loc.gov/loc.pnp/cph.3b41404"
+      ],
+      "campaigns": [],
+      "date": "1500-01-01",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "1 print : engraving with text."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-24T21:36:19.419Z",
+      "group": [
+        "cph",
+        "catalog-split-11",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92517397/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41404_150px.jpg#h=150&w=103",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41404t.gif#h=150&w=103",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41404r.jpg#h=640&w=441"
+      ],
+      "index": 118,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "strasbourg"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/92517397",
+        "2012-10-02t15:32:54",
+        "http://www.loc.gov/item/11607729",
+        "92517397"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 13.320549,
+      "shelf_id": "Illus. in Incun. 1500.B8 Rosenwald Coll. 204 [Rare Book RR]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "engravings",
+        "book illustrations",
+        "france",
+        "sick persons",
+        "physicians",
+        "strasbourg",
+        "plagues"
+      ],
+      "timestamp": "2022-05-02T11:56:51.231Z",
+      "title": "[Plague victim in bed pointing out to three physicians the swell or boil under his armpit]",
+      "url": "https://www.loc.gov/item/92517397/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2019rosen0594"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2019rosen0594/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2019rosen0594",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2019rosen0594/2019rosen0594.pdf",
+    "representative_index": 3,
+    "segment_count": 903,
+    "url": "https://www.loc.gov/resource/rbc.2019rosen0594/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2019rosen0594"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2019rosen0594/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0004/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2019rosen0594",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2019rosen0594/2019rosen0594.pdf",
+      "representative_index": 3,
+      "segment_count": 903,
+      "url": "https://www.loc.gov/resource/rbc.2019rosen0594/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2019rosen0594/?sp=113"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "virgil",
+        "servius",
+        "vegio, maffeo",
+        "calderino, domizio",
+        "mancinelli, antonio",
+        "brant, sebastian",
+        "landino, cristoforo",
+        "donatus, tiberius claudius",
+        "lessing j. rosenwald collection (library of congress)",
+        "gr\u00fcninger, johann"
+      ],
+      "date": "1502",
+      "dates": [
+        "1502"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:39:05.069Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2019rosen0594/?sp=113",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:6.25/0/default.jpg#h=326&w=235",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:12.5/0/default.jpg#h=652&w=471",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:25.0/0/default.jpg#h=1305&w=943",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:50.0/0/default.jpg#h=2610&w=1887",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0594:0113/full/pct:100.0/0/default.jpg#h=5221&w=3774"
+      ],
+      "index": 113,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "france",
+        "strasbourg"
+      ],
+      "location_city": [
+        "strasbourg"
+      ],
+      "location_country": [
+        "france"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "6192482",
+        "48041306",
+        "0000000113",
+        "2026-08-26t13:27:26"
+      ],
+      "number_lccn": [
+        "48041306"
+      ],
+      "number_oclc": [
+        "6192482"
+      ],
+      "number_page": [
+        "0000000113"
+      ],
+      "number_source_modified": [
+        "2026-08-26t13:27:26"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?sp=113"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2019rosen0594/"
+      ],
+      "shelf_id": "113",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "didactic poetry, latin",
+        "epic poetry, latin",
+        "aeneas",
+        "pastoral poetry, latin",
+        "france",
+        "country life",
+        "strasbourg",
+        "legendary character)",
+        "poetry",
+        "agriculture"
+      ],
+      "timestamp": "2026-08-29T11:46:19.470Z",
+      "title": "Image 113 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?sp=113"
+    }
+  ],
+  "timestamp": 1797004818436,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 113,
+    "first": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=1",
+    "from": 113,
+    "last": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=115",
+    "next": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=114",
+    "of": 903,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=110"
+      },
+      {
+        "number": 111,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=111"
+      },
+      {
+        "number": 112,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=112"
+      },
+      {
+        "number": 113,
+        "url": null
+      },
+      {
+        "number": 114,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=114"
+      },
+      {
+        "number": 115,
+        "url": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=115"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=112",
+    "results": "113 - 113",
+    "to": 113,
+    "total": 903
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=3&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=2&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=5&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=113",
+    "slideshow": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=2&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2019rosen0594/?fo=json&sp=113&st=text"
+  }
+}

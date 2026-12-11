@@ -1,0 +1,1872 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Albertus, D. O., Albertus, M., Farfengo, B., Giles, O. R., Albertus Magnus, S. &amp; Lessing J. Rosenwald Collection. (1490) <cite>Opus Philosophie Naturalis</cite>. Brescia, Baptista Farfengo, 10 Sept. [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/47043534/.",
+    "chicago": "Albertus, De Orlam\u00fcnde, Magnus Albertus, Battista Farfengo, Of Rome Giles, Saint Albertus Magnus, and  Lessing J. Rosenwald Collection. <cite>Opus Philosophie Naturalis</cite>. Brescia, Baptista Farfengo, 10 Sept, 1490. Pdf. https://www.loc.gov/item/47043534/.",
+    "mla": "Albertus, De Orlam\u00fcnde, et al. <cite>Opus Philosophie Naturalis</cite>. Brescia, Baptista Farfengo, 10 Sept, 1490. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/47043534/&gt;."
+  },
+  "item": {
+    "_version_": 1874858479818113024,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/47043534",
+      "http://www.loc.gov/item/47043534/",
+      "https://search.catalog.loc.gov/instances/696639b9-ff5c-5b69-b545-3fccead59b25",
+      "http://www.loc.gov/resource/rbc.2020rosen0255/",
+      "https://hdl.loc.gov/loc.rbc/Rosenwald.0255.1"
+    ],
+    "call_number": [
+      "Incun. 1490 .A4 B765"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Albertus, de Orlam\u00fcnde, 1230-",
+      "Albertus, Magnus, Saint, 1193?-1280",
+      "Farfengo, Battista, active 1489-1500, printer",
+      "Giles, of Rome, Archbishop of Bourges, approximately 1243-1316",
+      "Albertus Magnus, Saint, 1193?-1280",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "albertus": "https://www.loc.gov/search/?fa=contributor:albertus&fo=json"
+      },
+      {
+        "farfengo, battista": "https://www.loc.gov/search/?fa=contributor:farfengo,+battista&fo=json"
+      },
+      {
+        "giles": "https://www.loc.gov/search/?fa=contributor:giles&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Brescia, Baptista Farfengo, 10 Sept. 1490."
+    ],
+    "date": "1490",
+    "dates": [
+      {
+        "1490": "https://www.loc.gov/search/?dates=1490/1490&fo=json"
+      }
+    ],
+    "description": [
+      "Title extracted from incipit on leaf [3a]. Illustrissimi philosophi & theologi: domini Albert Magni ... ac putile opus Philosophie naturalis: feliciter i[n]cipit. Now generally ascribed to Albertus of Orlam\u00fcnde, this work includes extracts from Albertus Magnus. Cf. Albertus, of Orlam\u00fcnde. Die Albert dem Grossen zugeschriebene Summa naturalium (Philosophia pauperum), M\u00fcnster, 1938, p. [42]-47. Includes excerpt from Aegidius Romanus' De regimine principum (leaves [51b-53b]) and Albertus Magnus' De virtute intellectiva (leaves [53b-54a]). LC copy: by imposition error, text of leaf [45a] appears also on the last page, which should be blank. Library of Congress. Lessing J. Rosenwald collection, 255 Goff, F.R. Incunabula in American libraries, A-296 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 504 (variation) Catalogue of books printed in the XVth century now in the British Museum, VII, p. 985 (IA.31203) Gesamtkatalog der Wiegendrucke 711 (variant Jena UB) Also available in digital form on the Library of Congress Web site."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-29T11:35:52.164Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2020rosen0255/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/47043534#catalog-split-14"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Incunabula--Italy--Brescia--1490"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-14",
+      "catalog",
+      "main-catalog-split-14"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/47043534/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:12.5/0/default.jpg#h=420&w=309",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:25.0/0/default.jpg#h=840&w=619",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:50.0/0/default.jpg#h=1680&w=1238",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:100.0/0/default.jpg#h=3361&w=2476"
+    ],
+    "index": 84,
+    "item": {
+      "call_number": [
+        "Incun. 1490 .A4 B765"
+      ],
+      "contributors": [
+        "Albertus, de Orlam\u00fcnde, 1230-",
+        "Albertus, Magnus, Saint, 1193?-1280",
+        "Farfengo, Battista, active 1489-1500, printer",
+        "Giles, of Rome, Archbishop of Bourges, approximately 1243-1316",
+        "Albertus Magnus, Saint, 1193?-1280",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "Brescia, Baptista Farfengo, 10 Sept. 1490."
+      ],
+      "date": "1490",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Incunabula--Italy--Brescia--1490"
+      ],
+      "language": [
+        "lat"
+      ],
+      "location": [
+        "Italy--Brescia"
+      ],
+      "medium": [
+        "[54] leaves (the first blank). woodcuts: 2 diagrs., printer's device. 20.8 cm. (4to)"
+      ],
+      "notes": [
+        "Title extracted from incipit on leaf [3a]. Illustrissimi philosophi & theologi: domini Albert Magni ... ac putile opus Philosophie naturalis: feliciter i[n]cipit.",
+        "Now generally ascribed to Albertus of Orlam\u00fcnde, this work includes extracts from Albertus Magnus. Cf. Albertus, of Orlam\u00fcnde. Die Albert dem Grossen zugeschriebene Summa naturalium (Philosophia pauperum), M\u00fcnster, 1938, p. [42]-47.",
+        "Includes excerpt from Aegidius Romanus' De regimine principum (leaves [51b-53b]) and Albertus Magnus' De virtute intellectiva (leaves [53b-54a]).",
+        "LC copy: by imposition error, text of leaf [45a] appears also on the last page, which should be blank.",
+        "Library of Congress. Lessing J. Rosenwald collection, 255",
+        "Goff, F.R. Incunabula in American libraries, A-296",
+        "Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 504 (variation)",
+        "Catalogue of books printed in the XVth century now in the British Museum, VII, p. 985 (IA.31203)",
+        "Gesamtkatalog der Wiegendrucke 711 (variant Jena UB)",
+        "Also available in digital form on the Library of Congress Web site."
+      ],
+      "subjects": [
+        "Philosophy--Early works to 1800",
+        "Italy--Brescia"
+      ],
+      "title": "Opus philosophie naturalis"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "47043534",
+    "location": [
+      "brescia",
+      "italy"
+    ],
+    "location_city": [
+      "brescia"
+    ],
+    "location_country": [
+      "italy"
+    ],
+    "locations": [
+      {
+        "brescia": "https://www.loc.gov/search/?fa=location:brescia&fo=json"
+      },
+      {
+        "italy": "https://www.loc.gov/search/?fa=location:italy&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "brescia": "https://www.loc.gov/search/?fa=location_city:brescia&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location_country:italy&fo=json"
+      }
+    ],
+    "medium": [
+      "[54] leaves (the first blank). woodcuts: 2 diagrs., printer's device. 20.8 cm. (4to)"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Title extracted from incipit on leaf [3a]. Illustrissimi philosophi & theologi: domini Albert Magni ... ac putile opus Philosophie naturalis: feliciter i[n]cipit.",
+      "Now generally ascribed to Albertus of Orlam\u00fcnde, this work includes extracts from Albertus Magnus. Cf. Albertus, of Orlam\u00fcnde. Die Albert dem Grossen zugeschriebene Summa naturalium (Philosophia pauperum), M\u00fcnster, 1938, p. [42]-47.",
+      "Includes excerpt from Aegidius Romanus' De regimine principum (leaves [51b-53b]) and Albertus Magnus' De virtute intellectiva (leaves [53b-54a]).",
+      "LC copy: by imposition error, text of leaf [45a] appears also on the last page, which should be blank.",
+      "Library of Congress. Lessing J. Rosenwald collection, 255",
+      "Goff, F.R. Incunabula in American libraries, A-296",
+      "Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 504 (variation)",
+      "Catalogue of books printed in the XVth century now in the British Museum, VII, p. 985 (IA.31203)",
+      "Gesamtkatalog der Wiegendrucke 711 (variant Jena UB)"
+    ],
+    "number": [
+      "http://www.loc.gov/resource/rbc0001.2020rosen0255",
+      "47043534",
+      "2026-08-26t13:27:27.700000"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2020rosen0255"
+    ],
+    "number_lccn": [
+      "47043534"
+    ],
+    "number_source_modified": [
+      "2026-08-26t13:27:27.700000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/47043534/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/47043534/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/47043534/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2774,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 5625,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 7240,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 333071,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 117,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:12.5/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0255/2020rosen0255.pdf",
+        "representative_index": 1,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the\u00a0<a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a>\u00a0(telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please\u00a0<a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.979448,
+    "shard": "08",
+    "shelf_id": "Incun. 1490 .A4 B765",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "italy",
+      "incunabula",
+      "early works to 1800",
+      "philosophy",
+      "brescia"
+    ],
+    "subject_headings": [
+      "Philosophy--Early works to 1800",
+      "Italy--Brescia"
+    ],
+    "subjects": [
+      {
+        "brescia": "https://www.loc.gov/search/?fa=subject:brescia&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "incunabula": "https://www.loc.gov/search/?fa=subject:incunabula&fo=json"
+      },
+      {
+        "italy": "https://www.loc.gov/search/?fa=subject:italy&fo=json"
+      },
+      {
+        "philosophy": "https://www.loc.gov/search/?fa=subject:philosophy&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-29T11:52:58.892Z",
+    "title": "Opus philosophie naturalis",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/47043534/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48041987",
+        "http://www.loc.gov/item/48041987/",
+        "https://search.catalog.loc.gov/instances/578e78bd-9d09-5f83-985d-a7f3c793fec4",
+        "http://www.loc.gov/resource/rbc.2019rosen0253/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0253.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "essling, victor mass\u00e9na",
+        "lessing j. rosenwald collection (library of congress)",
+        "farfengo, battista"
+      ],
+      "date": "1490",
+      "dates": [
+        "1490"
+      ],
+      "description": [
+        "Reichling and Sander describe the 1st leaf (t.p. in LC copy) as a blank. Library of Congress. Lessing J. Rosenwald collection, 253 Goff, F.R. Incunabula in American libraries, M-618 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 630 (variations) Sander, M. Livre \u00e0 figures italien depuis 1467 jusqu'\u00e0 1530, 4308 (variation) IGI 6511 Also available in digital form on the Library of Congress Web site. LC copy: superexlibris and monogram of Victor Mass\u00e9na, Prince d'Essling, on covers and spine."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:18:46.019Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48041987/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0253:0011/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0253:0011/full/pct:12.5/0/default.jpg#h=415&w=283",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0253:0011/full/pct:25.0/0/default.jpg#h=830&w=567",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0253:0011/full/pct:50.0/0/default.jpg#h=1660&w=1134",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0253:0011/full/pct:100.0/0/default.jpg#h=3321&w=2268"
+      ],
+      "index": 84,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "brescia",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2019rosen0253",
+        "2026-08-24t17:27:01.100000",
+        "48041987"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 38.87981,
+      "shelf_id": "Incun. 1490 .M5 BT675",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "mary",
+        "incunabula",
+        "early works to 1800",
+        "blessed virgin, saint",
+        "brescia",
+        "legends"
+      ],
+      "timestamp": "2026-08-26T15:42:01.367Z",
+      "title": "Miracoli dela Nostra Donna",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48041987/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058990",
+        "http://www.loc.gov/item/65058990/",
+        "https://search.catalog.loc.gov/instances/9c7d9aae-3b19-52d8-9486-d1f53ddcffdf",
+        "http://www.loc.gov/resource/rbc.2020rosen0254/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0254.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "lindeboom, a.",
+        "farfengo, battista",
+        "foulc, edmond"
+      ],
+      "date": "1490",
+      "dates": [
+        "1490"
+      ],
+      "description": [
+        "Printed in red and black. Library of Congress. Lessing J. Rosenwald collection, 254 Goff, F.R. Incunabula in American libraries, L-118a Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 1555 = 232 Catalogue of books printed in the XVth century now in the British Museum, VII, p. 984 (IA.31202) (variant) Also available in digital form on the Library of Congress Web site. LC copy: bookplates of E. Foulc and A. Lindeboom."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:35:52.164Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058990/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0254:0003/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0254:0003/full/pct:12.5/0/default.jpg#h=406&w=304",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0254:0003/full/pct:25.0/0/default.jpg#h=812&w=608",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0254:0003/full/pct:50.0/0/default.jpg#h=1624&w=1216",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0254:0003/full/pct:100.0/0/default.jpg#h=3248&w=2432"
+      ],
+      "index": 85,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "brescia",
+        "italy"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2026-08-26t13:27:27.400000",
+        "http://www.loc.gov/resource/rbc0001.2020rosen0254",
+        "65058990"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 36.489697,
+      "shelf_id": "Incun. 1490 .L44",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "faustinus",
+        "italy",
+        "incunabula",
+        "approximately 121",
+        "brescia",
+        "jovita",
+        "saint"
+      ],
+      "timestamp": "2026-08-29T11:52:58.892Z",
+      "title": "Legenda de Sancto Faustino e Jouita",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058990/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/48037377/",
+        "http://lccn.loc.gov/48037377",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0114",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0114/",
+        "http://www.loc.gov/resource/Rosenwald.0114/",
+        "http://www.loc.gov/resource/Rosenwald.0102.1/",
+        "http://www.loc.gov/item/48036727/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0102.1",
+        "http://lccn.loc.gov/48036727",
+        "http://www.loc.gov/resource/rbc0001.2018rosen0102/",
+        "http://lccn.loc.gov/48036749",
+        "http://www.loc.gov/item/48036749/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0243.1",
+        "http://www.loc.gov/item/48036826/",
+        "http://lccn.loc.gov/48036826",
+        "http://www.loc.gov/resource/Rosenwald.0243.1/",
+        "http://www.loc.gov/resource/rbc0001.2018rosen0243/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bonini, bonino",
+        "otto vollbehr collection (library of congress)",
+        "albertus",
+        "knoblochtzer, heinrich",
+        "sonnenberg, otto von",
+        "franciscus",
+        "rinuccini, alamanno",
+        "hist, johann",
+        "hist, konrad",
+        "guarino",
+        "plutarch",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1485",
+      "dates": [
+        "1485",
+        "1483"
+      ],
+      "description": [
+        "Latin distichs with German rhymed translation and Latin commentary. Library of Congress. Lessing J. Rosenwald collection, 114 Goff, F.R. Incunabula in American libraries, R-152 Hain, L. Repertorium bibliographicum, 6084 Catalogue of books printed in the XVth century now in the British Museum, II, p. 503 (IA.8695) Schramm, XVI, p. 10, 16, and illus. Also available in digital form on the Library of Congress Web site. LC copy: initials supplied in red, some in blue, initials and paragraph marks in red. Old stamped calf over boards, clasp broken. Provenance: Hanricus Calibi, Dominican monastery, Constance, 1551 (inscription); Otto von Sonnenberg, Bp. of Constance (arms). With: Plutarchus. Plutarci, philosophi, De virtutibus mulierum traductio. Brescia, 23 Mar. 1485.--Plutarchus. Spurious and doubtful works. De breuibus clarorum hominu[m] inter se contentionibus a Plutarcho collectis. Brescia, 29 Mar. 1485. Copy 2.--Albertus Magnus, Saint, Bp. of Ratisbon. Spurious and doubtful works. Secreta mulierum et virorum. [Strassburg, ca. 1483]. Bound together subsequent to publication."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T14:11:24.981Z",
+      "group": [
+        "rbc/scd",
+        "catalog-split-07",
+        "catalog",
+        "catalog-split-05",
+        "catalog-split-09",
+        "rare-book-scan-on-demand-new",
+        "main-catalog-split-07",
+        "main-catalog",
+        "main-catalog-split-05",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48036727/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2021/2021rosen0114/0001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2021/2021rosen0114/0001.gif#h=150&w=30",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2021:2021rosen0114:0001/full/pct:12.5/0/default.jpg#h=433&w=87",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2021:2021rosen0114:0001/full/pct:25/0/default.jpg#h=867&w=174",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2021:2021rosen0114:0001/full/pct:50/0/default.jpg#h=1734&w=349",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2021:2021rosen0114:0001/full/pct:100/0/default.jpg#h=3469&w=699"
+      ],
+      "index": 86,
+      "language": [
+        "german",
+        "latin"
+      ],
+      "location": [
+        "italy",
+        "speyer",
+        "germany",
+        "france",
+        "brescia",
+        "strasbourg"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "image/gif",
+        "application/pdf",
+        "image/tiff",
+        "text/plain"
+      ],
+      "number": [
+        "48037377",
+        "2021-07-13t16:33:11",
+        "48036727",
+        "48036826",
+        "2021-07-13t16:34:15",
+        "2021-07-13t16:33:54",
+        "2021-07-13t16:34:26",
+        "48036749"
+      ],
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 32.864677,
+      "shelf_id": "Incun. X .F7",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "speyer",
+        "incunabula",
+        "germany",
+        "early works to 1800",
+        "biography",
+        "immaculate conception",
+        "france",
+        "brescia",
+        "strasbourg"
+      ],
+      "timestamp": "2023-06-26T14:55:11.136Z",
+      "title": "De generatione Christi, sive Defensorium inviolatae castitatis B.V. Mariae.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48036727/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/77002401",
+        "http://www.loc.gov/item/77002401/",
+        "https://search.catalog.loc.gov/instances/debc6139-2988-5af4-9e2d-df8a3a783550",
+        "http://www.loc.gov/resource/rbc.2019rosen0828/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0828"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "perrins, charles william dyson",
+        "turlino, giacomo filippo",
+        "lessing j. rosenwald collection (library of congress)",
+        "turlino, damiano"
+      ],
+      "date": "1534",
+      "dates": [
+        "1534"
+      ],
+      "description": [
+        "Imprint from colophon. Library of Congress. Lessing J. Rosenwald collection, 828 EDIT 16, CNCE 35537 LC copy has bookplate of C.W. Dyson Perrins."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:38:24.199Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/77002401/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0828:0006/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0828:0006/full/pct:12.5/0/default.jpg#h=423&w=308",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0828:0006/full/pct:25.0/0/default.jpg#h=847&w=617",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0828:0006/full/pct:50.0/0/default.jpg#h=1694&w=1235",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019rosen0828:0006/full/pct:100.0/0/default.jpg#h=3388&w=2471"
+      ],
+      "index": 87,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "brescia",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-26t13:27:25.200000",
+        "77002401",
+        "http://www.loc.gov/resource/rbc0001.2019rosen0828"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 26.814919,
+      "shelf_id": "PQ4561.A1 L4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "faustinus",
+        "italy",
+        "approximately 121",
+        "brescia",
+        "jovita",
+        "saint"
+      ],
+      "timestamp": "2026-08-29T11:52:18.197Z",
+      "title": "Legenda ouero passione de li sancti martyri Faustino e Iouita caualieri de Christo",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/77002401/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/47043539",
+        "http://www.loc.gov/item/47043539/",
+        "https://search.catalog.loc.gov/instances/6fb060bf-65c2-5ab2-a113-0f3ea0df49e8",
+        "http://www.loc.gov/resource/rbc.2021rosen0284/",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0284/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "petri, johann",
+        "augustine",
+        "giles",
+        "ashburner, walter",
+        "lessing j. rosenwald collection (library of congress)",
+        "morgiani, lorenzo de"
+      ],
+      "date": "1493",
+      "dates": [
+        "1493"
+      ],
+      "description": [
+        "Title extracted from incipit (leaf [1a]) (t.p.): Incominciano li Capitoli di certa doctrina & decti notabili di frate Egidio, terzo co[m]pagno di san Francesco \"Sermone di sancto Augustino del vivere religioso\": leaves [19a-20b]. Library of Congress. Lessing J. Rosenwald collection, 284 Goff, F.R. Incunabula in American libraries, A-63 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 104 Gesamtkatalog der Wiegendrucke, 266 Sander, M. Livre \u00e0 figures italien depuis 1467 jusqu'\u00e0 1530, 48 Also available in digital form on the Library of Congress Web site. LC copy: Ashburner copy."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:11:31.845Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/47043539/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0284:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0284:0012/full/pct:12.5/0/default.jpg#h=427&w=291",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0284:0012/full/pct:25.0/0/default.jpg#h=855&w=582",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0284:0012/full/pct:50.0/0/default.jpg#h=1710&w=1164",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0284:0012/full/pct:100.0/0/default.jpg#h=3420&w=2329"
+      ],
+      "index": 88,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen0284",
+        "2026-08-24t13:45:53",
+        "47043539"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Incipit: Incominciano li Capitoli di certa doctrina et decti notabili di frate Egidio, terzo compagno di San Francesco",
+        "Capitoli di certa doctrina et decti notabili di frate Egidio, terzo compagno di San Francesco"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 25.587185,
+      "shelf_id": "Incun. X .A2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "incunabula",
+        "early works to 1800",
+        "devotional literature",
+        "florence"
+      ],
+      "timestamp": "2026-08-26T15:47:43.489Z",
+      "title": "Capitoli di certa doctrina & decti notabili di frate Egidio, terzo co[m]pagno di San Francesco",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/47043539/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/74018294",
+        "http://www.loc.gov/item/74018294/",
+        "https://search.catalog.loc.gov/instances/55ab60e0-5ca2-593a-b348-323d413b9ec6",
+        "http://www.loc.gov/resource/rbc.2017vollb18294/",
+        "https://hdl.loc.gov/loc.rbc/Vollbehr.18294.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "otto vollbehr collection (library of congress)",
+        "britannico, giacomo",
+        "anonymus neveleti",
+        "britanicus, angelus",
+        "aesop",
+        "walter"
+      ],
+      "date": "1485",
+      "dates": [
+        "1485"
+      ],
+      "description": [
+        "A metrical version of Fabulae Lib. I-IV by Anonymus Neveleti (Gualtherus Anglicus?). Title from first lines of text, leaf a1. Imprint from colophon. Signatures: a-b\u2078 c\u2076 (c6 blank) Device of Angelus Britannicus at colophon. Capital spaces with guide letters; one woodcut initial. LC copy bound in ms. waste from a vellum liturgical music ms. Wanting blank leaf c6. Scattered ms. notes throughout. Goff, F.R. Incunabula in American libraries, A-126 Gesamtkatalog der Wiegendrucke, 0038820N Incunabula Short Title Catalogue, ia00126000 Vollbehr Unknown Aesopus PA3855.A2 1485 formerly shelved under Incun. 1485 .A34. he18 2023-08-03"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:53:26.661Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/74018294/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017vollb18294:0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017vollb18294:0007/full/pct:12.5/0/default.jpg#h=449&w=331",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017vollb18294:0007/full/pct:25.0/0/default.jpg#h=899&w=663",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017vollb18294:0007/full/pct:50.0/0/default.jpg#h=1798&w=1326",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017vollb18294:0007/full/pct:100.0/0/default.jpg#h=3597&w=2653"
+      ],
+      "index": 89,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "brescia",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "74018294",
+        "2026-08-17t15:04:21.800000",
+        "http://www.loc.gov/resource/rbc0001.2017vollb18294"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "T iuuet & psit conatur pagina praesens",
+        "Ut iuvet et prosit conatur pagina praesens"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 25.359049,
+      "shelf_id": "PA3855 .A2 1485",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "translations into latin",
+        "italy",
+        "incunabula",
+        "fables, greek",
+        "brescia"
+      ],
+      "timestamp": "2026-08-19T09:36:45.677Z",
+      "title": "[V]t iuuet & p[ro]sit conatur pagina praesens : dulcius arrident seria picta iocis",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/74018294/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-14",
+      "catalog",
+      "main-catalog-split-14",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "rbc/scd",
+      "catalog-split-07",
+      "catalog-split-05",
+      "rare-book-scan-on-demand-new",
+      "main-catalog-split-07",
+      "main-catalog",
+      "main-catalog-split-05",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "pp_other",
+      "catalog-split-06",
+      "prints-and-photographs-other",
+      "main-catalog-split-06",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-02",
+      "main-catalog-split-02"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2020rosen0255",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.574845790863037,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2020rosen0255/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=84",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "84"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=84",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 84,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1797005047.9596822,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "3384",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0084.jp2",
+      "segment_title": "",
+      "size": 1246964,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0255/0084.jp2",
+      "width": "2459"
+    },
+    {
+      "height": 3384,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:100.0/0/default.jpg",
+      "width": 2459
+    },
+    {
+      "height": 1692,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:50.0/0/default.jpg",
+      "width": 1229
+    },
+    {
+      "height": 846,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:25.0/0/default.jpg",
+      "width": 614
+    },
+    {
+      "height": 423,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:12.5/0/default.jpg",
+      "width": 307
+    }
+  ],
+  "pagination": {
+    "current": 84,
+    "first": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=1",
+    "from": 84,
+    "last": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=86",
+    "next": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=85",
+    "of": 117,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=81"
+      },
+      {
+        "number": 82,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=82"
+      },
+      {
+        "number": 83,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=83"
+      },
+      {
+        "number": 84,
+        "url": null
+      },
+      {
+        "number": 85,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=85"
+      },
+      {
+        "number": 86,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=86"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=83",
+    "results": "84 - 84",
+    "to": 84,
+    "total": 117
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2025710858/",
+        "http://www.loc.gov/item/2025710858/",
+        "http://www.loc.gov/pictures/item/2025710858/",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08056",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08056",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08056",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08056",
+        "http://www.loc.gov/resource/pcrd.1b08056/",
+        "http://www.loc.gov/resource/pcrd.2b08056/",
+        "http://lccn.loc.gov/2025710858",
+        "https://search.catalog.loc.gov/instances/f2446382-c359-467d-98cb-9c410f99f915"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "1 print : photomechanical ; sheet 9 x 14 cm (postcard format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-17T15:09:45.236Z",
+      "group": [
+        "pp_other",
+        "catalog-split-06",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2025710858/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08056_150px.jpg#h=100&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08056r.jpg#h=427&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08056v.jpg#h=683&w=1024"
+      ],
+      "index": 84,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "italy",
+        "brescia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2025-12-30t19:33:34.900000",
+        "sheet",
+        "2025710858"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 17.14898,
+      "shelf_id": "PCRD 2 - Italy - Brescia, no. 4 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "logigas",
+        "postcards",
+        "italy",
+        "brescia"
+      ],
+      "timestamp": "2026-01-17T16:24:36.049Z",
+      "title": "Brescia - Loggia (Palazzo Comunale)",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2025710858/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2025710859/",
+        "http://www.loc.gov/item/2025710859/",
+        "http://www.loc.gov/pictures/item/2025710859/",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08057",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08057",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08057",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08057",
+        "http://www.loc.gov/resource/pcrd.1b08057/",
+        "http://www.loc.gov/resource/pcrd.2b08057/",
+        "http://lccn.loc.gov/2025710859",
+        "https://search.catalog.loc.gov/instances/fe0b205c-5262-441f-80f5-b16e47767610"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "1 print : photomechanical ; sheet 9 x 14 cm (postcard format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-17T13:57:16.503Z",
+      "group": [
+        "pp_other",
+        "catalog-split-07",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2025710859/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08057_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08057r.jpg#h=640&w=410",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08057v.jpg#h=1024&w=656"
+      ],
+      "index": 85,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "italy",
+        "brescia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "sheet",
+        "2025-12-30t19:33:36.500000",
+        "2025710859"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 17.14898,
+      "shelf_id": "PCRD 2 - Italy - Brescia, no. 5 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "postcards",
+        "brescia",
+        "fountains"
+      ],
+      "timestamp": "2026-01-17T16:24:36.049Z",
+      "title": "Brescia. Fontana Pallata",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2025710859/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2025710860/",
+        "http://www.loc.gov/item/2025710860/",
+        "http://www.loc.gov/pictures/item/2025710860/",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08058",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08058",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08058",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08058",
+        "http://www.loc.gov/resource/pcrd.1b08058/",
+        "http://www.loc.gov/resource/pcrd.2b08058/",
+        "http://lccn.loc.gov/2025710860",
+        "https://search.catalog.loc.gov/instances/96dec03c-9d12-405d-954d-83b5084e1ef8"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "1 print : photomechanical ; sheet 9 x 14 cm (postcard format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-17T13:47:12.441Z",
+      "group": [
+        "pp_other",
+        "catalog-split-15",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2025710860/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08058_150px.jpg#h=150&w=94",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08058r.jpg#h=640&w=402",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08058v.jpg#h=1024&w=643"
+      ],
+      "index": 86,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "italy",
+        "brescia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2025710860",
+        "sheet",
+        "2025-12-30t19:33:34.700000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 17.14898,
+      "shelf_id": "PCRD 2 - Italy - Brescia, no. 6 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "postcards",
+        "brescia",
+        "houses"
+      ],
+      "timestamp": "2026-01-17T16:24:36.049Z",
+      "title": "Brescia Monte Vecchio di Pieta",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2025710860/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2025710861/",
+        "http://www.loc.gov/item/2025710861/",
+        "http://www.loc.gov/pictures/item/2025710861/",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08059",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08059",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08059",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08059",
+        "http://www.loc.gov/resource/pcrd.1b08059/",
+        "http://www.loc.gov/resource/pcrd.2b08059/",
+        "http://lccn.loc.gov/2025710861",
+        "https://search.catalog.loc.gov/instances/7af845a4-9034-4ea5-8b94-6329fac0f39c"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "1 print : photomechanical ; sheet 9 x 14 cm (postcard format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-17T14:55:22.090Z",
+      "group": [
+        "pp_other",
+        "catalog-split-00",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-00"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2025710861/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08059_150px.jpg#h=99&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08059r.jpg#h=422&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08059v.jpg#h=675&w=1024"
+      ],
+      "index": 87,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "italy",
+        "brescia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2025710861",
+        "sheet",
+        "2025-12-30t19:33:50.400000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 17.14898,
+      "shelf_id": "PCRD 2 - Italy - Brescia, no. 7 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "postcards",
+        "castles & palaces",
+        "brescia"
+      ],
+      "timestamp": "2026-01-17T16:24:36.049Z",
+      "title": "Brescia - Ponte levatoio Visconteo in Castello",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2025710861/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2025710862/",
+        "http://www.loc.gov/item/2025710862/",
+        "http://www.loc.gov/pictures/item/2025710862/",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08060",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08060",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08060",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08060",
+        "http://www.loc.gov/resource/pcrd.1b08060/",
+        "http://www.loc.gov/resource/pcrd.2b08060/",
+        "http://lccn.loc.gov/2025710862",
+        "https://search.catalog.loc.gov/instances/4b2f69fd-7d94-4b70-b898-9215f021804f"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "1 print : photomechanical ; sheet 9 x 14 cm (postcard format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-17T15:40:46.741Z",
+      "group": [
+        "pp_other",
+        "catalog-split-01",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2025710862/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08060_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08060r.jpg#h=640&w=412",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08060v.jpg#h=1024&w=658"
+      ],
+      "index": 88,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "italy",
+        "brescia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2025710862",
+        "sheet",
+        "2025-12-30t19:33:50.200000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 17.14898,
+      "shelf_id": "PCRD 2 - Italy - Brescia, no. 8 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "postcards",
+        "statues",
+        "brescia"
+      ],
+      "timestamp": "2026-01-17T16:24:36.049Z",
+      "title": "Brescia - \"La Vittoria\" statua in Bronzo (III secolo) (Museo Civico Romano)",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2025710862/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2025710863/",
+        "http://www.loc.gov/item/2025710863/",
+        "http://www.loc.gov/pictures/item/2025710863/",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08061",
+        "https://hdl.loc.gov/loc.pnp/pcrd.1b08061",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08061",
+        "https://hdl.loc.gov/loc.pnp/pcrd.2b08061",
+        "http://www.loc.gov/resource/pcrd.1b08061/",
+        "http://www.loc.gov/resource/pcrd.2b08061/",
+        "http://lccn.loc.gov/2025710863",
+        "https://search.catalog.loc.gov/instances/117a18e7-a605-458a-bfe3-8d7fcb479ee6"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "1 print : photomechanical ; sheet 9 x 14 cm (postcard format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-17T14:11:39.578Z",
+      "group": [
+        "pp_other",
+        "catalog-split-02",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2025710863/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08061_150px.jpg#h=99&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08061r.jpg#h=421&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b08000/1b08000/1b08061v.jpg#h=673&w=1024"
+      ],
+      "index": 89,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "italy",
+        "brescia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2025710863",
+        "sheet",
+        "2025-12-30t19:33:34.700000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 17.14898,
+      "shelf_id": "PCRD 2 - Italy - Brescia, no. 9 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "cities & towns",
+        "postcards",
+        "italy",
+        "brescia"
+      ],
+      "timestamp": "2026-01-17T16:24:36.049Z",
+      "title": "Brescia - Castello visto dai Ronchi - Ritorno delle battaie",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2025710863/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2020rosen0255"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2020rosen0255/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:12.5/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2020rosen0255",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 3
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0255/2020rosen0255.pdf",
+    "representative_index": 1,
+    "segment_count": 117,
+    "url": "https://www.loc.gov/resource/rbc.2020rosen0255/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2020rosen0255"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2020rosen0255/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0002/full/pct:12.5/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2020rosen0255",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 3
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2020rosen0255/2020rosen0255.pdf",
+      "representative_index": 1,
+      "segment_count": 117,
+      "url": "https://www.loc.gov/resource/rbc.2020rosen0255/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2020rosen0255/?sp=84"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "giles",
+        "farfengo, battista",
+        "albertus"
+      ],
+      "date": "1490",
+      "dates": [
+        "1490"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:35:52.164Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2020rosen0255/?sp=84",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:12.5/0/default.jpg#h=423&w=307",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:25.0/0/default.jpg#h=846&w=614",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:50.0/0/default.jpg#h=1692&w=1229",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0255:0084/full/pct:100.0/0/default.jpg#h=3384&w=2459"
+      ],
+      "index": 84,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "brescia",
+        "italy"
+      ],
+      "location_city": [
+        "brescia"
+      ],
+      "location_country": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "47043534",
+        "0000000084",
+        "2026-08-26t13:27:27.700000"
+      ],
+      "number_lccn": [
+        "47043534"
+      ],
+      "number_page": [
+        "0000000084"
+      ],
+      "number_source_modified": [
+        "2026-08-26t13:27:27.700000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?sp=84"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2020rosen0255/"
+      ],
+      "shelf_id": "084",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "italy",
+        "incunabula",
+        "early works to 1800",
+        "philosophy",
+        "brescia"
+      ],
+      "timestamp": "2026-08-29T11:52:45.054Z",
+      "title": "Image 84 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?sp=84"
+    }
+  ],
+  "timestamp": 1797005050534,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 84,
+    "first": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=1",
+    "from": 84,
+    "last": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=86",
+    "next": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=85",
+    "of": 117,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=81"
+      },
+      {
+        "number": 82,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=82"
+      },
+      {
+        "number": 83,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=83"
+      },
+      {
+        "number": 84,
+        "url": null
+      },
+      {
+        "number": 85,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=85"
+      },
+      {
+        "number": 86,
+        "url": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=86"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=83",
+    "results": "84 - 84",
+    "to": 84,
+    "total": 117
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=3&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=4&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=84",
+    "slideshow": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2020rosen0255/?fo=json&sp=84&st=text"
+  }
+}
