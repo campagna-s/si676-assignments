@@ -1,5 +1,0 @@
---- LOG ---
-examined 28 files
-wrote collection_items_data.csv
-with 28 items
-0 errors (info not written)

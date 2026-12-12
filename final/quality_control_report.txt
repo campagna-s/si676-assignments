@@ -1,0 +1,10 @@
+--- Omeka CSV Log ---
+examined 28 files
+wrote collection_items_data.csv
+with 28 items
+0 errors (info not written)
+--- CollectionBuilder CSV LOG ---
+read collection_items_data.csv
+wrote collection_items_data_cb.csv
+with 28 items
+0 errors (items not written)
